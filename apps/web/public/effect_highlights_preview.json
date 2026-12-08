@@ -1,0 +1,4947 @@
+{
+  "source_database": "/Users/truongtran/Projects/wildrift-items-app/data/wildrift_items.sqlite3",
+  "generated_for_review_only": true,
+  "database_updated": false,
+  "frontend_updated": false,
+  "legend": {
+    "physical-scaling": {
+      "color": "cam"
+    },
+    "ability-power-scaling": {
+      "color": "tím"
+    },
+    "health-scaling": {
+      "color": "xanh lá"
+    },
+    "armor-scaling": {
+      "color": "xanh dương"
+    },
+    "magic-resist-scaling": {
+      "color": "xanh lam"
+    },
+    "tenacity-scaling": {
+      "color": "xanh dương đậm"
+    },
+    "slow-resist-scaling": {
+      "color": "xanh ngọc lam"
+    },
+    "attack-speed-scaling": {
+      "color": "vàng"
+    },
+    "movement-speed-scaling": {
+      "color": "xanh nhạt"
+    },
+    "ability-haste-scaling": {
+      "color": "xanh ngọc"
+    },
+    "mana-scaling": {
+      "color": "xanh lam nhạt"
+    },
+    "ultimate-haste-scaling": {
+      "color": "hồng tím"
+    },
+    "critical-damage-scaling": {
+      "color": "đỏ cam"
+    },
+    "bonus-damage-scaling": {
+      "color": "cam đỏ"
+    }
+  },
+  "summary": {
+    "items": 185,
+    "items_with_highlights": 98,
+    "highlight_tokens": 213
+  },
+  "items": [
+    {
+      "slug": "deaths-dance",
+      "name_vi": null,
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Đốt lửa: ( 30% / 12%) sát thương vật lý và phép thuật nhận từ tướng thay vào đó được coi là sát thương chuẩn trong 3 giây, gây một phần sát thương tích trữ mỗi giây. Duy nhất – Bất chấp: Hạ gục tướng địch sẽ loại bỏ '''Thiêu đốt sát thương tích trữ còn lại của và hồi máu cho bạn với 90% tiền thưởng''' SMCK trong 2 giây.",
+          "segments": [
+            {
+              "text": "Duy nhất – Đốt lửa: ( 30% / 12%) sát thương vật lý và phép thuật nhận từ tướng thay vào đó được coi là sát thương chuẩn trong 3 giây, gây một phần sát thương tích trữ mỗi giây. Duy nhất – Bất chấp: Hạ gục tướng địch sẽ loại bỏ '''Thiêu đốt sát thương tích trữ còn lại của và hồi máu cho bạn với 90% tiền thưởng''' SMCK trong 2 giây.",
+              "type": "plain"
+            }
+          ],
+          "review_status": "no-highlight"
+        }
+      ]
+    },
+    {
+      "slug": "bandle-fantasy",
+      "name_vi": "Bandle Fantasy",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất - Hoa lửa: Sát thương khả năng của bạn lên tướng sẽ tạo ra một vụ nổ chậm trên mặt đất, gây 105 (+ 15% SMPT) sát thương phép cho kẻ địch trúng phải (thời gian hồi chiêu 8 giây cho mỗi mục tiêu). Các đòn đánh tiếp theo của bạn vào mục tiêu sẽ gây 20% sát thương.",
+          "segments": [
+            {
+              "text": "Duy nhất - Hoa lửa: Sát thương khả năng của bạn lên tướng sẽ tạo ra một vụ nổ chậm trên mặt đất, gây 105 (",
+              "type": "plain"
+            },
+            {
+              "text": "+ 15% SMPT",
+              "type": "ability-power-scaling",
+              "color": "tím"
+            },
+            {
+              "text": ") sát thương phép cho kẻ địch trúng phải (thời gian hồi chiêu 8 giây cho mỗi mục tiêu). Các đòn đánh tiếp theo của bạn vào mục tiêu sẽ gây 20% sát thương.",
+              "type": "plain"
+            }
+          ],
+          "review_status": "review"
+        }
+      ]
+    },
+    {
+      "slug": "dusk-and-dawn",
+      "name_vi": "Bình Minh & Hoàng Hôn",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Kiếm Phép: Sau khi sử dụng một kỹ năng, đòn tấn công cơ bản tiếp theo của bạn trong vòng 10 giây sẽ gây thêm 75% SMCK cơ bản (+ 10% SMPT) sát thương phép và hồi cho bạn 10% SMPT (+ 3% máu cộng thêm) trên đòn đánh và áp dụng lại hiệu ứng trên đòn đánh lên mục tiêu sau 0,2 giây, bắt đầu sau khi sử dụng đòn tấn công cường hóa) (1,5 (sau hiệu ứng) thời gian hồi chiêu). Thiệt hại giảm xuống 50% đối với các công trình.",
+          "segments": [
+            {
+              "text": "Duy nhất – Kiếm Phép: Sau khi sử dụng một kỹ năng, đòn tấn công cơ bản tiếp theo của bạn trong vòng 10 giây sẽ gây thêm ",
+              "type": "plain"
+            },
+            {
+              "text": "75% SMCK cơ bản",
+              "type": "physical-scaling",
+              "color": "cam"
+            },
+            {
+              "text": " (",
+              "type": "plain"
+            },
+            {
+              "text": "+ 10% SMPT",
+              "type": "ability-power-scaling",
+              "color": "tím"
+            },
+            {
+              "text": ") sát thương phép và hồi cho bạn ",
+              "type": "plain"
+            },
+            {
+              "text": "10% SMPT",
+              "type": "ability-power-scaling",
+              "color": "tím"
+            },
+            {
+              "text": " (",
+              "type": "plain"
+            },
+            {
+              "text": "+ 3% máu cộng thêm",
+              "type": "health-scaling",
+              "color": "xanh lá"
+            },
+            {
+              "text": ") trên đòn đánh và áp dụng lại hiệu ứng trên đòn đánh lên mục tiêu sau 0,2 giây, bắt đầu sau khi sử dụng đòn tấn công cường hóa) (1,5 (sau hiệu ứng) thời gian hồi chiêu). Thiệt hại giảm xuống 50% đối với các công trình.",
+              "type": "plain"
+            }
+          ],
+          "review_status": "review"
+        }
+      ]
+    },
+    {
+      "slug": "lost-chapter",
+      "name_vi": "Bí Chương Thất Truyền",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Khai sáng: Tăng cấp sẽ hồi lại 20% năng lượng tối đa trong 3 giây",
+          "segments": [
+            {
+              "text": "Duy nhất – Khai sáng: Tăng cấp sẽ hồi lại ",
+              "type": "plain"
+            },
+            {
+              "text": "20% năng lượng",
+              "type": "mana-scaling",
+              "color": "xanh lam nhạt"
+            },
+            {
+              "text": " tối đa trong 3 giây",
+              "type": "plain"
+            }
+          ],
+          "review_status": "review"
+        }
+      ]
+    },
+    {
+      "slug": "noonquiver",
+      "name_vi": "Bó Tên Ánh Sáng",
+      "effects": []
+    },
+    {
+      "slug": "caulfields-warhammer",
+      "name_vi": "Búa Chiến Caulfield",
+      "effects": []
+    },
+    {
+      "slug": "phage",
+      "name_vi": "Búa Gỗ",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Thịnh nộ: Các đòn tấn công cơ bản trên đòn đánh tăng thêm (20/10) tốc độ di chuyển trong 2 giây. Tiêu diệt một đơn vị sẽ tăng thêm (60/30) tốc độ di chuyển. Tiền thưởng không xếp chồng lên nhau.",
+          "segments": [
+            {
+              "text": "Duy nhất – Thịnh nộ: Các đòn tấn công cơ bản trên đòn đánh tăng thêm ",
+              "type": "plain"
+            },
+            {
+              "type": "role-variant",
+              "variants": [
+                {
+                  "role": "melee",
+                  "label": "Cận chiến",
+                  "value": "20"
+                },
+                {
+                  "role": "ranged",
+                  "label": "Đánh xa",
+                  "value": "10"
+                }
+              ]
+            },
+            {
+              "text": " tốc độ di chuyển trong 2 giây. Tiêu diệt một đơn vị sẽ tăng thêm ",
+              "type": "plain"
+            },
+            {
+              "type": "role-variant",
+              "variants": [
+                {
+                  "role": "melee",
+                  "label": "Cận chiến",
+                  "value": "60"
+                },
+                {
+                  "role": "ranged",
+                  "label": "Đánh xa",
+                  "value": "30"
+                }
+              ]
+            },
+            {
+              "text": " tốc độ di chuyển. Tiền thưởng không xếp chồng lên nhau.",
+              "type": "plain"
+            }
+          ],
+          "review_status": "review"
+        }
+      ]
+    },
+    {
+      "slug": "divine-sunderer",
+      "name_vi": "Búa Rìu Sát Thần",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Kiếm Phép: Sau khi sử dụng một kỹ năng, đòn tấn công cơ bản tiếp theo của bạn trong vòng 10 giây sẽ gây thêm sát thương vật lý trên đòn đánh bằng ( 10% / 7%) máu tối đa của mục tiêu, với sát thương tối thiểu bằng 125% SMCK cơ bản và sát thương tối đa lên quái vật bằng 225% SMCK cơ bản (1,5 (sau hiệu ứng) giây hồi chiêu). Khi đối đầu với tướng, bạn cũng hồi máu theo (6% / 2,5%) máu tối đa của mục tiêu, với mức hồi máu tối thiểu bằng (90% / 50%) SMCK cơ bản. Thiệt hại giảm 50% đối với các công trình.",
+          "segments": [
+            {
+              "text": "Duy nhất – Kiếm Phép: Sau khi sử dụng một kỹ năng, đòn tấn công cơ bản tiếp theo của bạn trong vòng 10 giây sẽ gây thêm sát thương vật lý trên đòn đánh bằng ",
+              "type": "plain"
+            },
+            {
+              "type": "role-variant",
+              "variants": [
+                {
+                  "role": "melee",
+                  "label": "Cận chiến",
+                  "value": "10%"
+                },
+                {
+                  "role": "ranged",
+                  "label": "Đánh xa",
+                  "value": "7%"
+                }
+              ]
+            },
+            {
+              "text": " máu tối đa của mục tiêu, với sát thương tối thiểu bằng ",
+              "type": "plain"
+            },
+            {
+              "text": "125% SMCK cơ bản",
+              "type": "physical-scaling",
+              "color": "cam"
+            },
+            {
+              "text": " và sát thương tối đa lên quái vật bằng ",
+              "type": "plain"
+            },
+            {
+              "text": "225% SMCK cơ bản",
+              "type": "physical-scaling",
+              "color": "cam"
+            },
+            {
+              "text": " (1,5 (sau hiệu ứng) giây hồi chiêu). Khi đối đầu với tướng, bạn cũng hồi máu theo ",
+              "type": "plain"
+            },
+            {
+              "type": "role-variant",
+              "variants": [
+                {
+                  "role": "melee",
+                  "label": "Cận chiến",
+                  "value": "6%"
+                },
+                {
+                  "role": "ranged",
+                  "label": "Đánh xa",
+                  "value": "2,5%"
+                }
+              ]
+            },
+            {
+              "text": " máu tối đa của mục tiêu, với mức hồi máu tối thiểu bằng ",
+              "type": "plain"
+            },
+            {
+              "type": "role-variant",
+              "variants": [
+                {
+                  "role": "melee",
+                  "label": "Cận chiến",
+                  "value": "90%"
+                },
+                {
+                  "role": "ranged",
+                  "label": "Đánh xa",
+                  "value": "50%"
+                }
+              ]
+            },
+            {
+              "text": " SMCK cơ bản. Thiệt hại giảm 50% đối với các công trình.",
+              "type": "plain"
+            }
+          ],
+          "review_status": "review"
+        }
+      ]
+    },
+    {
+      "slug": "hullbreaker",
+      "name_vi": "Búa Tiến Công",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Thuyền Trưởng: Các đòn tấn công cơ bản chống lại một mục tiêu nhất định sẽ tạo ra một cộng dồn tối đa 4 lần, sau đó tất cả chúng được tiêu hao để gây thêm sát thương vật lý, giảm xuống 40% đối với người dùng đánh xa. Tướng hoặc quái khủng: 160% SMCK cơ bản (+ 5% máu tối đa). Trụ: 240% SMCK cơ bản (+ 9% máu tối đa). Duy nhất – Nhóm lên máy bay: Cuộc vây hãm đồng minh gần đó và siêu tay sai nhận được 20 – 130 (dựa trên cấp độ) giáp và 10 – 120 (dựa trên cấp độ) kháng phép, giảm xuống 「 25% số tiền đó 」 「 20 – 130 (dựa trên cấp độ) giáp và 10 – 120 (dựa trên cấp độ) kháng phép 」 đối với người dùng tầm xa.",
+          "segments": [
+            {
+              "text": "Duy nhất – Thuyền Trưởng: Các đòn tấn công cơ bản chống lại một mục tiêu nhất định sẽ tạo ra một cộng dồn tối đa 4 lần, sau đó tất cả chúng được tiêu hao để gây thêm sát thương vật lý, giảm xuống 40% đối với người dùng đánh xa. Tướng hoặc quái khủng: ",
+              "type": "plain"
+            },
+            {
+              "text": "160% SMCK cơ bản",
+              "type": "physical-scaling",
+              "color": "cam"
+            },
+            {
+              "text": " (",
+              "type": "plain"
+            },
+            {
+              "text": "+ 5% máu tối đa",
+              "type": "health-scaling",
+              "color": "xanh lá"
+            },
+            {
+              "text": "). Trụ: ",
+              "type": "plain"
+            },
+            {
+              "text": "240% SMCK cơ bản",
+              "type": "physical-scaling",
+              "color": "cam"
+            },
+            {
+              "text": " (",
+              "type": "plain"
+            },
+            {
+              "text": "+ 9% máu tối đa",
+              "type": "health-scaling",
+              "color": "xanh lá"
+            },
+            {
+              "text": "). Duy nhất – Nhóm lên máy bay: Cuộc vây hãm đồng minh gần đó và siêu tay sai nhận được 20 – 130 (dựa trên cấp độ) giáp và 10 – 120 (dựa trên cấp độ) kháng phép, giảm xuống 「 25% số tiền đó 」 「 20 – 130 (dựa trên cấp độ) giáp và 10 – 120 (dựa trên cấp độ) kháng phép 」 đối với người dùng tầm xa.",
+              "type": "plain"
+            }
+          ],
+          "review_status": "review"
+        }
+      ]
+    },
+    {
+      "slug": "fimbulwinter",
+      "name_vi": "Băng Giáp Vĩnh Cửu",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Kinh ngạc: Tăng thêm máu bằng 10% năng lượng tối đa. Hoàn lại 15% năng lượng đã sử dụng. Duy nhất – Khổng lồ băng giá: Khi bạn Bất động hoặc làm chậm tướng địch, nhận được một lá chắn trong ( 120 (+ 4,5% năng lượng tối đa) \\ 60 (+ 2,25% năng lượng tối đa)) kéo dài 3 giây. Sức mạnh lá chắn được tăng lên 180% nếu có 2 tướng địch trở lên ở gần (thời gian hồi chiêu là 8 giây).",
+          "segments": [
+            {
+              "text": "Duy nhất – Kinh ngạc: Tăng thêm máu bằng ",
+              "type": "plain"
+            },
+            {
+              "text": "10% năng lượng",
+              "type": "mana-scaling",
+              "color": "xanh lam nhạt"
+            },
+            {
+              "text": " tối đa. Hoàn lại ",
+              "type": "plain"
+            },
+            {
+              "text": "15% năng lượng",
+              "type": "mana-scaling",
+              "color": "xanh lam nhạt"
+            },
+            {
+              "text": " đã sử dụng. Duy nhất – Khổng lồ băng giá: Khi bạn Bất động hoặc làm chậm tướng địch, nhận được một lá chắn trong ( 120 (",
+              "type": "plain"
+            },
+            {
+              "text": "+ 4,5% năng lượng",
+              "type": "mana-scaling",
+              "color": "xanh lam nhạt"
+            },
+            {
+              "text": " tối đa) \\ 60 (",
+              "type": "plain"
+            },
+            {
+              "text": "+ 2,25% năng lượng",
+              "type": "mana-scaling",
+              "color": "xanh lam nhạt"
+            },
+            {
+              "text": " tối đa)) kéo dài 3 giây. Sức mạnh lá chắn được tăng lên 180% nếu có 2 tướng địch trở lên ở gần (thời gian hồi chiêu là 8 giây).",
+              "type": "plain"
+            }
+          ],
+          "review_status": "review"
+        }
+      ]
+    },
+    {
+      "slug": "yordle-trap",
+      "name_vi": "Bẫy Yordle",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Bắt kịp: Khi làm chậm hoặc bất động tướng địch, bạn được tăng sức mạnh trong (8/4) giây, nhận thêm 20 tốc độ di chuyển. Khi được tăng sức mạnh, bạn và các tướng đồng minh ở gần nhận được (30% / 20%) tốc độ tấn công. Nếu tướng địch chết khi đang được cường hóa, bạn sẽ nhận được thêm 20 vàng.",
+          "segments": [
+            {
+              "text": "Duy nhất – Bắt kịp: Khi làm chậm hoặc bất động tướng địch, bạn được tăng sức mạnh trong ",
+              "type": "plain"
+            },
+            {
+              "type": "role-variant",
+              "variants": [
+                {
+                  "role": "melee",
+                  "label": "Cận chiến",
+                  "value": "8"
+                },
+                {
+                  "role": "ranged",
+                  "label": "Đánh xa",
+                  "value": "4"
+                }
+              ]
+            },
+            {
+              "text": " giây, nhận thêm ",
+              "type": "plain"
+            },
+            {
+              "text": "20 tốc độ di chuyển",
+              "type": "movement-speed-scaling",
+              "color": "xanh nhạt"
+            },
+            {
+              "text": ". Khi được tăng sức mạnh, bạn và các tướng đồng minh ở gần nhận được ",
+              "type": "plain"
+            },
+            {
+              "type": "role-variant",
+              "variants": [
+                {
+                  "role": "melee",
+                  "label": "Cận chiến",
+                  "value": "30%"
+                },
+                {
+                  "role": "ranged",
+                  "label": "Đánh xa",
+                  "value": "20%"
+                }
+              ]
+            },
+            {
+              "text": " tốc độ tấn công. Nếu tướng địch chết khi đang được cường hóa, bạn sẽ nhận được thêm 20 vàng.",
+              "type": "plain"
+            }
+          ],
+          "review_status": "review"
+        }
+      ]
+    },
+    {
+      "slug": "mikaels-blessing",
+      "name_vi": "Chuông Bảo Hộ Mikael",
+      "effects": [
+        {
+          "type": "active",
+          "raw": "Duy nhất – Thanh tẩy: Loại bỏ tất cả các nhược điểm kiểm soát đám đông (ngoại trừ Dù và Áp chế) khỏi tướng đồng minh mục tiêu và hồi máu cho mục tiêu trong 150 – 250 (dựa trên cấp độ của mục tiêu) (thời gian hồi chiêu 75 giây).",
+          "segments": [
+            {
+              "text": "Duy nhất – Thanh tẩy: Loại bỏ tất cả các nhược điểm kiểm soát đám đông (ngoại trừ Dù và Áp chế) khỏi tướng đồng minh mục tiêu và hồi máu cho mục tiêu trong 150 – 250 (dựa trên cấp độ của mục tiêu) (thời gian hồi chiêu 75 giây).",
+              "type": "plain"
+            }
+          ],
+          "review_status": "no-highlight"
+        }
+      ]
+    },
+    {
+      "slug": "maw-of-malmortius",
+      "name_vi": "Chùy Gai Malmortius",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất - Sinh Mệnh: Nếu bạn nhận sát thương phép thuật khiến máu của bạn giảm xuống dưới 35%, trước tiên bạn sẽ nhận được một tấm khiên hấp thụ 220 - 530 (dựa trên cấp độ) sát thương phép thuật trong 3 giây. Bạn cũng nhận được 10% Hút Máu Toàn Phần cho đến khi kết thúc trận chiến (thời gian hồi chiêu là 70 giây).",
+          "segments": [
+            {
+              "text": "Duy nhất - Sinh Mệnh: Nếu bạn nhận sát thương phép thuật khiến máu của bạn giảm xuống dưới 35%, trước tiên bạn sẽ nhận được một tấm khiên hấp thụ 220 - 530 (dựa trên cấp độ) sát thương phép thuật trong 3 giây. Bạn cũng nhận được 10% Hút Máu Toàn Phần cho đến khi kết thúc trận chiến (thời gian hồi chiêu là 70 giây).",
+              "type": "plain"
+            }
+          ],
+          "review_status": "no-highlight"
+        }
+      ]
+    },
+    {
+      "slug": "goredrinker",
+      "name_vi": "Chùy Hấp Huyết",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Hút Máu: +8% Hút Máu Toàn Phần.",
+          "segments": [
+            {
+              "text": "Duy nhất – Hút Máu: +8% Hút Máu Toàn Phần.",
+              "type": "plain"
+            }
+          ],
+          "review_status": "no-highlight"
+        },
+        {
+          "type": "active",
+          "raw": "Đòn chém Duy nhất – Khát khao: Gây 175% sát thương vật lý SMCK cơ bản cho kẻ địch ở gần, hồi máu bằng 20% ​​SMCK (+10% máu đã mất) cho mỗi tướng trúng đòn (12 giây hồi chiêu; tầm đánh 400).",
+          "segments": [
+            {
+              "text": "Đòn chém Duy nhất – Khát khao: Gây 175% sát thương vật lý SMCK cơ bản cho kẻ địch ở gần, hồi máu bằng 20% ​​SMCK (",
+              "type": "plain"
+            },
+            {
+              "text": "+10% máu",
+              "type": "health-scaling",
+              "color": "xanh lá"
+            },
+            {
+              "text": " đã mất) cho mỗi tướng trúng đòn (12 giây hồi chiêu; tầm đánh 400).",
+              "type": "plain"
+            }
+          ],
+          "review_status": "review"
+        }
+      ]
+    },
+    {
+      "slug": "stridebreaker",
+      "name_vi": "Chùy Phản Kích",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Sải bước: Nhận thêm 20 tốc độ di chuyển trong 2 giây khi bạn gây sát thương vật lý.",
+          "segments": [
+            {
+              "text": "Duy nhất – Sải bước: Nhận thêm ",
+              "type": "plain"
+            },
+            {
+              "text": "20 tốc độ di chuyển",
+              "type": "movement-speed-scaling",
+              "color": "xanh nhạt"
+            },
+            {
+              "text": " trong 2 giây khi bạn gây sát thương vật lý.",
+              "type": "plain"
+            }
+          ],
+          "review_status": "review"
+        },
+        {
+          "type": "active",
+          "raw": "Duy nhất – Phá sóng xung kích: Lao về hướng mục tiêu (tầm 200), gây 100% sát thương vật lý SMCK và làm chậm kẻ địch ở gần 40% trong 3 giây (thời gian hồi chiêu 25 giây; tầm 400).",
+          "segments": [
+            {
+              "text": "Duy nhất – Phá sóng xung kích: Lao về hướng mục tiêu (tầm 200), gây 100% sát thương vật lý SMCK và làm chậm kẻ địch ở gần 40% trong 3 giây (thời gian hồi chiêu 25 giây; tầm 400).",
+              "type": "plain"
+            }
+          ],
+          "review_status": "no-highlight"
+        }
+      ]
+    },
+    {
+      "slug": "crown-of-the-shattered-queen",
+      "name_vi": "Crown of the Shattered Queen",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Bảo vệ: Tạo một lá chắn phép thuật chặn khả năng thù địch tiếp theo. Khi lá chắn bị phá vỡ, nhận được 40% giảm sát thương nhận vào trong 1 giây (thời gian hồi chiêu là 40 giây). Duy nhất – Điềm tĩnh: Khi Hộ Vệ không đang trong thời gian hồi chiêu, nhận thêm 20 SMPT. Các kỹ năng kích hoạt gây sát thương của bạn lên tướng sẽ giảm thời gian hồi chiêu của ''Bảo vệ còn lại'' đi 4 giây.",
+          "segments": [
+            {
+              "text": "Duy nhất – Bảo vệ: Tạo một lá chắn phép thuật chặn khả năng thù địch tiếp theo. Khi lá chắn bị phá vỡ, nhận được 40% giảm sát thương nhận vào trong 1 giây (thời gian hồi chiêu là 40 giây). Duy nhất – Điềm tĩnh: Khi Hộ Vệ không đang trong thời gian hồi chiêu, nhận thêm ",
+              "type": "plain"
+            },
+            {
+              "text": "20 SMPT",
+              "type": "ability-power-scaling",
+              "color": "tím"
+            },
+            {
+              "text": ". Các kỹ năng kích hoạt gây sát thương của bạn lên tướng sẽ giảm thời gian hồi chiêu của ''Bảo vệ còn lại'' đi 4 giây.",
+              "type": "plain"
+            }
+          ],
+          "review_status": "review"
+        }
+      ]
+    },
+    {
+      "slug": "recurve-bow",
+      "name_vi": "Cung Gỗ",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất - Được gia cố: Các đòn tấn công cơ bản gây thêm 15 sát thương vật lý trên đòn đánh.",
+          "segments": [
+            {
+              "text": "Duy nhất - Được gia cố: Các đòn tấn công cơ bản gây thêm 15 sát thương vật lý trên đòn đánh.",
+              "type": "plain"
+            }
+          ],
+          "review_status": "no-highlight"
+        }
+      ]
+    },
+    {
+      "slug": "galeforce",
+      "name_vi": "Cung Phong Linh",
+      "effects": [
+        {
+          "type": "active",
+          "raw": "Duy nhất – Mưa Mây: Lao về hướng mục tiêu (tầm 325), bắn ba tên lửa vào kẻ địch bị thương nặng nhất, ưu tiên tướng địch (tầm 600) (60 giây hồi chiêu). Mỗi tên lửa gây 13 – 42 (dựa trên cấp độ) (+ 35% SMCK cộng thêm) sát thương vật lý, tổng cộng là 40 – 120 (dựa trên cấp độ) (+ 35% SMCK cộng thêm).",
+          "segments": [
+            {
+              "text": "Duy nhất – Mưa Mây: Lao về hướng mục tiêu (tầm 325), bắn ba tên lửa vào kẻ địch bị thương nặng nhất, ưu tiên tướng địch (tầm 600) (60 giây hồi chiêu). Mỗi tên lửa gây 13 – 42 (dựa trên cấp độ) (",
+              "type": "plain"
+            },
+            {
+              "text": "+ 35% SMCK",
+              "type": "physical-scaling",
+              "color": "cam"
+            },
+            {
+              "text": " cộng thêm) sát thương vật lý, tổng cộng là 40 – 120 (dựa trên cấp độ) (",
+              "type": "plain"
+            },
+            {
+              "text": "+ 35% SMCK",
+              "type": "physical-scaling",
+              "color": "cam"
+            },
+            {
+              "text": " cộng thêm).",
+              "type": "plain"
+            }
+          ],
+          "review_status": "review"
+        }
+      ]
+    },
+    {
+      "slug": "last-whisper",
+      "name_vi": "Cung Xanh",
+      "effects": []
+    },
+    {
+      "slug": "terminus",
+      "name_vi": "Cung Ánh Sáng",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Bóng tối: Đòn đánh cơ bản gây thêm 30 sát thương phép trên đòn đánh. Duy nhất – Sát Nhau: Các đòn đánh cơ bản lên tướng địch xen kẽ giữa các đòn Ánh sáng và Bóng tối, mỗi đòn mang lại hiệu ứng cộng dồn trong 5 giây và cộng dồn tối đa 3 lần. Các đòn đánh nhẹ mang lại thêm 5 – 8 (dựa trên cấp độ) giáp và kháng phép trong khi các đòn đánh Tối mang lại 10% xuyên giáp và xuyên phép thuật, tổng cộng thêm 15 – 24 (dựa trên cấp độ) kháng phép và 30% xuyên giáp ở mức tối đa cộng dồn của mỗi đòn.",
+          "segments": [
+            {
+              "text": "Duy nhất – Bóng tối: Đòn đánh cơ bản gây thêm 30 sát thương phép trên đòn đánh. Duy nhất – Sát Nhau: Các đòn đánh cơ bản lên tướng địch xen kẽ giữa các đòn Ánh sáng và Bóng tối, mỗi đòn mang lại hiệu ứng cộng dồn trong 5 giây và cộng dồn tối đa 3 lần. Các đòn đánh nhẹ mang lại thêm 5 – 8 (dựa trên cấp độ) giáp và kháng phép trong khi các đòn đánh Tối mang lại 10% xuyên giáp và xuyên phép thuật, tổng cộng thêm 15 – 24 (dựa trên cấp độ) kháng phép và 30% xuyên giáp ở mức tối đa cộng dồn của mỗi đòn.",
+              "type": "plain"
+            }
+          ],
+          "review_status": "no-highlight"
+        }
+      ]
+    },
+    {
+      "slug": "pickaxe",
+      "name_vi": "Cuốc Chim",
+      "effects": []
+    },
+    {
+      "slug": "runaans-hurricane",
+      "name_vi": "Cuồng Cung Runaan",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "'''Duy nhất – Cơn thịnh nộ của gió:''' Các đòn tấn công cơ bản bắn thêm tia vào tối đa 2 kẻ địch ở phía trước bạn (180°), mỗi kẻ gây 55% sát thương vật lý SMCK. Các tia áp dụng hiệu ứng đòn đánh với hiệu quả 100% và bị ảnh hưởng bởi các bộ điều chỉnh đòn đánh chí mạng.",
+          "segments": [
+            {
+              "text": "'''Duy nhất – Cơn thịnh nộ của gió:''' Các đòn tấn công cơ bản bắn thêm tia vào tối đa 2 kẻ địch ở phía trước bạn (180°), mỗi kẻ gây 55% sát thương vật lý SMCK. Các tia áp dụng hiệu ứng đòn đánh với hiệu quả 100% và bị ảnh hưởng bởi các bộ điều chỉnh đòn đánh chí mạng.",
+              "type": "plain"
+            }
+          ],
+          "review_status": "no-highlight"
+        }
+      ]
+    },
+    {
+      "slug": "guinsoos-rageblade",
+      "name_vi": "Cuồng Đao Guinsoo",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Phẫn nộ: Các đòn tấn công cơ bản gây thêm 30 sát thương phép trên đòn đánh. Duy nhất – Đòn đánh sôi sục: Các đòn tấn công cơ bản tăng thêm 8% tốc độ đánh trong 3 giây, cộng dồn lên tới 32%. Ở mức cộng dồn tối đa, các đòn tấn công cơ bản khi tấn công cũng tạo ra một cộng dồn Bóng ma trong 6 giây, cộng dồn tối đa 3 lần mà chúng được tiêu hao khi tấn công để kích hoạt Đòn đánh Bóng ma áp dụng hiệu ứng đòn đánh lên mục tiêu sau 0,15 giây trì hoãn.",
+          "segments": [
+            {
+              "text": "Duy nhất – Phẫn nộ: Các đòn tấn công cơ bản gây thêm 30 sát thương phép trên đòn đánh. Duy nhất – Đòn đánh sôi sục: Các đòn tấn công cơ bản tăng thêm ",
+              "type": "plain"
+            },
+            {
+              "text": "8% tốc độ đánh",
+              "type": "attack-speed-scaling",
+              "color": "vàng"
+            },
+            {
+              "text": " trong 3 giây, cộng dồn lên tới 32%. Ở mức cộng dồn tối đa, các đòn tấn công cơ bản khi tấn công cũng tạo ra một cộng dồn Bóng ma trong 6 giây, cộng dồn tối đa 3 lần mà chúng được tiêu hao khi tấn công để kích hoạt Đòn đánh Bóng ma áp dụng hiệu ứng đòn đánh lên mục tiêu sau 0,15 giây trì hoãn.",
+              "type": "plain"
+            }
+          ],
+          "review_status": "review"
+        }
+      ]
+    },
+    {
+      "slug": "dagger",
+      "name_vi": "Dao Găm",
+      "effects": []
+    },
+    {
+      "slug": "serrated-dirk",
+      "name_vi": "Dao Hung Tàn",
+      "effects": []
+    },
+    {
+      "slug": "statikk-shiv",
+      "name_vi": "Dao Điện Statikk",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Sốc Điện: các đòn tấn công cơ bản tăng thêm 7 điểm Tích Điện. Duy nhất – Tia điện điện: Chuyển động và các đòn tấn công cơ bản của bạn sẽ tạo ra các điểm cộng dồn Năng lượng, cộng dồn lên tới 100. Khi đạt mức tối đa, đòn tấn công cơ bản tiếp theo của bạn sẽ tiêu hao hết chúng để bắn ra một chuỗi tia sét tới 4/5/6/7 (dựa trên cấp độ) mục tiêu, gây thêm 60 sát thương phép (tăng lên 90 sát thương phép cộng thêm lên lính và quái vật) và áp dụng hiệu ứng trên đòn đánh lên các mục tiêu nảy phụ.",
+          "segments": [
+            {
+              "text": "Duy nhất – Sốc Điện: các đòn tấn công cơ bản tăng thêm 7 điểm Tích Điện. Duy nhất – Tia điện điện: Chuyển động và các đòn tấn công cơ bản của bạn sẽ tạo ra các điểm cộng dồn Năng lượng, cộng dồn lên tới 100. Khi đạt mức tối đa, đòn tấn công cơ bản tiếp theo của bạn sẽ tiêu hao hết chúng để bắn ra một chuỗi tia sét tới 4/5/6/7 (dựa trên cấp độ) mục tiêu, gây thêm 60 sát thương phép (tăng lên 90 sát thương phép cộng thêm lên lính và quái vật) và áp dụng hiệu ứng trên đòn đánh lên các mục tiêu nảy phụ.",
+              "type": "plain"
+            }
+          ],
+          "review_status": "no-highlight"
+        }
+      ]
+    },
+    {
+      "slug": "dream-maker",
+      "name_vi": "Dream Maker",
+      "effects": [
+        {
+          "type": "active",
+          "raw": "Duy nhất – Người Tạo Mộng: Bạn nhận được hiệu ứng tăng cường Bong Bóng Giấc Mơ cứ sau 8 giây. Khi trao hiệu ứng hồi máu hoặc lá chắn cho một tướng đồng minh khác sẽ gửi Bong bóng Giấc mơ đến họ trong 3 giây, giúp tăng thêm 15% – 30% (dựa trên cấp độ) tốc độ di chuyển và tăng cường 2 đòn tấn công cơ bản tiếp theo của họ để gây thêm 20 – 90 (dựa trên cấp độ của bạn) sát thương phép trên đòn đánh.",
+          "segments": [
+            {
+              "text": "Duy nhất – Người Tạo Mộng: Bạn nhận được hiệu ứng tăng cường Bong Bóng Giấc Mơ cứ sau 8 giây. Khi trao hiệu ứng hồi máu hoặc lá chắn cho một tướng đồng minh khác sẽ gửi Bong bóng Giấc mơ đến họ trong 3 giây, giúp tăng thêm 15% – 30% (dựa trên cấp độ) tốc độ di chuyển và tăng cường 2 đòn tấn công cơ bản tiếp theo của họ để gây thêm 20 – 90 (dựa trên cấp độ của bạn) sát thương phép trên đòn đánh.",
+              "type": "plain"
+            }
+          ],
+          "review_status": "no-highlight"
+        }
+      ]
+    },
+    {
+      "slug": "redeeming",
+      "name_vi": "Dây Chuyền Chuộc Tội",
+      "effects": [
+        {
+          "type": "active",
+          "raw": "Duy nhất – Can thiệp: Kêu gọi chùm ánh sáng tấn công vào vị trí mục tiêu sau 2,5 giây, cho phép quan sát khu vực đó trong thời gian hiệu lực. Đồng minh trong khu vực được hồi máu từ 150 – 350 (dựa trên cấp độ của đồng minh), trong khi tướng địch trong khu vực lấy 10% máu tối đa của mục tiêu làm sát thương chuẩn. Có thể sử dụng khi chết. (60 giây hồi chiêu; tầm đánh 3000).",
+          "segments": [
+            {
+              "text": "Duy nhất – Can thiệp: Kêu gọi chùm ánh sáng tấn công vào vị trí mục tiêu sau 2,5 giây, cho phép quan sát khu vực đó trong thời gian hiệu lực. Đồng minh trong khu vực được hồi máu từ 150 – 350 (dựa trên cấp độ của đồng minh), trong khi tướng địch trong khu vực lấy ",
+              "type": "plain"
+            },
+            {
+              "text": "10% máu tối đa",
+              "type": "health-scaling",
+              "color": "xanh lá"
+            },
+            {
+              "text": " của mục tiêu làm sát thương chuẩn. Có thể sử dụng khi chết. (60 giây hồi chiêu; tầm đánh 3000).",
+              "type": "plain"
+            }
+          ],
+          "review_status": "review"
+        }
+      ]
+    },
+    {
+      "slug": "banshees-veil",
+      "name_vi": "Dây Chuyền Chữ Thập",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Triệt Tiêu: Tạo một lá chắn phép thuật chặn kỹ năng tiếp theo của tướng địch (thời gian hồi chiêu 30 giây).",
+          "segments": [
+            {
+              "text": "Duy nhất – Triệt Tiêu: Tạo một lá chắn phép thuật chặn kỹ năng tiếp theo của tướng địch (thời gian hồi chiêu 30 giây).",
+              "type": "plain"
+            }
+          ],
+          "review_status": "no-highlight"
+        }
+      ]
+    },
+    {
+      "slug": "locket-of-the-iron-solari",
+      "name_vi": "Dây Chuyền Iron Solari",
+      "effects": [
+        {
+          "type": "active",
+          "raw": "Duy nhất – Dây chuyền: tạo khiên cho bản thân và tướng đồng minh ở gần trong 250 – 370 (dựa trên cấp độ của mục tiêu) kéo dài 2,5 giây (tầm 1000) (60 giây hồi chiêu). Hiệu ứng này giảm xuống 50% sức mạnh nếu mục tiêu bị ảnh hưởng bởi Dây chuyền khác trong vòng 20 giây.",
+          "segments": [
+            {
+              "text": "Duy nhất – Dây chuyền: tạo khiên cho bản thân và tướng đồng minh ở gần trong 250 – 370 (dựa trên cấp độ của mục tiêu) kéo dài 2,5 giây (tầm 1000) (60 giây hồi chiêu). Hiệu ứng này giảm xuống 50% sức mạnh nếu mục tiêu bị ảnh hưởng bởi Dây chuyền khác trong vòng 20 giây.",
+              "type": "plain"
+            }
+          ],
+          "review_status": "no-highlight"
+        }
+      ]
+    },
+    {
+      "slug": "verdant-barrier",
+      "name_vi": "Dây Chuyền Sự Sống",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Triệt Tiêu: Tạo một lá chắn phép thuật chặn kỹ năng tiếp theo của tướng địch (thời gian hồi chiêu là 65 giây).",
+          "segments": [
+            {
+              "text": "Duy nhất – Triệt Tiêu: Tạo một lá chắn phép thuật chặn kỹ năng tiếp theo của tướng địch (thời gian hồi chiêu là 65 giây).",
+              "type": "plain"
+            }
+          ],
+          "review_status": "no-highlight"
+        }
+      ]
+    },
+    {
+      "slug": "prophets-pendant",
+      "name_vi": "Dây chuyền của nhà tiên tri",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Doomsayer: +12 xuyên kháng phép.",
+          "segments": [
+            {
+              "text": "Duy nhất – Doomsayer: +12 xuyên kháng phép.",
+              "type": "plain"
+            }
+          ],
+          "review_status": "no-highlight"
+        }
+      ]
+    },
+    {
+      "slug": "duskblade-of-draktharr",
+      "name_vi": "Dạ Kiếm Draktharr",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Kẻ săn đêm: Đòn đánh cơ bản tiếp theo của bạn chống lại tướng địch gây thêm 60 – 160 (dựa trên cấp độ) sát thương vật lý và làm chậm 99% trong 0,35 giây (10 giây hồi chiêu). Ghi điểm hạ gục tướng sẽ thiết lập lại thời gian hồi chiêu.",
+          "segments": [
+            {
+              "text": "Duy nhất – Kẻ săn đêm: Đòn đánh cơ bản tiếp theo của bạn chống lại tướng địch gây thêm 60 – 160 (dựa trên cấp độ) sát thương vật lý và làm chậm 99% trong 0,35 giây (10 giây hồi chiêu). Ghi điểm hạ gục tướng sẽ thiết lập lại thời gian hồi chiêu.",
+              "type": "plain"
+            }
+          ],
+          "review_status": "no-highlight"
+        }
+      ]
+    },
+    {
+      "slug": "forbidden-idol",
+      "name_vi": "Dị Vật Tai Ương",
+      "effects": []
+    },
+    {
+      "slug": "eclipse",
+      "name_vi": "Eclipse",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Mặt Trăng Luôn Mọc: Đánh trúng tướng địch sẽ gây ra một điểm cộng dồn trong 1,8 giây, tối đa một điểm cho mỗi lần tấn công hoặc dùng phép cho mỗi tướng. Gây 2 điểm cộng dồn sẽ tiêu hao hết chúng để gây thêm sát thương vật lý bằng ( 6% / 3%) máu tối đa của mục tiêu và cấp cho bạn một lá chắn bằng ( 140/70) (+ ( 35% / 18%) SMCK cộng thêm) kéo dài 2 giây (6 giây hồi chiêu). Các đòn đánh bao gồm các đòn tấn công cơ bản gây sát thương, khả năng, hiệu ứng vật phẩm và phép thuật, cũng như gây ra hiệu ứng kiểm soát đám đông và gây sát thương theo thời gian.",
+          "segments": [
+            {
+              "text": "Duy nhất – Mặt Trăng Luôn Mọc: Đánh trúng tướng địch sẽ gây ra một điểm cộng dồn trong 1,8 giây, tối đa một điểm cho mỗi lần tấn công hoặc dùng phép cho mỗi tướng. Gây 2 điểm cộng dồn sẽ tiêu hao hết chúng để gây thêm sát thương vật lý bằng ",
+              "type": "plain"
+            },
+            {
+              "type": "role-variant",
+              "variants": [
+                {
+                  "role": "melee",
+                  "label": "Cận chiến",
+                  "value": "6%"
+                },
+                {
+                  "role": "ranged",
+                  "label": "Đánh xa",
+                  "value": "3%"
+                }
+              ]
+            },
+            {
+              "text": " máu tối đa của mục tiêu và cấp cho bạn một lá chắn bằng ",
+              "type": "plain"
+            },
+            {
+              "type": "role-variant",
+              "variants": [
+                {
+                  "role": "melee",
+                  "label": "Cận chiến",
+                  "value": "140"
+                },
+                {
+                  "role": "ranged",
+                  "label": "Đánh xa",
+                  "value": "70"
+                }
+              ]
+            },
+            {
+              "text": " (+ ",
+              "type": "plain"
+            },
+            {
+              "type": "role-variant",
+              "variants": [
+                {
+                  "role": "melee",
+                  "label": "Cận chiến",
+                  "value": "35%"
+                },
+                {
+                  "role": "ranged",
+                  "label": "Đánh xa",
+                  "value": "18%"
+                }
+              ]
+            },
+            {
+              "text": " SMCK cộng thêm) kéo dài 2 giây (6 giây hồi chiêu). Các đòn đánh bao gồm các đòn tấn công cơ bản gây sát thương, khả năng, hiệu ứng vật phẩm và phép thuật, cũng như gây ra hiệu ứng kiểm soát đám đông và gây sát thương theo thời gian.",
+              "type": "plain"
+            }
+          ],
+          "review_status": "review"
+        }
+      ]
+    },
+    {
+      "slug": "immortal-boots",
+      "name_vi": "Giày Bất Tử",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Cân bằng sức mạnh: +12 SMCK hoặc +20 SMPT. Duy nhất – Chuyển đổi: +5% Hút Máu Toàn Phần. hạ gục tướng mang lại 0,5% Hút Máu Toàn Phần lên tới 5%. Duy nhất - Bây giờ và Mãi mãi: Khi còn trên 50% lượng máu tối đa, bạn sẽ gây thêm 5% sát thương. Khi còn dưới 50% lượng máu tối đa, bạn sẽ được tăng khả năng hồi máu và che chắn thêm 12%.",
+          "segments": [
+            {
+              "text": "Duy nhất – Cân bằng sức mạnh: ",
+              "type": "plain"
+            },
+            {
+              "text": "+12 SMCK",
+              "type": "physical-scaling",
+              "color": "cam"
+            },
+            {
+              "text": " hoặc ",
+              "type": "plain"
+            },
+            {
+              "text": "+20 SMPT",
+              "type": "ability-power-scaling",
+              "color": "tím"
+            },
+            {
+              "text": ". Duy nhất – Chuyển đổi: +5% Hút Máu Toàn Phần. hạ gục tướng mang lại 0,5% Hút Máu Toàn Phần lên tới 5%. Duy nhất - Bây giờ và Mãi mãi: Khi còn trên ",
+              "type": "plain"
+            },
+            {
+              "text": "50% lượng máu tối đa",
+              "type": "health-scaling",
+              "color": "xanh lá"
+            },
+            {
+              "text": ", bạn sẽ gây thêm 5% sát thương. Khi còn dưới ",
+              "type": "plain"
+            },
+            {
+              "text": "50% lượng máu tối đa",
+              "type": "health-scaling",
+              "color": "xanh lá"
+            },
+            {
+              "text": ", bạn sẽ được tăng khả năng hồi máu và che chắn thêm 12%.",
+              "type": "plain"
+            }
+          ],
+          "review_status": "review"
+        }
+      ]
+    },
+    {
+      "slug": "berserkers-greaves",
+      "name_vi": "Giày Cuồng Nộ",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất - Lưỡi kiếm may mắn: Các đòn tấn công cơ bản hồi phục 10 điểm trên đòn đánh.",
+          "segments": [
+            {
+              "text": "Duy nhất - Lưỡi kiếm may mắn: Các đòn tấn công cơ bản hồi phục 10 điểm trên đòn đánh.",
+              "type": "plain"
+            }
+          ],
+          "review_status": "no-highlight"
+        }
+      ]
+    },
+    {
+      "slug": "chainlaced-crushers",
+      "name_vi": "Giày Giáp Sắt",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Kiên Trì Noxus: Nhận sát thương phép từ tướng địch sẽ cấp cho bạn một lá chắn hấp thụ 20 – 140 (dựa trên cấp độ) (+ 5% máu tối đa) sát thương phép trong 5 giây (12 giây hồi chiêu).",
+          "segments": [
+            {
+              "text": "Duy nhất – Kiên Trì Noxus: Nhận sát thương phép từ tướng địch sẽ cấp cho bạn một lá chắn hấp thụ 20 – 140 (dựa trên cấp độ) (",
+              "type": "plain"
+            },
+            {
+              "text": "+ 5% máu tối đa",
+              "type": "health-scaling",
+              "color": "xanh lá"
+            },
+            {
+              "text": ") sát thương phép trong 5 giây (12 giây hồi chiêu).",
+              "type": "plain"
+            }
+          ],
+          "review_status": "review"
+        }
+      ]
+    },
+    {
+      "slug": "gunmetal-greaves",
+      "name_vi": "Giày Hắc Kim",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – dáng đi kiểu Noxus: Các đòn tấn công cơ bản lên tướng địch sẽ tăng tốc độ di chuyển giảm dần (10% / 8%) trong 2 giây. Duy nhất – Lưỡi kiếm may mắn: Các đòn đánh cơ bản hồi máu cho 12 đòn đánh.",
+          "segments": [
+            {
+              "text": "Duy nhất – dáng đi kiểu Noxus: Các đòn tấn công cơ bản lên tướng địch sẽ tăng tốc độ di chuyển giảm dần ",
+              "type": "plain"
+            },
+            {
+              "type": "role-variant",
+              "variants": [
+                {
+                  "role": "melee",
+                  "label": "Cận chiến",
+                  "value": "10%"
+                },
+                {
+                  "role": "ranged",
+                  "label": "Đánh xa",
+                  "value": "8%"
+                }
+              ]
+            },
+            {
+              "text": " trong 2 giây. Duy nhất – Lưỡi kiếm may mắn: Các đòn đánh cơ bản hồi máu cho 12 đòn đánh.",
+              "type": "plain"
+            }
+          ],
+          "review_status": "review"
+        }
+      ]
+    },
+    {
+      "slug": "ionian-boots-of-lucidity",
+      "name_vi": "Giày Khai Sáng Ionia",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Được triệu hồi: Giảm 15% thời gian hồi chiêu của phép thuật.",
+          "segments": [
+            {
+              "text": "Duy nhất – Được triệu hồi: Giảm 15% thời gian hồi chiêu của phép thuật.",
+              "type": "plain"
+            }
+          ],
+          "review_status": "no-highlight"
+        }
+      ]
+    },
+    {
+      "slug": "spellslingers-shoes",
+      "name_vi": "Giày Ma Pháp Sư",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất - Kẻ bắt nạt lớn: Các đòn tấn công và kỹ năng của bạn gây thêm 18 sát thương chuẩn lên lính. Duy nhất – Cân bằng: Tăng +50% khả năng hồi phục máu cơ bản nếu bạn không sử dụng năng lượng.",
+          "segments": [
+            {
+              "text": "Duy nhất - Kẻ bắt nạt lớn: Các đòn tấn công và kỹ năng của bạn gây thêm 18 sát thương chuẩn lên lính. Duy nhất – Cân bằng: Tăng +50% khả năng hồi phục máu cơ bản nếu bạn không sử dụng năng lượng.",
+              "type": "plain"
+            }
+          ],
+          "review_status": "no-highlight"
+        }
+      ]
+    },
+    {
+      "slug": "armorcrusher-boots",
+      "name_vi": "Giày Nghiền Giáp",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Bước Mây: Nhận thêm 20 tốc độ di chuyển khi không chiến đấu.",
+          "segments": [
+            {
+              "text": "Duy nhất – Bước Mây: Nhận thêm ",
+              "type": "plain"
+            },
+            {
+              "text": "20 tốc độ di chuyển",
+              "type": "movement-speed-scaling",
+              "color": "xanh nhạt"
+            },
+            {
+              "text": " khi không chiến đấu.",
+              "type": "plain"
+            }
+          ],
+          "review_status": "review"
+        }
+      ]
+    },
+    {
+      "slug": "boots-of-mana",
+      "name_vi": "Giày Năng Lượng",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất - Kẻ bắt nạt lớn: Các đòn tấn công và kỹ năng của bạn gây thêm 18 sát thương chuẩn lên lính. Duy nhất – Cân bằng: Tăng +50% khả năng hồi phục máu cơ bản nếu bạn không sử dụng năng lượng.",
+          "segments": [
+            {
+              "text": "Duy nhất - Kẻ bắt nạt lớn: Các đòn tấn công và kỹ năng của bạn gây thêm 18 sát thương chuẩn lên lính. Duy nhất – Cân bằng: Tăng +50% khả năng hồi phục máu cơ bản nếu bạn không sử dụng năng lượng.",
+              "type": "plain"
+            }
+          ],
+          "review_status": "no-highlight"
+        }
+      ]
+    },
+    {
+      "slug": "boots-of-dynamism",
+      "name_vi": "Giày Năng Động",
+      "effects": []
+    },
+    {
+      "slug": "gluttonous-greaves",
+      "name_vi": "Giày Phàm Ăn",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Cân bằng sức mạnh: +12 SMCK hoặc +20 SMPT. Duy nhất – Chuyển đổi: +5% Hút Máu Toàn Phần. hạ gục tướng mang lại 0,5% Hút Máu Toàn Phần lên tới 5%.",
+          "segments": [
+            {
+              "text": "Duy nhất – Cân bằng sức mạnh: ",
+              "type": "plain"
+            },
+            {
+              "text": "+12 SMCK",
+              "type": "physical-scaling",
+              "color": "cam"
+            },
+            {
+              "text": " hoặc ",
+              "type": "plain"
+            },
+            {
+              "text": "+20 SMPT",
+              "type": "ability-power-scaling",
+              "color": "tím"
+            },
+            {
+              "text": ". Duy nhất – Chuyển đổi: +5% Hút Máu Toàn Phần. hạ gục tướng mang lại 0,5% Hút Máu Toàn Phần lên tới 5%.",
+              "type": "plain"
+            }
+          ],
+          "review_status": "review"
+        }
+      ]
+    },
+    {
+      "slug": "plated-steelcaps",
+      "name_vi": "Giày Thép Gai",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Chặn: Giảm 10% sát thương từ đòn tấn công của tướng",
+          "segments": [
+            {
+              "text": "Duy nhất – Chặn: Giảm 10% sát thương từ đòn tấn công của tướng",
+              "type": "plain"
+            }
+          ],
+          "review_status": "no-highlight"
+        }
+      ]
+    },
+    {
+      "slug": "mercurys-treads",
+      "name_vi": "Giày Thủy Ngân",
+      "effects": []
+    },
+    {
+      "slug": "boots-of-speed",
+      "name_vi": "Giày Tốc Độ",
+      "effects": []
+    },
+    {
+      "slug": "armored-advance",
+      "name_vi": "Giày Xung Kích",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Chặn: Giảm 10% sát thương từ đòn tấn công của tướng Duy nhất – Sức Chịu Đựng Noxus: Nhận sát thương vật lý từ tướng sẽ cho bạn một lá chắn hấp thụ 20 – 140 (dựa trên cấp độ) (+ 5% máu tối đa) sát thương vật lý trong 5 giây (12 giây hồi chiêu).",
+          "segments": [
+            {
+              "text": "Duy nhất – Chặn: Giảm 10% sát thương từ đòn tấn công của tướng Duy nhất – Sức Chịu Đựng Noxus: Nhận sát thương vật lý từ tướng sẽ cho bạn một lá chắn hấp thụ 20 – 140 (dựa trên cấp độ) (",
+              "type": "plain"
+            },
+            {
+              "text": "+ 5% máu tối đa",
+              "type": "health-scaling",
+              "color": "xanh lá"
+            },
+            {
+              "text": ") sát thương vật lý trong 5 giây (12 giây hồi chiêu).",
+              "type": "plain"
+            }
+          ],
+          "review_status": "review"
+        }
+      ]
+    },
+    {
+      "slug": "crimson-lucidity",
+      "name_vi": "Giày Đỏ Khai Sáng",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Được triệu hồi: Giảm 20% thời gian hồi chiêu của phép thuật. Duy nhất – Sự vội vàng của Noxus: Hồi máu, tạo khiên hoặc tăng sức mạnh cho đồng minh, gây sát thương các kỹ năng lên tướng và sử dụng phép thuật triệu hồi giúp bạn tăng thêm (10% / 8%) tốc độ di chuyển trong 4 giây. Điều này chỉ có thể được kích hoạt từ cùng một phiên bản truyền 4 giây một lần.",
+          "segments": [
+            {
+              "text": "Duy nhất – Được triệu hồi: Giảm 20% thời gian hồi chiêu của phép thuật. Duy nhất – Sự vội vàng của Noxus: Hồi máu, tạo khiên hoặc tăng sức mạnh cho đồng minh, gây sát thương các kỹ năng lên tướng và sử dụng phép thuật triệu hồi giúp bạn tăng thêm ",
+              "type": "plain"
+            },
+            {
+              "type": "role-variant",
+              "variants": [
+                {
+                  "role": "melee",
+                  "label": "Cận chiến",
+                  "value": "10%"
+                },
+                {
+                  "role": "ranged",
+                  "label": "Đánh xa",
+                  "value": "8%"
+                }
+              ]
+            },
+            {
+              "text": " tốc độ di chuyển trong 4 giây. Điều này chỉ có thể được kích hoạt từ cùng một phiên bản truyền 4 giây một lần.",
+              "type": "plain"
+            }
+          ],
+          "review_status": "review"
+        }
+      ]
+    },
+    {
+      "slug": "sundered-sky",
+      "name_vi": "Giáo Thiên Ly",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất - Đòn tấn công bằng khiên ánh sáng: Đòn tấn công cơ bản tiếp theo của bạn chống lại tướng sẽ tấn công chí mạng gây 160% sát thương và hồi máu cho bạn bằng 125% SMCK cơ bản (+ 6% máu đã mất) (6 (mỗi mục tiêu) giây hồi chiêu).",
+          "segments": [
+            {
+              "text": "Duy nhất - Đòn tấn công bằng khiên ánh sáng: Đòn tấn công cơ bản tiếp theo của bạn chống lại tướng sẽ tấn công chí mạng gây 160% sát thương và hồi máu cho bạn bằng ",
+              "type": "plain"
+            },
+            {
+              "text": "125% SMCK cơ bản",
+              "type": "physical-scaling",
+              "color": "cam"
+            },
+            {
+              "text": " (",
+              "type": "plain"
+            },
+            {
+              "text": "+ 6% máu",
+              "type": "health-scaling",
+              "color": "xanh lá"
+            },
+            {
+              "text": " đã mất) (6 (mỗi mục tiêu) giây hồi chiêu).",
+              "type": "plain"
+            }
+          ],
+          "review_status": "review"
+        }
+      ]
+    },
+    {
+      "slug": "dawnshroud",
+      "name_vi": "Giáp Bình Minh",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất - Người mang bình minh: Nếu bạn ở trong phạm vi 400 đơn vị tính từ tướng địch khi bạn bất động một tướng địch hoặc bị tướng địch bất động, bạn gây 40 (+ 2,5% máu cộng thêm) sát thương phép lên tướng địch ở gần và làm lộ diện chúng trong 3 giây. Trong cùng thời gian, bạn nhận được thêm 20% giáp và kháng phép (thời gian hồi chiêu là 3 giây).",
+          "segments": [
+            {
+              "text": "Duy nhất - Người mang bình minh: Nếu bạn ở trong phạm vi 400 đơn vị tính từ tướng địch khi bạn bất động một tướng địch hoặc bị tướng địch bất động, bạn gây 40 (",
+              "type": "plain"
+            },
+            {
+              "text": "+ 2,5% máu cộng thêm",
+              "type": "health-scaling",
+              "color": "xanh lá"
+            },
+            {
+              "text": ") sát thương phép lên tướng địch ở gần và làm lộ diện chúng trong 3 giây. Trong cùng thời gian, bạn nhận được thêm ",
+              "type": "plain"
+            },
+            {
+              "text": "20% giáp",
+              "type": "armor-scaling",
+              "color": "xanh dương"
+            },
+            {
+              "text": " và kháng phép (thời gian hồi chiêu là 3 giây).",
+              "type": "plain"
+            }
+          ],
+          "review_status": "review"
+        }
+      ]
+    },
+    {
+      "slug": "glacial-shroud",
+      "name_vi": "Giáp Băng Giá",
+      "effects": []
+    },
+    {
+      "slug": "winters-approach",
+      "name_vi": "Giáp Băng Vĩnh Cửu",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Kinh ngạc: Tăng thêm máu bằng 15% năng lượng tối đa. Hoàn lại 15% năng lượng đã sử dụng. Duy nhất – Năng Lượng Tích Điện: Tạo ra một lần sạc sau mỗi 3,3 giây, cộng dồn tối đa 3 lần sạc. Mỗi đòn tấn công cơ bản trên đòn đánh, tiêu hao năng lượng hoặc nhận sát thương từ tướng, quái khủng hoặc trụ sẽ tiêu tốn một điểm tích trữ và cấp +30 năng lượng tối đa, cộng dồn lên tới 700 năng lượng. Biến thành Fimbulwinter với +700 Năng Lượng.",
+          "segments": [
+            {
+              "text": "Duy nhất – Kinh ngạc: Tăng thêm máu bằng ",
+              "type": "plain"
+            },
+            {
+              "text": "15% năng lượng",
+              "type": "mana-scaling",
+              "color": "xanh lam nhạt"
+            },
+            {
+              "text": " tối đa. Hoàn lại ",
+              "type": "plain"
+            },
+            {
+              "text": "15% năng lượng",
+              "type": "mana-scaling",
+              "color": "xanh lam nhạt"
+            },
+            {
+              "text": " đã sử dụng. Duy nhất – Năng Lượng Tích Điện: Tạo ra một lần sạc sau mỗi 3,3 giây, cộng dồn tối đa 3 lần sạc. Mỗi đòn tấn công cơ bản trên đòn đánh, tiêu hao năng lượng hoặc nhận sát thương từ tướng, quái khủng hoặc trụ sẽ tiêu tốn một điểm tích trữ và cấp ",
+              "type": "plain"
+            },
+            {
+              "text": "+30 năng lượng",
+              "type": "mana-scaling",
+              "color": "xanh lam nhạt"
+            },
+            {
+              "text": " tối đa, cộng dồn lên tới ",
+              "type": "plain"
+            },
+            {
+              "text": "700 năng lượng",
+              "type": "mana-scaling",
+              "color": "xanh lam nhạt"
+            },
+            {
+              "text": ". Biến thành Fimbulwinter với ",
+              "type": "plain"
+            },
+            {
+              "text": "+700 Năng Lượng",
+              "type": "mana-scaling",
+              "color": "xanh lam nhạt"
+            },
+            {
+              "text": ".",
+              "type": "plain"
+            }
+          ],
+          "review_status": "review"
+        }
+      ]
+    },
+    {
+      "slug": "wardens-mail",
+      "name_vi": "Giáp Cai Ngục",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Thép Lạnh: Khi bị tấn công bằng đòn đánh cơ bản, làm tê liệt tốc độ đánh của kẻ tấn công đi 15% trong 1,5 giây.",
+          "segments": [
+            {
+              "text": "Duy nhất – Thép Lạnh: Khi bị tấn công bằng đòn đánh cơ bản, làm tê liệt tốc độ đánh của kẻ tấn công đi 15% trong 1,5 giây.",
+              "type": "plain"
+            }
+          ],
+          "review_status": "no-highlight"
+        }
+      ]
+    },
+    {
+      "slug": "thornmail",
+      "name_vi": "Giáp Gai",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Gai: Khi bị tấn công bằng đòn đánh cơ bản, gây 20 (+ 6% giáp cộng thêm) (+ 1% máu cộng thêm) sát thương phép cho kẻ tấn công. Duy nhất – Quấn Quấn: Khi bị tấn công cơ bản của tướng địch hoặc gây bất kỳ sát thương nào lên chúng, bạn gây cho chúng 50% Vết Thương Sâu trong 3 giây.",
+          "segments": [
+            {
+              "text": "Duy nhất – Gai: Khi bị tấn công bằng đòn đánh cơ bản, gây 20 (",
+              "type": "plain"
+            },
+            {
+              "text": "+ 6% giáp cộng thêm",
+              "type": "armor-scaling",
+              "color": "xanh dương"
+            },
+            {
+              "text": ") (",
+              "type": "plain"
+            },
+            {
+              "text": "+ 1% máu cộng thêm",
+              "type": "health-scaling",
+              "color": "xanh lá"
+            },
+            {
+              "text": ") sát thương phép cho kẻ tấn công. Duy nhất – Quấn Quấn: Khi bị tấn công cơ bản của tướng địch hoặc gây bất kỳ sát thương nào lên chúng, bạn gây cho chúng 50% Vết Thương Sâu trong 3 giây.",
+              "type": "plain"
+            }
+          ],
+          "review_status": "review"
+        }
+      ]
+    },
+    {
+      "slug": "experimental-hexplate",
+      "name_vi": "Giáp Hextech Thực Nghiệm",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Tích Điện Hextech: +20 Điểm hồi chiêu cuối. Duy nhất - Tăng Tốc: Khi sử dụng kỹ năng tối thượng của bạn, hãy nhập Tăng Tốc để nhận thêm 40% tốc độ tấn công và 20% tốc độ di chuyển cộng thêm trong 8 giây (thời gian hồi chiêu là 30 giây).",
+          "segments": [
+            {
+              "text": "Duy nhất – Tích Điện Hextech: +20 Điểm hồi chiêu cuối. Duy nhất - Tăng Tốc: Khi sử dụng kỹ năng tối thượng của bạn, hãy nhập Tăng Tốc để nhận thêm 40% tốc độ tấn công và ",
+              "type": "plain"
+            },
+            {
+              "text": "20% tốc độ di chuyển",
+              "type": "movement-speed-scaling",
+              "color": "xanh nhạt"
+            },
+            {
+              "text": " cộng thêm trong 8 giây (thời gian hồi chiêu là 30 giây).",
+              "type": "plain"
+            }
+          ],
+          "review_status": "review"
+        }
+      ]
+    },
+    {
+      "slug": "dead-mans-plate",
+      "name_vi": "Giáp Liệt Sĩ",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Động Lực: Di chuyển tạo ra các điểm cộng dồn Động Lực. Đòn đánh thường tiêu hao toàn bộ điểm Động Lực và điểm cộng dồn giảm dần khi bạn bị hạn chế di chuyển. Mỗi điểm cộng dồn cho 0,4 Tốc Độ Di Chuyển cộng thêm, cộng dồn tối đa 100 lần để nhận tối đa 40 Tốc Độ Di Chuyển cộng thêm. Duy nhất – Nghiền Nát: Đòn đánh thường gây sát thương phép cộng thêm bằng số điểm Động Lực đã tiêu hao. Đòn đánh thường cận chiến tiêu hao tối đa điểm Động Lực còn làm chậm 75% trong 1 giây.",
+          "segments": [
+            {
+              "text": "Duy nhất – Động Lực: Di chuyển tạo ra các điểm cộng dồn Động Lực. Đòn đánh thường tiêu hao toàn bộ điểm Động Lực và điểm cộng dồn giảm dần khi bạn bị hạn chế di chuyển. Mỗi điểm cộng dồn cho ",
+              "type": "plain"
+            },
+            {
+              "text": "0,4 Tốc Độ Di Chuyển",
+              "type": "movement-speed-scaling",
+              "color": "xanh nhạt"
+            },
+            {
+              "text": " cộng thêm, cộng dồn tối đa 100 lần để nhận tối đa ",
+              "type": "plain"
+            },
+            {
+              "text": "40 Tốc Độ Di Chuyển",
+              "type": "movement-speed-scaling",
+              "color": "xanh nhạt"
+            },
+            {
+              "text": " cộng thêm. Duy nhất – Nghiền Nát: Đòn đánh thường gây sát thương phép cộng thêm bằng số điểm Động Lực đã tiêu hao. Đòn đánh thường cận chiến tiêu hao tối đa điểm Động Lực còn làm chậm 75% trong 1 giây.",
+              "type": "plain"
+            }
+          ],
+          "review_status": "review"
+        }
+      ]
+    },
+    {
+      "slug": "chain-vest",
+      "name_vi": "Giáp Lưới",
+      "effects": []
+    },
+    {
+      "slug": "cloth-armor",
+      "name_vi": "Giáp Lụa",
+      "effects": []
+    },
+    {
+      "slug": "warmogs-armor",
+      "name_vi": "Giáp Máu Warmog",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất: Nhận '''Trái tim Warmog's nếu bạn có ít nhất 1250 điểm thưởng''' máu. '''Duy nhất - Trái tim của Warmog: Sau 5 giây không nhận sát thương, bạn sẽ hồi phục tối đa 3,5%'' máu mỗi giây. Duy nhất - May mắn: Hiệu ứng hồi máu, che chắn, hồi phục sức khỏe và hút máu được tăng thêm 30%.",
+          "segments": [
+            {
+              "text": "Duy nhất: Nhận '''Trái tim Warmog's nếu bạn có ít nhất 1250 điểm thưởng''' máu. '''Duy nhất - Trái tim của Warmog: Sau 5 giây không nhận sát thương, bạn sẽ hồi phục tối đa 3,5%'' máu mỗi giây. Duy nhất - May mắn: Hiệu ứng hồi máu, che chắn, hồi phục sức khỏe và hút máu được tăng thêm 30%.",
+              "type": "plain"
+            }
+          ],
+          "review_status": "no-highlight"
+        }
+      ]
+    },
+    {
+      "slug": "winged-moonplate",
+      "name_vi": "Giáp Nguyệt Tộc",
+      "effects": []
+    },
+    {
+      "slug": "amaranths-twinguard",
+      "name_vi": "Giáp Song Sinh Amaranth",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất - Sức bền: Nhận được một điểm sức chịu đựng mỗi giây khi chiến đấu với tướng địch, cộng dồn tối đa 5 lần. Khi đạt mức cộng dồn tối đa, bạn nhận được 20% kích thước, 20% kháng hiệu ứng và 30% giáp và kháng phép cho đến khi kết thúc trận chiến.",
+          "segments": [
+            {
+              "text": "Duy nhất - Sức bền: Nhận được một điểm sức chịu đựng mỗi giây khi chiến đấu với tướng địch, cộng dồn tối đa 5 lần. Khi đạt mức cộng dồn tối đa, bạn nhận được 20% kích thước, 20% kháng hiệu ứng và ",
+              "type": "plain"
+            },
+            {
+              "text": "30% giáp",
+              "type": "armor-scaling",
+              "color": "xanh dương"
+            },
+            {
+              "text": " và kháng phép cho đến khi kết thúc trận chiến.",
+              "type": "plain"
+            }
+          ],
+          "review_status": "review"
+        }
+      ]
+    },
+    {
+      "slug": "seekers-armguard",
+      "name_vi": "Giáp Tay Seeker",
+      "effects": [
+        {
+          "type": "active",
+          "raw": "Duy nhất – Ứ đọng: Nhập trạng thái ứ trong 2,5 giây (thời gian hồi chiêu 150 giây). Ngưng Đọng: Mục tiêu trở nên bất khả xâm phạm và không thể bị nhắm mục tiêu trong khi mất quyền kiểm soát chuyển động, đòn tấn công, khả năng, vật phẩm và phép thuật của họ.",
+          "segments": [
+            {
+              "text": "Duy nhất – Ứ đọng: Nhập trạng thái ứ trong 2,5 giây (thời gian hồi chiêu 150 giây). Ngưng Đọng: Mục tiêu trở nên bất khả xâm phạm và không thể bị nhắm mục tiêu trong khi mất quyền kiểm soát chuyển động, đòn tấn công, khả năng, vật phẩm và phép thuật của họ.",
+              "type": "plain"
+            }
+          ],
+          "review_status": "no-highlight"
+        }
+      ]
+    },
+    {
+      "slug": "force-of-nature",
+      "name_vi": "Giáp Thiên Nhiên",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất - Hấp thụ: Nhận sát thương kỹ năng sẽ tạo ra một điểm cộng dồn Kiên định kéo dài 7 giây, cộng dồn tối đa 4 lần. Các đòn đánh tiếp theo và gây sát thương lên tướng sẽ làm mới điểm cộng dồn. Khi đạt mức cộng dồn tối đa, bạn nhận được thêm 6% tốc độ di chuyển và 70 kháng phép cộng thêm.",
+          "segments": [
+            {
+              "text": "Duy nhất - Hấp thụ: Nhận sát thương kỹ năng sẽ tạo ra một điểm cộng dồn Kiên định kéo dài 7 giây, cộng dồn tối đa 4 lần. Các đòn đánh tiếp theo và gây sát thương lên tướng sẽ làm mới điểm cộng dồn. Khi đạt mức cộng dồn tối đa, bạn nhận được thêm ",
+              "type": "plain"
+            },
+            {
+              "text": "6% tốc độ di chuyển",
+              "type": "movement-speed-scaling",
+              "color": "xanh nhạt"
+            },
+            {
+              "text": " và ",
+              "type": "plain"
+            },
+            {
+              "text": "70 kháng phép",
+              "type": "magic-resist-scaling",
+              "color": "xanh lam"
+            },
+            {
+              "text": " cộng thêm.",
+              "type": "plain"
+            }
+          ],
+          "review_status": "review"
+        }
+      ]
+    },
+    {
+      "slug": "guardian-angel",
+      "name_vi": "Giáp Thiên Thần",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất - Hồi sinh: Sau khi nhận sát thương chí mạng, bạn sẽ hồi sinh trong 4 giây, trải qua trạng thái ngưng trệ (thời gian hồi chiêu 180 giây). Sau đó, bạn hồi phục 50% máu cơ bản và phục hồi 100% năng lượng tối đa.",
+          "segments": [
+            {
+              "text": "Duy nhất - Hồi sinh: Sau khi nhận sát thương chí mạng, bạn sẽ hồi sinh trong 4 giây, trải qua trạng thái ngưng trệ (thời gian hồi chiêu 180 giây). Sau đó, bạn hồi phục ",
+              "type": "plain"
+            },
+            {
+              "text": "50% máu",
+              "type": "health-scaling",
+              "color": "xanh lá"
+            },
+            {
+              "text": " cơ bản và phục hồi ",
+              "type": "plain"
+            },
+            {
+              "text": "100% năng lượng",
+              "type": "mana-scaling",
+              "color": "xanh lam nhạt"
+            },
+            {
+              "text": " tối đa.",
+              "type": "plain"
+            }
+          ],
+          "review_status": "review"
+        }
+      ]
+    },
+    {
+      "slug": "glorious-enchant",
+      "name_vi": "Glorious Enchant",
+      "effects": [
+        {
+          "type": "active",
+          "raw": "Duy nhất – Vinh quang: Nhận thêm 30% tốc độ di chuyển trong 4 giây. Nếu tiếp cận tướng địch, bạn sẽ phát ra sóng xung kích làm chậm kẻ địch ở gần 60% trong 2 giây. Bạn cũng sẽ nhận được 20% kháng hiệu ứng và 20% khả năng chống làm chậm (thời gian hồi chiêu 45 giây; tầm đánh 250).",
+          "segments": [
+            {
+              "text": "Duy nhất – Vinh quang: Nhận thêm ",
+              "type": "plain"
+            },
+            {
+              "text": "30% tốc độ di chuyển",
+              "type": "movement-speed-scaling",
+              "color": "xanh nhạt"
+            },
+            {
+              "text": " trong 4 giây. Nếu tiếp cận tướng địch, bạn sẽ phát ra sóng xung kích làm chậm kẻ địch ở gần 60% trong 2 giây. Bạn cũng sẽ nhận được 20% kháng hiệu ứng và 20% khả năng chống làm chậm (thời gian hồi chiêu 45 giây; tầm đánh 250).",
+              "type": "plain"
+            }
+          ],
+          "review_status": "review"
+        }
+      ]
+    },
+    {
+      "slug": "iceborn-gauntlet",
+      "name_vi": "Găng Tay Băng Giá",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Kiếm Phép: Sau khi sử dụng một kỹ năng, đòn tấn công cơ bản tiếp theo của bạn trong vòng 10 giây sẽ gây thêm sát thương vật lý trên đòn đánh bằng 100% SMCK cơ bản (+ 25% giáp cộng thêm) và cùng sát thương cho kẻ địch xung quanh trong phạm vi 180. Nó cũng tạo ra một trường băng giá bán kính 180 (+ 55% giáp cộng thêm) bên dưới chúng trong 2 giây, làm chậm kẻ địch trong thời gian hồi chiêu 30% (1,5 (sau hiệu ứng) giây). Thiệt hại giảm 50% đối với các công trình.",
+          "segments": [
+            {
+              "text": "Duy nhất – Kiếm Phép: Sau khi sử dụng một kỹ năng, đòn tấn công cơ bản tiếp theo của bạn trong vòng 10 giây sẽ gây thêm sát thương vật lý trên đòn đánh bằng ",
+              "type": "plain"
+            },
+            {
+              "text": "100% SMCK cơ bản",
+              "type": "physical-scaling",
+              "color": "cam"
+            },
+            {
+              "text": " (",
+              "type": "plain"
+            },
+            {
+              "text": "+ 25% giáp cộng thêm",
+              "type": "armor-scaling",
+              "color": "xanh dương"
+            },
+            {
+              "text": ") và cùng sát thương cho kẻ địch xung quanh trong phạm vi 180. Nó cũng tạo ra một trường băng giá bán kính 180 (",
+              "type": "plain"
+            },
+            {
+              "text": "+ 55% giáp cộng thêm",
+              "type": "armor-scaling",
+              "color": "xanh dương"
+            },
+            {
+              "text": ") bên dưới chúng trong 2 giây, làm chậm kẻ địch trong thời gian hồi chiêu 30% (1,5 (sau hiệu ứng) giây). Thiệt hại giảm 50% đối với các công trình.",
+              "type": "plain"
+            }
+          ],
+          "review_status": "review"
+        }
+      ]
+    },
+    {
+      "slug": "brawlers-gloves",
+      "name_vi": "Găng Đấu Sĩ",
+      "effects": []
+    },
+    {
+      "slug": "blade-of-the-ruined-king",
+      "name_vi": "Gươm Suy Vong",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Đòn đánh hủy hoại: Các đòn tấn công cơ bản gây thêm sát thương vật lý trên đòn đánh bằng ( 8% / 6%) máu hiện tại của mục tiêu, tối thiểu là 15 đối với tất cả các đơn vị và tối đa là 100 đối với quái vật. Duy nhất – Hút Máu: Đánh trúng tướng địch bằng 3 đòn đánh thường hoặc kỹ năng trong vòng 2 giây sẽ làm chậm mục tiêu 30% trong 1,5 giây (thời gian hồi chiêu là 30 giây).",
+          "segments": [
+            {
+              "text": "Duy nhất – Đòn đánh hủy hoại: Các đòn tấn công cơ bản gây thêm sát thương vật lý trên đòn đánh bằng ",
+              "type": "plain"
+            },
+            {
+              "type": "role-variant",
+              "variants": [
+                {
+                  "role": "melee",
+                  "label": "Cận chiến",
+                  "value": "8%"
+                },
+                {
+                  "role": "ranged",
+                  "label": "Đánh xa",
+                  "value": "6%"
+                }
+              ]
+            },
+            {
+              "text": " máu hiện tại của mục tiêu, tối thiểu là 15 đối với tất cả các đơn vị và tối đa là 100 đối với quái vật. Duy nhất – Hút Máu: Đánh trúng tướng địch bằng 3 đòn đánh thường hoặc kỹ năng trong vòng 2 giây sẽ làm chậm mục tiêu 30% trong 1,5 giây (thời gian hồi chiêu là 30 giây).",
+              "type": "plain"
+            }
+          ],
+          "review_status": "review"
+        }
+      ]
+    },
+    {
+      "slug": "executioners-calling",
+      "name_vi": "Gươm Đồ Tể",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Đòn đánh tê liệt: Sát thương vật lý gây 40% Vết thương sâu lên tướng địch trong 3 giây.",
+          "segments": [
+            {
+              "text": "Duy nhất – Đòn đánh tê liệt: Sát thương vật lý gây 40% Vết thương sâu lên tướng địch trong 3 giây.",
+              "type": "plain"
+            }
+          ],
+          "review_status": "no-highlight"
+        }
+      ]
+    },
+    {
+      "slug": "bandleglass-mirror",
+      "name_vi": "Gương Thần Bandle",
+      "effects": []
+    },
+    {
+      "slug": "blasting-wand",
+      "name_vi": "Gậy Bùng Nổ",
+      "effects": []
+    },
+    {
+      "slug": "needlessly-large-rod",
+      "name_vi": "Gậy Quá Khổ",
+      "effects": []
+    },
+    {
+      "slug": "cryptbloom",
+      "name_vi": "Hoa Tử Linh",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Sự sống từ cái chết: Khi một tướng mà bạn gây sát thương trong vòng 3 giây chết, một luồng sáng mới lan ra từ xác của họ, phục hồi 100 (+ 20% SMPT) máu cho đồng minh (thời gian hồi chiêu là 60 giây).",
+          "segments": [
+            {
+              "text": "Duy nhất – Sự sống từ cái chết: Khi một tướng mà bạn gây sát thương trong vòng 3 giây chết, một luồng sáng mới lan ra từ xác của họ, phục hồi 100 (",
+              "type": "plain"
+            },
+            {
+              "text": "+ 20% SMPT",
+              "type": "ability-power-scaling",
+              "color": "tím"
+            },
+            {
+              "text": ") máu cho đồng minh (thời gian hồi chiêu là 60 giây).",
+              "type": "plain"
+            }
+          ],
+          "review_status": "review"
+        }
+      ]
+    },
+    {
+      "slug": "overlords-bloodmail",
+      "name_vi": "Huyết Giáp Bạo Chúa",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Bạo chúa: Nhận thêm SMCK bằng 2,5% máu cộng thêm. Duy nhất - Quả báo: Nhận thêm SMCK bằng 0% - 9% (dựa trên lượng máu đã mất) tổng SMCK của bạn từ các nguồn khác.",
+          "segments": [
+            {
+              "text": "Duy nhất – Bạo chúa: Nhận thêm SMCK bằng ",
+              "type": "plain"
+            },
+            {
+              "text": "2,5% máu cộng thêm",
+              "type": "health-scaling",
+              "color": "xanh lá"
+            },
+            {
+              "text": ". Duy nhất - Quả báo: Nhận thêm SMCK bằng 0% - 9% (dựa trên lượng máu đã mất) tổng SMCK của bạn từ các nguồn khác.",
+              "type": "plain"
+            }
+          ],
+          "review_status": "review"
+        }
+      ]
+    },
+    {
+      "slug": "bloodthirster",
+      "name_vi": "Huyết Kiếm",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất - Khiên Huyết Dịch: Chuyển đổi khả năng hồi máu dư thừa từ hút máu của bạn thành một tấm khiên hấp thụ sát thương lên tới 165 - 345 (dựa trên cấp độ)",
+          "segments": [
+            {
+              "text": "Duy nhất - Khiên Huyết Dịch: Chuyển đổi khả năng hồi máu dư thừa từ hút máu của bạn thành một tấm khiên hấp thụ sát thương lên tới 165 - 345 (dựa trên cấp độ)",
+              "type": "plain"
+            }
+          ],
+          "review_status": "no-highlight"
+        }
+      ]
+    },
+    {
+      "slug": "vampiric-scepter",
+      "name_vi": "Huyết Trượng",
+      "effects": []
+    },
+    {
+      "slug": "hollow-radiance",
+      "name_vi": "Hào Quang Tàn Tích",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Thiêu tế: Khi chiến đấu, gây 20 – 30 (dựa trên cấp độ) (+ 1% máu cộng thêm) sát thương phép mỗi giây cho kẻ địch ở gần, tăng lên 130% đối với quái vật và 200% đối với lính (tầm 325). Duy nhất – Hoang tàn: Giết kẻ địch sẽ khiến chúng phát nổ, gây 30 (+2% máu cộng thêm) sát thương phép lên kẻ địch ở gần (tầm 350).",
+          "segments": [
+            {
+              "text": "Duy nhất – Thiêu tế: Khi chiến đấu, gây 20 – 30 (dựa trên cấp độ) (",
+              "type": "plain"
+            },
+            {
+              "text": "+ 1% máu cộng thêm",
+              "type": "health-scaling",
+              "color": "xanh lá"
+            },
+            {
+              "text": ") sát thương phép mỗi giây cho kẻ địch ở gần, tăng lên 130% đối với quái vật và 200% đối với lính (tầm 325). Duy nhất – Hoang tàn: Giết kẻ địch sẽ khiến chúng phát nổ, gây 30 (",
+              "type": "plain"
+            },
+            {
+              "text": "+2% máu cộng thêm",
+              "type": "health-scaling",
+              "color": "xanh lá"
+            },
+            {
+              "text": ") sát thương phép lên kẻ địch ở gần (tầm 350).",
+              "type": "plain"
+            }
+          ],
+          "review_status": "review"
+        }
+      ]
+    },
+    {
+      "slug": "malignance",
+      "name_vi": "Hỏa Khuẩn",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Khinh bỉ: +20 tốc độ cuối cùng. Duy nhất – Hatefog: Sát thương khả năng tối thượng của bạn lên tướng sẽ thiêu rụi mặt đất bên dưới chúng trong 3 giây, gây bỏng cho kẻ địch trong đó gây ra tổng sát thương phép 「 180 (+ 15% SMPT) trong thời gian 」 「 15 (+ 1,25% SMPT) sát thương phép mỗi 0,25 giây 」 và giảm kháng phép của chúng đi 10 (3 (mỗi mục tiêu, bắt đầu khi tạo vùng) thời gian hồi chiêu thứ hai).",
+          "segments": [
+            {
+              "text": "Duy nhất – Khinh bỉ: +20 tốc độ cuối cùng. Duy nhất – Hatefog: Sát thương khả năng tối thượng của bạn lên tướng sẽ thiêu rụi mặt đất bên dưới chúng trong 3 giây, gây bỏng cho kẻ địch trong đó gây ra tổng sát thương phép 「 180 (",
+              "type": "plain"
+            },
+            {
+              "text": "+ 15% SMPT",
+              "type": "ability-power-scaling",
+              "color": "tím"
+            },
+            {
+              "text": ") trong thời gian 」 「 15 (",
+              "type": "plain"
+            },
+            {
+              "text": "+ 1,25% SMPT",
+              "type": "ability-power-scaling",
+              "color": "tím"
+            },
+            {
+              "text": ") sát thương phép mỗi 0,25 giây 」 và giảm kháng phép của chúng đi 10 (3 (mỗi mục tiêu, bắt đầu khi tạo vùng) thời gian hồi chiêu thứ hai).",
+              "type": "plain"
+            }
+          ],
+          "review_status": "review"
+        }
+      ]
+    },
+    {
+      "slug": "kindlegem",
+      "name_vi": "Hỏa Ngọc",
+      "effects": []
+    },
+    {
+      "slug": "ruby-crystal",
+      "name_vi": "Hồng Ngọc",
+      "effects": []
+    },
+    {
+      "slug": "randuins-omen",
+      "name_vi": "Khiên Băng Randuin",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Độc đáo – Khả năng phục hồi: Giảm 30% sát thương nhận vào từ các đòn chí mạng. Duy nhất – Ngược Dòng: Bị tấn công chí mạng bởi sát thương vật lý sẽ tạo ra một điểm cộng dồn trong 5 giây, làm mới ở những đòn đánh tiếp theo và cộng dồn tối đa 4 lần. Mỗi điểm cộng dồn tăng thêm 5% tốc độ di chuyển và 5% kháng làm chậm, tối đa là 20% tốc độ di chuyển cộng thêm và 20% kháng làm chậm",
+          "segments": [
+            {
+              "text": "Độc đáo – Khả năng phục hồi: Giảm 30% sát thương nhận vào từ các đòn chí mạng. Duy nhất – Ngược Dòng: Bị tấn công chí mạng bởi sát thương vật lý sẽ tạo ra một điểm cộng dồn trong 5 giây, làm mới ở những đòn đánh tiếp theo và cộng dồn tối đa 4 lần. Mỗi điểm cộng dồn tăng thêm ",
+              "type": "plain"
+            },
+            {
+              "text": "5% tốc độ di chuyển",
+              "type": "movement-speed-scaling",
+              "color": "xanh nhạt"
+            },
+            {
+              "text": " và ",
+              "type": "plain"
+            },
+            {
+              "text": "5% kháng làm chậm",
+              "type": "slow-resist-scaling",
+              "color": "xanh ngọc lam"
+            },
+            {
+              "text": ", tối đa là ",
+              "type": "plain"
+            },
+            {
+              "text": "20% tốc độ di chuyển",
+              "type": "movement-speed-scaling",
+              "color": "xanh nhạt"
+            },
+            {
+              "text": " cộng thêm và ",
+              "type": "plain"
+            },
+            {
+              "text": "20% kháng làm chậm",
+              "type": "slow-resist-scaling",
+              "color": "xanh ngọc lam"
+            }
+          ],
+          "review_status": "review"
+        }
+      ]
+    },
+    {
+      "slug": "relic-shield",
+      "name_vi": "Khiên Cổ Vật",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Trinh Sát: Bạn gây thêm 1 sát thương lên Vật tổ Mắt được tiết lộ bởi Kính Quét, Mắt Kiểm Soát hoặc Hoa Soi Sáng. Độc đáo – Hạn chế: Bạn kiếm được giảm 50% vàng khi tiêu diệt lính và quái vật. Tiêu diệt lính cũng sẽ cấp 100% vàng tiêu diệt cho đồng minh ở gần. Duy nhất – Cống phẩm: Tạo ra một lần sạc sau mỗi 30 giây, tối đa 3 lần sạc. Tiêu thụ một điểm tích trữ sẽ cấp 65 và hồi máu từ 20 – 80 (dựa trên lượng máu đã mất) và cấp 1 điểm Cống hiến vĩnh viễn cho tướng đồng minh gần nhất. Một số hoạt động nhất định gần tướng đồng minh sẽ tiêu tốn phí: Gây sát thương các đòn tấn công và kỹ năng lên tướng địch và trụ của đối phương. Tấn công lính dưới 65% máu. Điều này cũng thực thi chúng. Khi một tay sai gần đó bị giết trong khi bạn có 3 điểm tích trữ. Điều này cũng cấp 100% vàng tiêu diệt cho đồng minh ở gần. Duy nhất – Nhiệm vụ: Kiếm 750 khi sử dụng vật phẩm Nhiệm vụ để nâng cấp lên Pháo Đài Núi.",
+          "segments": [
+            {
+              "text": "Duy nhất – Trinh Sát: Bạn gây thêm 1 sát thương lên Vật tổ Mắt được tiết lộ bởi Kính Quét, Mắt Kiểm Soát hoặc Hoa Soi Sáng. Độc đáo – Hạn chế: Bạn kiếm được giảm 50% vàng khi tiêu diệt lính và quái vật. Tiêu diệt lính cũng sẽ cấp 100% vàng tiêu diệt cho đồng minh ở gần. Duy nhất – Cống phẩm: Tạo ra một lần sạc sau mỗi 30 giây, tối đa 3 lần sạc. Tiêu thụ một điểm tích trữ sẽ cấp 65 và hồi máu từ 20 – 80 (dựa trên lượng máu đã mất) và cấp 1 điểm Cống hiến vĩnh viễn cho tướng đồng minh gần nhất. Một số hoạt động nhất định gần tướng đồng minh sẽ tiêu tốn phí: Gây sát thương các đòn tấn công và kỹ năng lên tướng địch và trụ của đối phương. Tấn công lính dưới ",
+              "type": "plain"
+            },
+            {
+              "text": "65% máu",
+              "type": "health-scaling",
+              "color": "xanh lá"
+            },
+            {
+              "text": ". Điều này cũng thực thi chúng. Khi một tay sai gần đó bị giết trong khi bạn có 3 điểm tích trữ. Điều này cũng cấp 100% vàng tiêu diệt cho đồng minh ở gần. Duy nhất – Nhiệm vụ: Kiếm 750 khi sử dụng vật phẩm Nhiệm vụ để nâng cấp lên Pháo Đài Núi.",
+              "type": "plain"
+            }
+          ],
+          "review_status": "review"
+        }
+      ]
+    },
+    {
+      "slug": "sunfire-aegis",
+      "name_vi": "Khiên Thái Dương",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Thiêu sống: Khi chiến đấu, gây (+1,5% máu cộng thêm) sát thương phép mỗi giây cho kẻ địch ở gần, tăng lên 130% đối với quái vật và 175% – 250% (dựa trên cấp độ) đối với lính (tầm 325).",
+          "segments": [
+            {
+              "text": "Duy nhất – Thiêu sống: Khi chiến đấu, gây (",
+              "type": "plain"
+            },
+            {
+              "text": "+1,5% máu cộng thêm",
+              "type": "health-scaling",
+              "color": "xanh lá"
+            },
+            {
+              "text": ") sát thương phép mỗi giây cho kẻ địch ở gần, tăng lên 130% đối với quái vật và 175% – 250% (dựa trên cấp độ) đối với lính (tầm 325).",
+              "type": "plain"
+            }
+          ],
+          "review_status": "review"
+        }
+      ]
+    },
+    {
+      "slug": "shurelyas-battlesong",
+      "name_vi": "Khúc Chiến Ca Shurelya",
+      "effects": [
+        {
+          "type": "active",
+          "raw": "Độc đáo - Lời nói đầy cảm hứng: Tăng cho bạn và các đồng minh xung quanh trong phạm vi 800 đơn vị 30% tốc độ di chuyển trong 4 giây (thời gian hồi chiêu là 60 giây).",
+          "segments": [
+            {
+              "text": "Độc đáo - Lời nói đầy cảm hứng: Tăng cho bạn và các đồng minh xung quanh trong phạm vi 800 đơn vị ",
+              "type": "plain"
+            },
+            {
+              "text": "30% tốc độ di chuyển",
+              "type": "movement-speed-scaling",
+              "color": "xanh nhạt"
+            },
+            {
+              "text": " trong 4 giây (thời gian hồi chiêu là 60 giây).",
+              "type": "plain"
+            }
+          ],
+          "review_status": "review"
+        }
+      ]
+    },
+    {
+      "slug": "quicksilver-sash",
+      "name_vi": "Khăn Giải Thuật",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Kiên Trì: Sau khi Thanh Tẩy kết thúc, nhận được 30% Kháng hiệu ứng và 30% kháng làm chậm trong 1,5 giây.",
+          "segments": [
+            {
+              "text": "Duy nhất – Kiên Trì: Sau khi Thanh Tẩy kết thúc, nhận được 30% Kháng hiệu ứng và ",
+              "type": "plain"
+            },
+            {
+              "text": "30% kháng làm chậm",
+              "type": "slow-resist-scaling",
+              "color": "xanh ngọc lam"
+            },
+            {
+              "text": " trong 1,5 giây.",
+              "type": "plain"
+            }
+          ],
+          "review_status": "review"
+        },
+        {
+          "type": "active",
+          "raw": "Duy nhất – Thanh Tẩy: Xóa bỏ tất cả các hiệu ứng kiểm soát đám đông (trừ Dù) và nhận được khả năng miễn nhiễm khống chế trong 0,25 giây (thời gian hồi chiêu là 60 giây).",
+          "segments": [
+            {
+              "text": "Duy nhất – Thanh Tẩy: Xóa bỏ tất cả các hiệu ứng kiểm soát đám đông (trừ Dù) và nhận được khả năng miễn nhiễm khống chế trong 0,25 giây (thời gian hồi chiêu là 60 giây).",
+              "type": "plain"
+            }
+          ],
+          "review_status": "no-highlight"
+        }
+      ]
+    },
+    {
+      "slug": "b-f-sword",
+      "name_vi": "Kiếm B.F.",
+      "effects": []
+    },
+    {
+      "slug": "long-sword",
+      "name_vi": "Kiếm Dài",
+      "effects": []
+    },
+    {
+      "slug": "youmuus-ghostblade",
+      "name_vi": "Kiếm Ma Youmuu",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Động Lực: Tăng (30/20) tốc độ di chuyển khi ra khỏi giao tranh.",
+          "segments": [
+            {
+              "text": "Duy nhất – Động Lực: Tăng ",
+              "type": "plain"
+            },
+            {
+              "type": "role-variant",
+              "variants": [
+                {
+                  "role": "melee",
+                  "label": "Cận chiến",
+                  "value": "30"
+                },
+                {
+                  "role": "ranged",
+                  "label": "Đánh xa",
+                  "value": "20"
+                }
+              ]
+            },
+            {
+              "text": " tốc độ di chuyển khi ra khỏi giao tranh.",
+              "type": "plain"
+            }
+          ],
+          "review_status": "review"
+        }
+      ]
+    },
+    {
+      "slug": "manamune",
+      "name_vi": "Kiếm Manamune",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Kinh ngạc: Tăng thêm SMCK bằng 1,5% năng lượng tối đa. Hoàn lại 15% năng lượng đã sử dụng. Duy nhất – Năng Lượng Tích Điện: Tạo ra một lần sạc sau mỗi 3,3 giây, cộng dồn tối đa 3 lần sạc. Mỗi đòn tấn công cơ bản hoặc tiêu hao năng lượng sẽ tiêu tốn một điểm tích trữ và cấp +20 năng lượng, tích lũy tối đa 700 năng lượng. Biến thành Muramana với +700 Năng Lượng.",
+          "segments": [
+            {
+              "text": "Duy nhất – Kinh ngạc: Tăng thêm SMCK bằng ",
+              "type": "plain"
+            },
+            {
+              "text": "1,5% năng lượng",
+              "type": "mana-scaling",
+              "color": "xanh lam nhạt"
+            },
+            {
+              "text": " tối đa. Hoàn lại ",
+              "type": "plain"
+            },
+            {
+              "text": "15% năng lượng",
+              "type": "mana-scaling",
+              "color": "xanh lam nhạt"
+            },
+            {
+              "text": " đã sử dụng. Duy nhất – Năng Lượng Tích Điện: Tạo ra một lần sạc sau mỗi 3,3 giây, cộng dồn tối đa 3 lần sạc. Mỗi đòn tấn công cơ bản hoặc tiêu hao năng lượng sẽ tiêu tốn một điểm tích trữ và cấp ",
+              "type": "plain"
+            },
+            {
+              "text": "+20 năng lượng",
+              "type": "mana-scaling",
+              "color": "xanh lam nhạt"
+            },
+            {
+              "text": ", tích lũy tối đa ",
+              "type": "plain"
+            },
+            {
+              "text": "700 năng lượng",
+              "type": "mana-scaling",
+              "color": "xanh lam nhạt"
+            },
+            {
+              "text": ". Biến thành Muramana với ",
+              "type": "plain"
+            },
+            {
+              "text": "+700 Năng Lượng",
+              "type": "mana-scaling",
+              "color": "xanh lam nhạt"
+            },
+            {
+              "text": ".",
+              "type": "plain"
+            }
+          ],
+          "review_status": "review"
+        }
+      ]
+    },
+    {
+      "slug": "muramana",
+      "name_vi": "Kiếm Muramana",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Kinh hoàng: Tăng thêm SMCK bằng 2% năng lượng tối đa. Hoàn lại 15% năng lượng đã sử dụng. Duy nhất - Sốc: Các đòn tấn công cơ bản của bạn chống lại tướng gây thêm sát thương vật lý bằng 1,5% năng lượng tối đa và tiêu tốn cùng lượng năng lượng. Sát thương khả năng của bạn lên tướng gây thêm sát thương vật lý bằng 3,5% năng lượng tối đa và tiêu tốn cùng lượng năng lượng. Hiệu ứng này xảy ra một lần mỗi trường hợp.",
+          "segments": [
+            {
+              "text": "Duy nhất – Kinh hoàng: Tăng thêm SMCK bằng ",
+              "type": "plain"
+            },
+            {
+              "text": "2% năng lượng",
+              "type": "mana-scaling",
+              "color": "xanh lam nhạt"
+            },
+            {
+              "text": " tối đa. Hoàn lại ",
+              "type": "plain"
+            },
+            {
+              "text": "15% năng lượng",
+              "type": "mana-scaling",
+              "color": "xanh lam nhạt"
+            },
+            {
+              "text": " đã sử dụng. Duy nhất - Sốc: Các đòn tấn công cơ bản của bạn chống lại tướng gây thêm sát thương vật lý bằng ",
+              "type": "plain"
+            },
+            {
+              "text": "1,5% năng lượng",
+              "type": "mana-scaling",
+              "color": "xanh lam nhạt"
+            },
+            {
+              "text": " tối đa và tiêu tốn cùng lượng năng lượng. Sát thương khả năng của bạn lên tướng gây thêm sát thương vật lý bằng ",
+              "type": "plain"
+            },
+            {
+              "text": "3,5% năng lượng",
+              "type": "mana-scaling",
+              "color": "xanh lam nhạt"
+            },
+            {
+              "text": " tối đa và tiêu tốn cùng lượng năng lượng. Hiệu ứng này xảy ra một lần mỗi trường hợp.",
+              "type": "plain"
+            }
+          ],
+          "review_status": "review"
+        }
+      ]
+    },
+    {
+      "slug": "hexdrinker",
+      "name_vi": "Kiếm Răng Cưa",
+      "effects": []
+    },
+    {
+      "slug": "chempunk-chainsword",
+      "name_vi": "Kiếm Xích Hóa Kỹ",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Trừng phạt: Gây sát thương vật lý lên tướng địch, gây 50% vết thương sâu trong 3 giây.",
+          "segments": [
+            {
+              "text": "Duy nhất – Trừng phạt: Gây sát thương vật lý lên tướng địch, gây 50% vết thương sâu trong 3 giây.",
+              "type": "plain"
+            }
+          ],
+          "review_status": "no-highlight"
+        }
+      ]
+    },
+    {
+      "slug": "serpents-fang",
+      "name_vi": "Kiếm Ác Xà",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Kẻ cướp khiên: Gây sát thương lên tướng địch khiến chúng đau đớn trong 3 giây, làm giảm sức mạnh lá chắn hoạt động của chúng cũng như bất kỳ sức mạnh nào khác mà chúng có được. Tướng cận chiến gây giảm 40% (+ 10% mỗi 100 SMCK cộng thêm), tối đa ở mức 60%. Tướng đánh xa bị giảm 25% (+10% mỗi 100 SMCK cộng thêm), tối đa ở mức 45%.",
+          "segments": [
+            {
+              "text": "Duy nhất – Kẻ cướp khiên: Gây sát thương lên tướng địch khiến chúng đau đớn trong 3 giây, làm giảm sức mạnh lá chắn hoạt động của chúng cũng như bất kỳ sức mạnh nào khác mà chúng có được. Tướng cận chiến gây giảm 40% (+ 10% mỗi ",
+              "type": "plain"
+            },
+            {
+              "text": "100 SMCK",
+              "type": "physical-scaling",
+              "color": "cam"
+            },
+            {
+              "text": " cộng thêm), tối đa ở mức 60%. Tướng đánh xa bị giảm 25% (+10% mỗi ",
+              "type": "plain"
+            },
+            {
+              "text": "100 SMCK",
+              "type": "physical-scaling",
+              "color": "cam"
+            },
+            {
+              "text": " cộng thêm), tối đa ở mức 45%.",
+              "type": "plain"
+            }
+          ],
+          "review_status": "review"
+        }
+      ]
+    },
+    {
+      "slug": "hexoptics-c44",
+      "name_vi": "Kính Ngắm Hextech C44",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Độ phóng đại: Gây 0% – 10% (dựa trên khoảng cách tới mục tiêu) tăng sát thương cơ bản. Khoảng cách được tính từ mép vị trí hiện tại của bạn đến mép vị trí của mục tiêu tại thời điểm chúng bị sát thương. Duy nhất – Mục tiêu phức tạp: Ghi điểm hạ gục tướng địch trong vòng 3 giây sau khi gây sát thương cho chúng sẽ giúp bạn tăng thêm 100 phạm vi tấn công trong 8 giây.",
+          "segments": [
+            {
+              "text": "Duy nhất – Độ phóng đại: Gây 0% – 10% (dựa trên khoảng cách tới mục tiêu) tăng sát thương cơ bản. Khoảng cách được tính từ mép vị trí hiện tại của bạn đến mép vị trí của mục tiêu tại thời điểm chúng bị sát thương. Duy nhất – Mục tiêu phức tạp: Ghi điểm hạ gục tướng địch trong vòng 3 giây sau khi gây sát thương cho chúng sẽ giúp bạn tăng thêm 100 phạm vi tấn công trong 8 giây.",
+              "type": "plain"
+            }
+          ],
+          "review_status": "no-highlight"
+        }
+      ]
+    },
+    {
+      "slug": "horizon-focus",
+      "name_vi": "Kính Nhắm Ma Pháp",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất - Siêu Xa: Sát thương khả năng của bạn lên tướng sẽ gây cho họ bằng Siêu Xa nếu nó được sử dụng từ khoảng cách ít nhất 600 đơn vị. Mục tiêu bị lộ diện và bạn gây thêm 10% sát thương lên chúng trong 8 giây. Duy nhất – Tập trung: Kích hoạt Siêu Xa sẽ làm lộ diện tướng địch xung quanh trong phạm vi 1200 đơn vị trong 3 giây (12 giây hồi chiêu).",
+          "segments": [
+            {
+              "text": "Duy nhất - Siêu Xa: Sát thương khả năng của bạn lên tướng sẽ gây cho họ bằng Siêu Xa nếu nó được sử dụng từ khoảng cách ít nhất 600 đơn vị. Mục tiêu bị lộ diện và bạn gây thêm 10% sát thương lên chúng trong 8 giây. Duy nhất – Tập trung: Kích hoạt Siêu Xa sẽ làm lộ diện tướng địch xung quanh trong phạm vi 1200 đơn vị trong 3 giây (12 giây hồi chiêu).",
+              "type": "plain"
+            }
+          ],
+          "review_status": "no-highlight"
+        }
+      ]
+    },
+    {
+      "slug": "aether-wisp",
+      "name_vi": "Linh Hồn Lạc Lõng",
+      "effects": []
+    },
+    {
+      "slug": "spectral-sickle",
+      "name_vi": "Liềm Ma",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Trinh Sát: Bạn gây thêm 1 sát thương lên Vật tổ Mắt được tiết lộ bởi Kính Quét, Mắt Kiểm Soát hoặc Hoa Soi Sáng. Duy nhất – Đa năng: Nhận 10 SMCK hoặc 20 SMPT (Thích ứng). Độc đáo – Hạn chế: Bạn kiếm được giảm 50% vàng khi tiêu diệt lính và quái vật. Tiêu diệt lính cũng sẽ cấp 100% vàng tiêu diệt cho đồng minh ở gần. Duy nhất – Cống phẩm: Tạo ra một lần sạc sau mỗi 30 giây, tối đa 3 lần sạc. Tiêu thụ một điểm tích trữ sẽ cấp 65 và hồi máu từ 20 – 80 (dựa trên lượng máu đã mất) và cấp 1 điểm Cống hiến vĩnh viễn cho tướng đồng minh gần nhất. Một số hoạt động nhất định gần tướng đồng minh sẽ tiêu tốn phí: Gây sát thương các đòn tấn công và kỹ năng lên tướng địch và trụ của đối phương. Tấn công lính dưới 65% máu. Điều này cũng thực thi chúng. Khi một tay sai gần đó bị giết trong khi bạn có 3 điểm tích trữ. Điều này cũng cấp 100% vàng tiêu diệt cho đồng minh ở gần. Duy nhất – Nhiệm vụ: Kiếm 750 khi sử dụng vật phẩm Nhiệm vụ để nâng cấp lên Liềm Ma Sương.",
+          "segments": [
+            {
+              "text": "Duy nhất – Trinh Sát: Bạn gây thêm 1 sát thương lên Vật tổ Mắt được tiết lộ bởi Kính Quét, Mắt Kiểm Soát hoặc Hoa Soi Sáng. Duy nhất – Đa năng: Nhận ",
+              "type": "plain"
+            },
+            {
+              "text": "10 SMCK",
+              "type": "physical-scaling",
+              "color": "cam"
+            },
+            {
+              "text": " hoặc ",
+              "type": "plain"
+            },
+            {
+              "text": "20 SMPT",
+              "type": "ability-power-scaling",
+              "color": "tím"
+            },
+            {
+              "text": " (Thích ứng). Độc đáo – Hạn chế: Bạn kiếm được giảm 50% vàng khi tiêu diệt lính và quái vật. Tiêu diệt lính cũng sẽ cấp 100% vàng tiêu diệt cho đồng minh ở gần. Duy nhất – Cống phẩm: Tạo ra một lần sạc sau mỗi 30 giây, tối đa 3 lần sạc. Tiêu thụ một điểm tích trữ sẽ cấp 65 và hồi máu từ 20 – 80 (dựa trên lượng máu đã mất) và cấp 1 điểm Cống hiến vĩnh viễn cho tướng đồng minh gần nhất. Một số hoạt động nhất định gần tướng đồng minh sẽ tiêu tốn phí: Gây sát thương các đòn tấn công và kỹ năng lên tướng địch và trụ của đối phương. Tấn công lính dưới ",
+              "type": "plain"
+            },
+            {
+              "text": "65% máu",
+              "type": "health-scaling",
+              "color": "xanh lá"
+            },
+            {
+              "text": ". Điều này cũng thực thi chúng. Khi một tay sai gần đó bị giết trong khi bạn có 3 điểm tích trữ. Điều này cũng cấp 100% vàng tiêu diệt cho đồng minh ở gần. Duy nhất – Nhiệm vụ: Kiếm 750 khi sử dụng vật phẩm Nhiệm vụ để nâng cấp lên Liềm Ma Sương.",
+              "type": "plain"
+            }
+          ],
+          "review_status": "review"
+        }
+      ]
+    },
+    {
+      "slug": "ardent-censer",
+      "name_vi": "Lư Hương Sôi Sục",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất - Lư hương: khi bạn hồi máu hoặc tạo lá chắn cho một tướng đồng minh không phải là chính bạn, trong 6 giây tiếp theo, bạn và đồng minh đó nhận thêm 30% tốc độ đánh và gây thêm 25 sát thương phép mỗi khi bạn tấn công",
+          "segments": [
+            {
+              "text": "Duy nhất - Lư hương: khi bạn hồi máu hoặc tạo lá chắn cho một tướng đồng minh không phải là chính bạn, trong 6 giây tiếp theo, bạn và đồng minh đó nhận thêm ",
+              "type": "plain"
+            },
+            {
+              "text": "30% tốc độ đánh",
+              "type": "attack-speed-scaling",
+              "color": "vàng"
+            },
+            {
+              "text": " và gây thêm 25 sát thương phép mỗi khi bạn tấn công",
+              "type": "plain"
+            }
+          ],
+          "review_status": "review"
+        }
+      ]
+    },
+    {
+      "slug": "essence-reaver",
+      "name_vi": "Lưỡi Hái Linh Hồn",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Kiếm Phép: Sử dụng một kỹ năng khiến đòn tấn công tiếp theo của bạn gây ra 135% SMCK cơ bản (+ 0 – 80 dựa trên cơ hội tấn công chí mạng) sát thương vật lý cộng thêm và hồi lại năng lượng bằng 「50% số đó 」 「67,5% SMCK cơ bản (+0 – 25 dựa trên cơ hội tấn công chí mạng) 」 (1,5 giây hồi chiêu).",
+          "segments": [
+            {
+              "text": "Duy nhất – Kiếm Phép: Sử dụng một kỹ năng khiến đòn tấn công tiếp theo của bạn gây ra ",
+              "type": "plain"
+            },
+            {
+              "text": "135% SMCK cơ bản",
+              "type": "physical-scaling",
+              "color": "cam"
+            },
+            {
+              "text": " (+ 0 – 80 dựa trên cơ hội tấn công chí mạng) sát thương vật lý cộng thêm và hồi lại năng lượng bằng 「50% số đó 」 「",
+              "type": "plain"
+            },
+            {
+              "text": "67,5% SMCK cơ bản",
+              "type": "physical-scaling",
+              "color": "cam"
+            },
+            {
+              "text": " (+0 – 25 dựa trên cơ hội tấn công chí mạng) 」 (1,5 giây hồi chiêu).",
+              "type": "plain"
+            }
+          ],
+          "review_status": "review"
+        }
+      ]
+    },
+    {
+      "slug": "black-mist-scythe",
+      "name_vi": "Lưỡi Hái Sương Đen",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Trinh Sát: Bạn gây thêm 2 sát thương lên Vật tổ Mắt được tiết lộ bởi Kính Quét, Mắt Kiểm Soát hoặc Hoa Soi Sáng. Duy nhất – Đa năng: Nhận thêm 14 SMCK hoặc 28 SMPT (Thích ứng). Duy nhất – Phóng Hồn: Tạo ra một điểm cộng dồn sau mỗi 60 giây, cấp thêm 60, 25 máu và 2 SMCK cộng thêm hoặc 4 SMPT (Thích ứng). Điều này cộng dồn tối đa 10 lần để tạo ra 750, 250 máu cộng thêm và 20 SMCK cộng thêm hoặc 40 SMPT (Thích ứng). Duy nhất – Cống phẩm: Đồng minh có nhiều điểm Cống hiến nhất được coi là Đối tác hoàn hảo. Bạn nhận được 10% tốc độ di chuyển ngoài giao tranh khi đối mặt với Đối tác Hoàn hảo, tăng lên 30% khi ở trên phạm vi 2500.",
+          "segments": [
+            {
+              "text": "Duy nhất – Trinh Sát: Bạn gây thêm 2 sát thương lên Vật tổ Mắt được tiết lộ bởi Kính Quét, Mắt Kiểm Soát hoặc Hoa Soi Sáng. Duy nhất – Đa năng: Nhận thêm ",
+              "type": "plain"
+            },
+            {
+              "text": "14 SMCK",
+              "type": "physical-scaling",
+              "color": "cam"
+            },
+            {
+              "text": " hoặc ",
+              "type": "plain"
+            },
+            {
+              "text": "28 SMPT",
+              "type": "ability-power-scaling",
+              "color": "tím"
+            },
+            {
+              "text": " (Thích ứng). Duy nhất – Phóng Hồn: Tạo ra một điểm cộng dồn sau mỗi 60 giây, cấp thêm 60, ",
+              "type": "plain"
+            },
+            {
+              "text": "25 máu",
+              "type": "health-scaling",
+              "color": "xanh lá"
+            },
+            {
+              "text": " và ",
+              "type": "plain"
+            },
+            {
+              "text": "2 SMCK",
+              "type": "physical-scaling",
+              "color": "cam"
+            },
+            {
+              "text": " cộng thêm hoặc ",
+              "type": "plain"
+            },
+            {
+              "text": "4 SMPT",
+              "type": "ability-power-scaling",
+              "color": "tím"
+            },
+            {
+              "text": " (Thích ứng). Điều này cộng dồn tối đa 10 lần để tạo ra 750, ",
+              "type": "plain"
+            },
+            {
+              "text": "250 máu cộng thêm",
+              "type": "health-scaling",
+              "color": "xanh lá"
+            },
+            {
+              "text": " và ",
+              "type": "plain"
+            },
+            {
+              "text": "20 SMCK",
+              "type": "physical-scaling",
+              "color": "cam"
+            },
+            {
+              "text": " cộng thêm hoặc ",
+              "type": "plain"
+            },
+            {
+              "text": "40 SMPT",
+              "type": "ability-power-scaling",
+              "color": "tím"
+            },
+            {
+              "text": " (Thích ứng). Duy nhất – Cống phẩm: Đồng minh có nhiều điểm Cống hiến nhất được coi là Đối tác hoàn hảo. Bạn nhận được ",
+              "type": "plain"
+            },
+            {
+              "text": "10% tốc độ di chuyển",
+              "type": "movement-speed-scaling",
+              "color": "xanh nhạt"
+            },
+            {
+              "text": " ngoài giao tranh khi đối mặt với Đối tác Hoàn hảo, tăng lên 30% khi ở trên phạm vi 2500.",
+              "type": "plain"
+            }
+          ],
+          "review_status": "review"
+        }
+      ]
+    },
+    {
+      "slug": "bloodletters-curse",
+      "name_vi": "Lời Nguyền Huyết Tự",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Phân hủy Độc Ác: Gây sát thương phép lên tướng địch có kỹ năng sẽ áp dụng một điểm Giảm Độc Ác cho chúng trong 6 giây, cộng dồn tối đa 4 lần và tối đa một lần cho mỗi đòn tấn công cơ bản hoặc kỹ năng cho mỗi lần thi triển mỗi 0,3 giây. Mỗi điểm cộng dồn gây giảm 7,5% kháng phép, tối đa 30% ở 4 điểm cộng dồn.",
+          "segments": [
+            {
+              "text": "Duy nhất – Phân hủy Độc Ác: Gây sát thương phép lên tướng địch có kỹ năng sẽ áp dụng một điểm Giảm Độc Ác cho chúng trong 6 giây, cộng dồn tối đa 4 lần và tối đa một lần cho mỗi đòn tấn công cơ bản hoặc kỹ năng cho mỗi lần thi triển mỗi 0,3 giây. Mỗi điểm cộng dồn gây giảm ",
+              "type": "plain"
+            },
+            {
+              "text": "7,5% kháng phép",
+              "type": "magic-resist-scaling",
+              "color": "xanh lam"
+            },
+            {
+              "text": ", tối đa 30% ở 4 điểm cộng dồn.",
+              "type": "plain"
+            }
+          ],
+          "review_status": "review"
+        }
+      ]
+    },
+    {
+      "slug": "mortal-reminder",
+      "name_vi": "Lời Nhắc Tử Vong",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất - Nhiễm trùng huyết: Gây sát thương vật lý lên tướng địch gây 50% vết thương sâu trong 3 giây.",
+          "segments": [
+            {
+              "text": "Duy nhất - Nhiễm trùng huyết: Gây sát thương vật lý lên tướng địch gây 50% vết thương sâu trong 3 giây.",
+              "type": "plain"
+            }
+          ],
+          "review_status": "no-highlight"
+        }
+      ]
+    },
+    {
+      "slug": "knights-vow",
+      "name_vi": "Lời Thề Hiệp Sĩ",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Cam kết: Khi mua, bạn có thể bầu chọn một nhà vô địch đồng minh được coi là Xứng đáng, tạo thành mối liên kết giữa bạn và họ. Các nhà vô địch có thể theo một Cam kết tại một thời điểm. Duy nhất - Hy sinh: Trong khi Người xứng đáng được trói vào bạn và bạn còn trên 30% máu, hãy chuyển hướng 12% sát thương vật lý và phép thuật giảm nhẹ trước mà họ gây ra cho bạn dưới dạng sát thương tương ứng. Ngoài ra, bạn sẽ hồi máu bằng 10% sát thương sau khi giảm nhẹ mà Xứng đáng gây ra cho tướng (tầm 1200).",
+          "segments": [
+            {
+              "text": "Duy nhất – Cam kết: Khi mua, bạn có thể bầu chọn một nhà vô địch đồng minh được coi là Xứng đáng, tạo thành mối liên kết giữa bạn và họ. Các nhà vô địch có thể theo một Cam kết tại một thời điểm. Duy nhất - Hy sinh: Trong khi Người xứng đáng được trói vào bạn và bạn còn trên ",
+              "type": "plain"
+            },
+            {
+              "text": "30% máu",
+              "type": "health-scaling",
+              "color": "xanh lá"
+            },
+            {
+              "text": ", hãy chuyển hướng 12% sát thương vật lý và phép thuật giảm nhẹ trước mà họ gây ra cho bạn dưới dạng sát thương tương ứng. Ngoài ra, bạn sẽ hồi máu bằng 10% sát thương sau khi giảm nhẹ mà Xứng đáng gây ra cho tướng (tầm 1200).",
+              "type": "plain"
+            }
+          ],
+          "review_status": "review"
+        }
+      ]
+    },
+    {
+      "slug": "phantom-dancer",
+      "name_vi": "Ma Vũ Song Kiếm",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Vũ Điệu Bóng Ma: Đòn tấn công cơ bản tiếp theo của bạn chống lại tướng sẽ nhận cộng dồn Vũ Điệu Bóng Ma trong 6 giây, tối đa 5 điểm. Với mỗi điểm cộng dồn, nhận thêm 6% tốc độ tấn công và 1% tốc độ di chuyển cộng thêm, tổng cộng là 30% tốc độ tấn công cộng thêm và 5% tốc độ di chuyển cộng thêm.",
+          "segments": [
+            {
+              "text": "Duy nhất – Vũ Điệu Bóng Ma: Đòn tấn công cơ bản tiếp theo của bạn chống lại tướng sẽ nhận cộng dồn Vũ Điệu Bóng Ma trong 6 giây, tối đa 5 điểm. Với mỗi điểm cộng dồn, nhận thêm 6% tốc độ tấn công và ",
+              "type": "plain"
+            },
+            {
+              "text": "1% tốc độ di chuyển",
+              "type": "movement-speed-scaling",
+              "color": "xanh nhạt"
+            },
+            {
+              "text": " cộng thêm, tổng cộng là 30% tốc độ tấn công cộng thêm và ",
+              "type": "plain"
+            },
+            {
+              "text": "5% tốc độ di chuyển",
+              "type": "movement-speed-scaling",
+              "color": "xanh nhạt"
+            },
+            {
+              "text": " cộng thêm.",
+              "type": "plain"
+            }
+          ],
+          "review_status": "review"
+        }
+      ]
+    },
+    {
+      "slug": "hextech-alternator",
+      "name_vi": "Máy Phát Hextech",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Revved: Các khả năng gây sát thương và đòn tấn công cường hóa của bạn lên tướng gây 25 – 60 (dựa trên cấp độ) sát thương phép (thời gian hồi chiêu là 20 giây).",
+          "segments": [
+            {
+              "text": "Duy nhất – Revved: Các khả năng gây sát thương và đòn tấn công cường hóa của bạn lên tướng gây 25 – 60 (dựa trên cấp độ) sát thương phép (thời gian hồi chiêu là 20 giây).",
+              "type": "plain"
+            }
+          ],
+          "review_status": "no-highlight"
+        }
+      ]
+    },
+    {
+      "slug": "psychic-projector",
+      "name_vi": "Máy chiếu tâm linh",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Chuyển đổi: Tăng SMPT bằng 3,5% máu cộng thêm, tối đa 400. Duy nhất – Chiếu: Khi bạn có ít nhất 950 máu cộng thêm, nhận thêm giáp bằng 20% SMPT và kháng phép cộng thêm bằng 10% SMPT, cộng dồn tối đa 80 giáp và 40 kháng phép.",
+          "segments": [
+            {
+              "text": "Duy nhất – Chuyển đổi: Tăng SMPT bằng ",
+              "type": "plain"
+            },
+            {
+              "text": "3,5% máu cộng thêm",
+              "type": "health-scaling",
+              "color": "xanh lá"
+            },
+            {
+              "text": ", tối đa 400. Duy nhất – Chiếu: Khi bạn có ít nhất ",
+              "type": "plain"
+            },
+            {
+              "text": "950 máu cộng thêm",
+              "type": "health-scaling",
+              "color": "xanh lá"
+            },
+            {
+              "text": ", nhận thêm giáp bằng ",
+              "type": "plain"
+            },
+            {
+              "text": "20% SMPT",
+              "type": "ability-power-scaling",
+              "color": "tím"
+            },
+            {
+              "text": " và kháng phép cộng thêm bằng ",
+              "type": "plain"
+            },
+            {
+              "text": "10% SMPT",
+              "type": "ability-power-scaling",
+              "color": "tím"
+            },
+            {
+              "text": ", cộng dồn tối đa ",
+              "type": "plain"
+            },
+            {
+              "text": "80 giáp",
+              "type": "armor-scaling",
+              "color": "xanh dương"
+            },
+            {
+              "text": " và ",
+              "type": "plain"
+            },
+            {
+              "text": "40 kháng phép",
+              "type": "magic-resist-scaling",
+              "color": "xanh lam"
+            },
+            {
+              "text": ".",
+              "type": "plain"
+            }
+          ],
+          "review_status": "review"
+        }
+      ]
+    },
+    {
+      "slug": "kraken-slayer",
+      "name_vi": "Móc Diệt Thủy Quái",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Hạ gục: Các đòn tấn công cơ bản khi đánh sẽ tăng cộng dồn trong 3 giây, cộng dồn tối đa 3 lần, tiêu hao để gây ( 150 – 210/120 – 168) (dựa trên cấp độ) sát thương vật lý trên đòn đánh cộng thêm, tăng 0% – 75% (dựa trên lượng máu đã mất của mục tiêu), lên tới ( 255 – 357/204 – 285.6) (dựa trên cấp độ) sát thương vật lý cộng thêm.",
+          "segments": [
+            {
+              "text": "Duy nhất – Hạ gục: Các đòn tấn công cơ bản khi đánh sẽ tăng cộng dồn trong 3 giây, cộng dồn tối đa 3 lần, tiêu hao để gây ( 150 – 210/120 – 168) (dựa trên cấp độ) sát thương vật lý trên đòn đánh cộng thêm, tăng 0% – 75% (dựa trên lượng máu đã mất của mục tiêu), lên tới ( 255 – 357/204 – 285.6) (dựa trên cấp độ) sát thương vật lý cộng thêm.",
+              "type": "plain"
+            }
+          ],
+          "review_status": "no-highlight"
+        }
+      ]
+    },
+    {
+      "slug": "jaurims-fist",
+      "name_vi": "Móng Vuốt Jaurim",
+      "effects": []
+    },
+    {
+      "slug": "steraks-gage",
+      "name_vi": "Móng Vuốt Sterak",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Nặng tay: Nhận thêm SMCK bằng 50% SMCK cơ bản. Duy nhất - Dây cứu sinh: Nếu bạn nhận sát thương khiến máu tối đa của bạn giảm xuống dưới 35%, trước tiên bạn sẽ nhận được một lá chắn tương đương với 75% máu cộng thêm giảm dần trong 5 giây (thời gian hồi chiêu là 70 giây). '''Duy nhất - Sterak's Fury: Triggering Sinh Mệnh''' sẽ tăng kích thước và tăng sức mạnh cho bạn trong 8 giây.",
+          "segments": [
+            {
+              "text": "Duy nhất – Nặng tay: Nhận thêm SMCK bằng ",
+              "type": "plain"
+            },
+            {
+              "text": "50% SMCK cơ bản",
+              "type": "physical-scaling",
+              "color": "cam"
+            },
+            {
+              "text": ". Duy nhất - Dây cứu sinh: Nếu bạn nhận sát thương khiến máu tối đa của bạn giảm xuống dưới 35%, trước tiên bạn sẽ nhận được một lá chắn tương đương với ",
+              "type": "plain"
+            },
+            {
+              "text": "75% máu cộng thêm",
+              "type": "health-scaling",
+              "color": "xanh lá"
+            },
+            {
+              "text": " giảm dần trong 5 giây (thời gian hồi chiêu là 70 giây). '''Duy nhất - Sterak's Fury: Triggering Sinh Mệnh''' sẽ tăng kích thước và tăng sức mạnh cho bạn trong 8 giây.",
+              "type": "plain"
+            }
+          ],
+          "review_status": "review"
+        }
+      ]
+    },
+    {
+      "slug": "rabadons-deathcap",
+      "name_vi": "Mũ Phù Thủy Rabadon",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Quá mức cần thiết: Tăng SMPT thêm 30%.",
+          "segments": [
+            {
+              "text": "Duy nhất – Quá mức cần thiết: Tăng SMPT thêm 30%.",
+              "type": "plain"
+            }
+          ],
+          "review_status": "no-highlight"
+        }
+      ]
+    },
+    {
+      "slug": "yun-tal-wildarrows",
+      "name_vi": "Mũi Tên Hoang Dã Yun Tal",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất - Luyện tập tạo ra sát thương: Các đòn tấn công cơ bản tăng vĩnh viễn ( 0,4% / 0,2%) cơ hội tấn công chí mạng, cộng dồn tối đa ( 63/125) lần (giới hạn ở 25% cơ hội tấn công chí mạng). Duy nhất – Cuồng nhiệt: Tung đòn tấn công cơ bản lên tướng địch giúp bạn tăng thêm 35% tốc độ tấn công trong 6 giây (25 giây hồi chiêu, giảm 1 giây khi trúng đòn và 2 giây nếu đòn tấn công chí mạng).",
+          "segments": [
+            {
+              "text": "Duy nhất - Luyện tập tạo ra sát thương: Các đòn tấn công cơ bản tăng vĩnh viễn ",
+              "type": "plain"
+            },
+            {
+              "type": "role-variant",
+              "variants": [
+                {
+                  "role": "melee",
+                  "label": "Cận chiến",
+                  "value": "0,4%"
+                },
+                {
+                  "role": "ranged",
+                  "label": "Đánh xa",
+                  "value": "0,2%"
+                }
+              ]
+            },
+            {
+              "text": " cơ hội tấn công chí mạng, cộng dồn tối đa ",
+              "type": "plain"
+            },
+            {
+              "type": "role-variant",
+              "variants": [
+                {
+                  "role": "melee",
+                  "label": "Cận chiến",
+                  "value": "63"
+                },
+                {
+                  "role": "ranged",
+                  "label": "Đánh xa",
+                  "value": "125"
+                }
+              ]
+            },
+            {
+              "text": " lần (giới hạn ở 25% cơ hội tấn công chí mạng). Duy nhất – Cuồng nhiệt: Tung đòn tấn công cơ bản lên tướng địch giúp bạn tăng thêm 35% tốc độ tấn công trong 6 giây (25 giây hồi chiêu, giảm 1 giây khi trúng đòn và 2 giây nếu đòn tấn công chí mạng).",
+              "type": "plain"
+            }
+          ],
+          "review_status": "review"
+        }
+      ]
+    },
+    {
+      "slug": "kircheis-shard",
+      "name_vi": "Mảnh Vỡ Kircheis",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Chấn Động: gây thêm 40 sát thương phép lên tướng địch. đòn tấn công giảm thời gian hồi chiêu của Chấn Động đi 1 giây (thời gian hồi chiêu là 25 giây).",
+          "segments": [
+            {
+              "text": "Duy nhất – Chấn Động: gây thêm 40 sát thương phép lên tướng địch. đòn tấn công giảm thời gian hồi chiêu của Chấn Động đi 1 giây (thời gian hồi chiêu là 25 giây).",
+              "type": "plain"
+            }
+          ],
+          "review_status": "no-highlight"
+        }
+      ]
+    },
+    {
+      "slug": "haunting-guise",
+      "name_vi": "Mặt Nạ Ma Ám",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Điên cuồng: Với mỗi giây khi giao chiến với tướng địch, gây thêm 2% sát thương, cộng dồn tối đa 3 lần, tổng cộng là 6%.",
+          "segments": [
+            {
+              "text": "Duy nhất – Điên cuồng: Với mỗi giây khi giao chiến với tướng địch, gây thêm 2% sát thương, cộng dồn tối đa 3 lần, tổng cộng là 6%.",
+              "type": "plain"
+            }
+          ],
+          "review_status": "no-highlight"
+        }
+      ]
+    },
+    {
+      "slug": "abyssal-mask",
+      "name_vi": "Mặt Nạ Vực Thẳm",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Không biến dạng: Sát thương phép lên tướng địch trong phạm vi 650 đơn vị xung quanh bạn tăng thêm 12%.",
+          "segments": [
+            {
+              "text": "Duy nhất – Không biến dạng: Sát thương phép lên tướng địch trong phạm vi 650 đơn vị xung quanh bạn tăng thêm 12%.",
+              "type": "plain"
+            }
+          ],
+          "review_status": "no-highlight"
+        }
+      ]
+    },
+    {
+      "slug": "liandrys-torment",
+      "name_vi": "Mặt Nạ Đọa Đày Liandry",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Torment: Sát thương khả năng và các đòn tấn công cường hóa gây ra vết bỏng gây sát thương phép bằng 2% máu tối đa của mục tiêu trong 3 giây. Duy nhất – Điên cuồng: Gây thêm 2% sát thương mỗi giây khi chiến đấu với tướng địch, tối đa 6% sau 3 giây.",
+          "segments": [
+            {
+              "text": "Duy nhất – Torment: Sát thương khả năng và các đòn tấn công cường hóa gây ra vết bỏng gây sát thương phép bằng ",
+              "type": "plain"
+            },
+            {
+              "text": "2% máu tối đa",
+              "type": "health-scaling",
+              "color": "xanh lá"
+            },
+            {
+              "text": " của mục tiêu trong 3 giây. Duy nhất – Điên cuồng: Gây thêm 2% sát thương mỗi giây khi chiến đấu với tướng địch, tối đa 6% sau 3 giây.",
+              "type": "plain"
+            }
+          ],
+          "review_status": "review"
+        }
+      ]
+    },
+    {
+      "slug": "nashors-tooth",
+      "name_vi": "Nanh Nashor",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Gặm nhấm: Đòn đánh cơ bản lên tướng địch gây thêm 15 (+20% SMPT) sát thương phép.",
+          "segments": [
+            {
+              "text": "Duy nhất – Gặm nhấm: Đòn đánh cơ bản lên tướng địch gây thêm 15 (",
+              "type": "plain"
+            },
+            {
+              "text": "+20% SMPT",
+              "type": "ability-power-scaling",
+              "color": "tím"
+            },
+            {
+              "text": ") sát thương phép.",
+              "type": "plain"
+            }
+          ],
+          "review_status": "review"
+        }
+      ]
+    },
+    {
+      "slug": "void-amethyst",
+      "name_vi": "Ngọc Hư Vô",
+      "effects": []
+    },
+    {
+      "slug": "oblivion-orb",
+      "name_vi": "Ngọc Quên Lãng",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Vết Thương Sâu: Gây sát thương phép lên tướng địch, gây ra 40% Vết Thương Sâu trong 3 giây.",
+          "segments": [
+            {
+              "text": "Duy nhất – Vết Thương Sâu: Gây sát thương phép lên tướng địch, gây ra 40% Vết Thương Sâu trong 3 giây.",
+              "type": "plain"
+            }
+          ],
+          "review_status": "no-highlight"
+        }
+      ]
+    },
+    {
+      "slug": "infinity-orb",
+      "name_vi": "Ngọc Vô Cực",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Cái chết Duy nhất - Không thể tránh khỏi: Các kỹ năng và đòn tấn công được tăng cường sẽ tấn công chí mạng, gây thêm 20% sát thương lên kẻ địch dưới 40% máu.",
+          "segments": [
+            {
+              "text": "Cái chết Duy nhất - Không thể tránh khỏi: Các kỹ năng và đòn tấn công được tăng cường sẽ tấn công chí mạng, gây thêm 20% sát thương lên kẻ địch dưới ",
+              "type": "plain"
+            },
+            {
+              "text": "40% máu",
+              "type": "health-scaling",
+              "color": "xanh lá"
+            },
+            {
+              "text": ".",
+              "type": "plain"
+            }
+          ],
+          "review_status": "review"
+        }
+      ]
+    },
+    {
+      "slug": "spear-of-shojin",
+      "name_vi": "Ngọn Giáo Shojin",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Dragonforce: +20 khả năng tăng tốc cơ bản. Ý Chí Tập Trung Duy Nhất: Gây sát thương lên tướng địch hoặc quái vật sẽ tăng khả năng và sát thương thụ động của bạn thêm 3% trong 6 giây, cộng dồn lên tới 12%.",
+          "segments": [
+            {
+              "text": "Duy nhất – Dragonforce: +20 khả năng tăng tốc cơ bản. Ý Chí Tập Trung Duy Nhất: Gây sát thương lên tướng địch hoặc quái vật sẽ tăng khả năng và sát thương thụ động của bạn thêm 3% trong 6 giây, cộng dồn lên tới 12%.",
+              "type": "plain"
+            }
+          ],
+          "review_status": "no-highlight"
+        }
+      ]
+    },
+    {
+      "slug": "radiant-virtue",
+      "name_vi": "Ngọn Đuốc Thánh Quang",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất - Ánh sáng dẫn đường: Khi sử dụng chiêu cuối, bạn rơi vào trạng thái Siêu việt trong 6 giây, tăng 10% máu tối đa. Bạn cũng phát ra một hào quang có khả năng chữa lành vết thương cho các tướng đồng minh gần đó bằng 「 17,5% lượng máu tối đa của bạn trong suốt thời gian. 」 「 2,5% lượng máu tối đa của bạn mỗi giây. 」 Các tướng đánh xa bị giảm 50% khả năng hồi máu (thời gian hồi chiêu 60 giây; tầm đánh 1200).",
+          "segments": [
+            {
+              "text": "Duy nhất - Ánh sáng dẫn đường: Khi sử dụng chiêu cuối, bạn rơi vào trạng thái Siêu việt trong 6 giây, tăng ",
+              "type": "plain"
+            },
+            {
+              "text": "10% máu tối đa",
+              "type": "health-scaling",
+              "color": "xanh lá"
+            },
+            {
+              "text": ". Bạn cũng phát ra một hào quang có khả năng chữa lành vết thương cho các tướng đồng minh gần đó bằng 「 ",
+              "type": "plain"
+            },
+            {
+              "text": "17,5% lượng máu tối đa",
+              "type": "health-scaling",
+              "color": "xanh lá"
+            },
+            {
+              "text": " của bạn trong suốt thời gian. 」 「 ",
+              "type": "plain"
+            },
+            {
+              "text": "2,5% lượng máu tối đa",
+              "type": "health-scaling",
+              "color": "xanh lá"
+            },
+            {
+              "text": " của bạn mỗi giây. 」 Các tướng đánh xa bị giảm 50% khả năng hồi máu (thời gian hồi chiêu 60 giây; tầm đánh 1200).",
+              "type": "plain"
+            }
+          ],
+          "review_status": "review"
+        }
+      ]
+    },
+    {
+      "slug": "ring-of-revelation",
+      "name_vi": "Nhẫn Khai Sáng",
+      "effects": []
+    },
+    {
+      "slug": "tear-of-the-goddess",
+      "name_vi": "Nước Mắt Nữ Thần",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Kinh ngạc: Hoàn lại 10% năng lượng đã sử dụng. Duy nhất – Năng Lượng Tích Điện: Tạo ra một lần sạc sau mỗi 3,3 giây, tối đa 3 lần sạc. Mỗi lần sử dụng năng lượng sẽ tiêu tốn một khoản năng lượng và cấp +16 năng lượng, tích lũy tối đa 700 năng lượng.",
+          "segments": [
+            {
+              "text": "Duy nhất – Kinh ngạc: Hoàn lại ",
+              "type": "plain"
+            },
+            {
+              "text": "10% năng lượng",
+              "type": "mana-scaling",
+              "color": "xanh lam nhạt"
+            },
+            {
+              "text": " đã sử dụng. Duy nhất – Năng Lượng Tích Điện: Tạo ra một lần sạc sau mỗi 3,3 giây, tối đa 3 lần sạc. Mỗi lần sử dụng năng lượng sẽ tiêu tốn một khoản năng lượng và cấp ",
+              "type": "plain"
+            },
+            {
+              "text": "+16 năng lượng",
+              "type": "mana-scaling",
+              "color": "xanh lam nhạt"
+            },
+            {
+              "text": ", tích lũy tối đa ",
+              "type": "plain"
+            },
+            {
+              "text": "700 năng lượng",
+              "type": "mana-scaling",
+              "color": "xanh lam nhạt"
+            },
+            {
+              "text": ".",
+              "type": "plain"
+            }
+          ],
+          "review_status": "review"
+        }
+      ]
+    },
+    {
+      "slug": "dominiks-regards",
+      "name_vi": "Nỏ Dominik",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Sát Thủ Khổng Lồ: Gây 0% – 12% (dựa trên máu cộng thêm của mục tiêu) tăng sát thương lên tướng địch.",
+          "segments": [
+            {
+              "text": "Duy nhất – Sát Thủ Khổng Lồ: Gây 0% – 12% (dựa trên máu cộng thêm của mục tiêu) tăng sát thương lên tướng địch.",
+              "type": "plain"
+            }
+          ],
+          "review_status": "no-highlight"
+        }
+      ]
+    },
+    {
+      "slug": "fiendhunter-bolts",
+      "name_vi": "Nỏ Săn Quỷ",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Độc đáo – Đêm Canh Thức: +20 Điểm hồi chiêu cuối. Độc đáo – Mở màn: Sau khi sử dụng kỹ năng tối thượng của bạn, 3 đòn tấn công cơ bản tiếp theo của bạn trong vòng 8 giây sẽ nhận được 50% tốc độ tấn công cộng thêm và được trao quyền tấn công chí mạng để gây thêm sát thương 「 (70% + 25,5%). 」 「 85% tổng sát thương chí mạng. 」Nếu một đòn tấn công đã gây ra đòn chí mạng, thì thay vào đó, nó sẽ tấn công chí mạng để gây ra 「(100% + 30%) sát thương cộng thêm 」 「 100% tổng sát thương chí mạng 」 và gây thêm sát thương thực sự bằng 17,5% sát thương của đòn tấn công kích hoạt trước khi giảm nhẹ (thời gian hồi chiêu là 45 giây).",
+          "segments": [
+            {
+              "text": "Độc đáo – Đêm Canh Thức: +20 Điểm hồi chiêu cuối. Độc đáo – Mở màn: Sau khi sử dụng kỹ năng tối thượng của bạn, 3 đòn tấn công cơ bản tiếp theo của bạn trong vòng 8 giây sẽ nhận được 50% tốc độ tấn công cộng thêm và được trao quyền tấn công chí mạng để gây thêm sát thương 「 (70% + 25,5%). 」 「 ",
+              "type": "plain"
+            },
+            {
+              "text": "85% tổng sát thương chí mạng",
+              "type": "critical-damage-scaling",
+              "color": "đỏ cam"
+            },
+            {
+              "text": ". 」Nếu một đòn tấn công đã gây ra đòn chí mạng, thì thay vào đó, nó sẽ tấn công chí mạng để gây ra 「",
+              "type": "plain"
+            },
+            {
+              "text": "(100% + 30%) sát thương cộng thêm",
+              "type": "bonus-damage-scaling",
+              "color": "cam đỏ"
+            },
+            {
+              "text": " 」 「 ",
+              "type": "plain"
+            },
+            {
+              "text": "100% tổng sát thương chí mạng",
+              "type": "critical-damage-scaling",
+              "color": "đỏ cam"
+            },
+            {
+              "text": " 」 và gây thêm sát thương thực sự bằng 17,5% sát thương của đòn tấn công kích hoạt trước khi giảm nhẹ (thời gian hồi chiêu là 45 giây).",
+              "type": "plain"
+            }
+          ],
+          "review_status": "review"
+        }
+      ]
+    },
+    {
+      "slug": "immortal-shieldbow",
+      "name_vi": "Nỏ Tử Thủ",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Dây cứu sinh: Nếu bạn nhận sát thương khiến máu tối đa của bạn giảm xuống dưới 35%, trước tiên bạn sẽ nhận được một lá chắn trong (350 – 650/300 – 550) (dựa trên cấp độ) kéo dài 3 giây (thời gian hồi chiêu 70 giây).",
+          "segments": [
+            {
+              "text": "Duy nhất – Dây cứu sinh: Nếu bạn nhận sát thương khiến máu tối đa của bạn giảm xuống dưới 35%, trước tiên bạn sẽ nhận được một lá chắn trong ",
+              "type": "plain"
+            },
+            {
+              "type": "role-variant",
+              "variants": [
+                {
+                  "role": "melee",
+                  "label": "Cận chiến",
+                  "value": "350–650"
+                },
+                {
+                  "role": "ranged",
+                  "label": "Đánh xa",
+                  "value": "300–550"
+                }
+              ]
+            },
+            {
+              "text": " (dựa trên cấp độ) kéo dài 3 giây (thời gian hồi chiêu 70 giây).",
+              "type": "plain"
+            }
+          ],
+          "review_status": "review"
+        }
+      ]
+    },
+    {
+      "slug": "unending-despair",
+      "name_vi": "Nỗi Tuyệt Vọng Bất Tận",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Đau Khổ: Cứ sau 4 giây trong giao tranh với tướng, bạn hạ gục tướng địch gần đó, gây sát thương phép bằng 3% máu cộng thêm của bạn và hồi máu bằng 250% sát thương sau khi giảm nhẹ gây ra.",
+          "segments": [
+            {
+              "text": "Duy nhất – Đau Khổ: Cứ sau 4 giây trong giao tranh với tướng, bạn hạ gục tướng địch gần đó, gây sát thương phép bằng ",
+              "type": "plain"
+            },
+            {
+              "text": "3% máu cộng thêm",
+              "type": "health-scaling",
+              "color": "xanh lá"
+            },
+            {
+              "text": " của bạn và hồi máu bằng 250% sát thương sau khi giảm nhẹ gây ra.",
+              "type": "plain"
+            }
+          ],
+          "review_status": "review"
+        }
+      ]
+    },
+    {
+      "slug": "sapphire-crystal",
+      "name_vi": "Pha lê sapphire",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Năng Lượng Tích Điện: Tạo ra một lần sạc sau mỗi 4 giây, cộng dồn tối đa 3 lần sạc. Mỗi lần sử dụng năng lượng sẽ tiêu tốn một khoản năng lượng và cấp +5 năng lượng, tích lũy tối đa 250 năng lượng.",
+          "segments": [
+            {
+              "text": "Duy nhất – Năng Lượng Tích Điện: Tạo ra một lần sạc sau mỗi 4 giây, cộng dồn tối đa 3 lần sạc. Mỗi lần sử dụng năng lượng sẽ tiêu tốn một khoản năng lượng và cấp ",
+              "type": "plain"
+            },
+            {
+              "text": "+5 năng lượng",
+              "type": "mana-scaling",
+              "color": "xanh lam nhạt"
+            },
+            {
+              "text": ", tích lũy tối đa ",
+              "type": "plain"
+            },
+            {
+              "text": "250 năng lượng",
+              "type": "mana-scaling",
+              "color": "xanh lam nhạt"
+            },
+            {
+              "text": ".",
+              "type": "plain"
+            }
+          ],
+          "review_status": "review"
+        }
+      ]
+    },
+    {
+      "slug": "stormrazor",
+      "name_vi": "Phong Kiếm",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Độc đáo – Tia chớp: Chuyển động và các đòn tấn công cơ bản của bạn sẽ tạo ra điểm cộng dồn Năng lượng, cộng dồn lên tới 100. Khi đạt điểm Năng lượng tối đa, đòn tấn công cơ bản tiếp theo của bạn sẽ tiêu hao hết chúng để gây thêm 100 sát thương phép và tăng cho bạn 35% tốc độ di chuyển trong 1,5 giây.",
+          "segments": [
+            {
+              "text": "Độc đáo – Tia chớp: Chuyển động và các đòn tấn công cơ bản của bạn sẽ tạo ra điểm cộng dồn Năng lượng, cộng dồn lên tới 100. Khi đạt điểm Năng lượng tối đa, đòn tấn công cơ bản tiếp theo của bạn sẽ tiêu hao hết chúng để gây thêm 100 sát thương phép và tăng cho bạn ",
+              "type": "plain"
+            },
+            {
+              "text": "35% tốc độ di chuyển",
+              "type": "movement-speed-scaling",
+              "color": "xanh nhạt"
+            },
+            {
+              "text": " trong 1,5 giây.",
+              "type": "plain"
+            }
+          ],
+          "review_status": "review"
+        }
+      ]
+    },
+    {
+      "slug": "bulwark-of-the-mountain",
+      "name_vi": "Pháo Đài Sơn Thạch",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Trinh Sát: Bạn gây thêm 2 sát thương lên Vật tổ Mắt được tiết lộ bởi Kính Quét, Mắt Kiểm Soát hoặc Hoa Soi Sáng. Duy nhất – Phóng Hồn: Tạo ra một điểm cộng dồn sau mỗi 60 giây, cấp thêm 60, 25 máu và 2 SMCK cộng thêm hoặc 4 SMPT (Thích ứng). Điều này cộng dồn tối đa 10 lần để tạo ra 750, 250 máu cộng thêm và 20 SMCK cộng thêm hoặc 40 SMPT (Thích ứng). Duy nhất – Cống phẩm: Đồng minh có nhiều điểm Cống hiến nhất được coi là Đối tác hoàn hảo. Bạn nhận được 10% tốc độ di chuyển ngoài giao tranh khi đối mặt với Đối tác Hoàn hảo, tăng lên 30% khi ở trên phạm vi 2500.",
+          "segments": [
+            {
+              "text": "Duy nhất – Trinh Sát: Bạn gây thêm 2 sát thương lên Vật tổ Mắt được tiết lộ bởi Kính Quét, Mắt Kiểm Soát hoặc Hoa Soi Sáng. Duy nhất – Phóng Hồn: Tạo ra một điểm cộng dồn sau mỗi 60 giây, cấp thêm 60, ",
+              "type": "plain"
+            },
+            {
+              "text": "25 máu",
+              "type": "health-scaling",
+              "color": "xanh lá"
+            },
+            {
+              "text": " và ",
+              "type": "plain"
+            },
+            {
+              "text": "2 SMCK",
+              "type": "physical-scaling",
+              "color": "cam"
+            },
+            {
+              "text": " cộng thêm hoặc ",
+              "type": "plain"
+            },
+            {
+              "text": "4 SMPT",
+              "type": "ability-power-scaling",
+              "color": "tím"
+            },
+            {
+              "text": " (Thích ứng). Điều này cộng dồn tối đa 10 lần để tạo ra 750, ",
+              "type": "plain"
+            },
+            {
+              "text": "250 máu cộng thêm",
+              "type": "health-scaling",
+              "color": "xanh lá"
+            },
+            {
+              "text": " và ",
+              "type": "plain"
+            },
+            {
+              "text": "20 SMCK",
+              "type": "physical-scaling",
+              "color": "cam"
+            },
+            {
+              "text": " cộng thêm hoặc ",
+              "type": "plain"
+            },
+            {
+              "text": "40 SMPT",
+              "type": "ability-power-scaling",
+              "color": "tím"
+            },
+            {
+              "text": " (Thích ứng). Duy nhất – Cống phẩm: Đồng minh có nhiều điểm Cống hiến nhất được coi là Đối tác hoàn hảo. Bạn nhận được ",
+              "type": "plain"
+            },
+            {
+              "text": "10% tốc độ di chuyển",
+              "type": "movement-speed-scaling",
+              "color": "xanh nhạt"
+            },
+            {
+              "text": " ngoài giao tranh khi đối mặt với Đối tác Hoàn hảo, tăng lên 30% khi ở trên phạm vi 2500.",
+              "type": "plain"
+            }
+          ],
+          "review_status": "review"
+        }
+      ]
+    },
+    {
+      "slug": "stormsurge",
+      "name_vi": "Quyền Trượng Bão Tố",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Kỵ Sĩ Bão Tố: Gây sát thương lên tướng địch bằng 25% máu tối đa của chúng trong vòng 2,5 giây sẽ khiến chúng bị Squall và tăng thêm 25% tốc độ di chuyển trong 2,5 giây (25 giây (bắt đầu áp dụng) thời gian hồi chiêu). Duy nhất – Squall: Sau 2 giây áp dụng Squall, tấn công mục tiêu bằng tia sét, gây 125 (+10% SMPT) sát thương phép cho chúng. Nếu mục tiêu chết trước khi bị tấn công, chúng sẽ ngay lập tức phát ra một điện trường làm sốc các tướng địch ở gần, gây cùng lượng sát thương và cho bạn 25 điểm.",
+          "segments": [
+            {
+              "text": "Duy nhất – Kỵ Sĩ Bão Tố: Gây sát thương lên tướng địch bằng ",
+              "type": "plain"
+            },
+            {
+              "text": "25% máu tối đa",
+              "type": "health-scaling",
+              "color": "xanh lá"
+            },
+            {
+              "text": " của chúng trong vòng 2,5 giây sẽ khiến chúng bị Squall và tăng thêm ",
+              "type": "plain"
+            },
+            {
+              "text": "25% tốc độ di chuyển",
+              "type": "movement-speed-scaling",
+              "color": "xanh nhạt"
+            },
+            {
+              "text": " trong 2,5 giây (25 giây (bắt đầu áp dụng) thời gian hồi chiêu). Duy nhất – Squall: Sau 2 giây áp dụng Squall, tấn công mục tiêu bằng tia sét, gây 125 (",
+              "type": "plain"
+            },
+            {
+              "text": "+10% SMPT",
+              "type": "ability-power-scaling",
+              "color": "tím"
+            },
+            {
+              "text": ") sát thương phép cho chúng. Nếu mục tiêu chết trước khi bị tấn công, chúng sẽ ngay lập tức phát ra một điện trường làm sốc các tướng địch ở gần, gây cùng lượng sát thương và cho bạn 25 điểm.",
+              "type": "plain"
+            }
+          ],
+          "review_status": "review"
+        }
+      ]
+    },
+    {
+      "slug": "archangels-staff",
+      "name_vi": "Quyền Trượng Thiên Thần",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Kinh ngạc: Tăng thêm SMPT bằng 1% năng lượng tối đa. Hoàn lại 25% năng lượng đã sử dụng. Duy nhất – Năng Lượng Tích Điện: Tạo ra một lần sạc sau mỗi 3,3 giây, tối đa 3 lần sạc. Mỗi lần tiêu hao năng lượng sẽ tiêu tốn một khoản năng lượng và cấp +14 năng lượng, tích lũy tối đa 700 năng lượng. Biến thành Nước Mắt Nữ Thần với +700 Năng Lượng.",
+          "segments": [
+            {
+              "text": "Duy nhất – Kinh ngạc: Tăng thêm SMPT bằng ",
+              "type": "plain"
+            },
+            {
+              "text": "1% năng lượng",
+              "type": "mana-scaling",
+              "color": "xanh lam nhạt"
+            },
+            {
+              "text": " tối đa. Hoàn lại ",
+              "type": "plain"
+            },
+            {
+              "text": "25% năng lượng",
+              "type": "mana-scaling",
+              "color": "xanh lam nhạt"
+            },
+            {
+              "text": " đã sử dụng. Duy nhất – Năng Lượng Tích Điện: Tạo ra một lần sạc sau mỗi 3,3 giây, tối đa 3 lần sạc. Mỗi lần tiêu hao năng lượng sẽ tiêu tốn một khoản năng lượng và cấp ",
+              "type": "plain"
+            },
+            {
+              "text": "+14 năng lượng",
+              "type": "mana-scaling",
+              "color": "xanh lam nhạt"
+            },
+            {
+              "text": ", tích lũy tối đa ",
+              "type": "plain"
+            },
+            {
+              "text": "700 năng lượng",
+              "type": "mana-scaling",
+              "color": "xanh lam nhạt"
+            },
+            {
+              "text": ". Biến thành Nước Mắt Nữ Thần với ",
+              "type": "plain"
+            },
+            {
+              "text": "+700 Năng Lượng",
+              "type": "mana-scaling",
+              "color": "xanh lam nhạt"
+            },
+            {
+              "text": ".",
+              "type": "plain"
+            }
+          ],
+          "review_status": "review"
+        }
+      ]
+    },
+    {
+      "slug": "riftmaker",
+      "name_vi": "Quyền Trượng Ác Thần",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Tham nhũng Hư Không: Đối với mỗi giây khi chiến đấu với tướng, gây thêm 2% sát thương, cộng dồn tối đa 4 lần để có tổng sát thương tăng thêm 8%. Ở mức cộng dồn tối đa, tăng (10% / 6%) Hút Máu Toàn Phần. Duy nhất – Truyền Hư Không: Tăng SMPT bằng 2% Máu cộng thêm.",
+          "segments": [
+            {
+              "text": "Duy nhất – Tham nhũng Hư Không: Đối với mỗi giây khi chiến đấu với tướng, gây thêm 2% sát thương, cộng dồn tối đa 4 lần để có tổng sát thương tăng thêm 8%. Ở mức cộng dồn tối đa, tăng ",
+              "type": "plain"
+            },
+            {
+              "type": "role-variant",
+              "variants": [
+                {
+                  "role": "melee",
+                  "label": "Cận chiến",
+                  "value": "10%"
+                },
+                {
+                  "role": "ranged",
+                  "label": "Đánh xa",
+                  "value": "6%"
+                }
+              ]
+            },
+            {
+              "text": " Hút Máu Toàn Phần. Duy nhất – Truyền Hư Không: Tăng SMPT bằng ",
+              "type": "plain"
+            },
+            {
+              "text": "2% Máu cộng thêm",
+              "type": "health-scaling",
+              "color": "xanh lá"
+            },
+            {
+              "text": ".",
+              "type": "plain"
+            }
+          ],
+          "review_status": "review"
+        }
+      ]
+    },
+    {
+      "slug": "seraphs-embrace",
+      "name_vi": "Quyền Trượng Đại Thiên Sứ",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Kinh ngạc: Tăng SMPT bằng 2% năng lượng tối đa. Hoàn lại 25% năng lượng đã sử dụng. Duy nhất - Dây cứu sinh: Nếu bạn nhận sát thương khiến máu tối đa của bạn giảm xuống dưới 35%, trước tiên bạn sẽ nhận được một lá chắn bằng (16% năng lượng hiện tại) kéo dài 2 giây, tiêu tốn 15% năng lượng hiện tại (thời gian hồi chiêu 70 giây).",
+          "segments": [
+            {
+              "text": "Duy nhất – Kinh ngạc: Tăng SMPT bằng ",
+              "type": "plain"
+            },
+            {
+              "text": "2% năng lượng",
+              "type": "mana-scaling",
+              "color": "xanh lam nhạt"
+            },
+            {
+              "text": " tối đa. Hoàn lại ",
+              "type": "plain"
+            },
+            {
+              "text": "25% năng lượng",
+              "type": "mana-scaling",
+              "color": "xanh lam nhạt"
+            },
+            {
+              "text": " đã sử dụng. Duy nhất - Dây cứu sinh: Nếu bạn nhận sát thương khiến máu tối đa của bạn giảm xuống dưới 35%, trước tiên bạn sẽ nhận được một lá chắn bằng (",
+              "type": "plain"
+            },
+            {
+              "text": "16% năng lượng",
+              "type": "mana-scaling",
+              "color": "xanh lam nhạt"
+            },
+            {
+              "text": " hiện tại) kéo dài 2 giây, tiêu tốn ",
+              "type": "plain"
+            },
+            {
+              "text": "15% năng lượng",
+              "type": "mana-scaling",
+              "color": "xanh lam nhạt"
+            },
+            {
+              "text": " hiện tại (thời gian hồi chiêu 70 giây).",
+              "type": "plain"
+            }
+          ],
+          "review_status": "review"
+        }
+      ]
+    },
+    {
+      "slug": "morellonomicon",
+      "name_vi": "Quỷ Thư Morello",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Phiền não: Gây sát thương phép lên tướng địch, gây 50% vết thương sâu trong 3 giây.",
+          "segments": [
+            {
+              "text": "Duy nhất – Phiền não: Gây sát thương phép lên tướng địch, gây 50% vết thương sâu trong 3 giây.",
+              "type": "plain"
+            }
+          ],
+          "review_status": "no-highlight"
+        }
+      ]
+    },
+    {
+      "slug": "hearthbound-axe",
+      "name_vi": "Rìu Nhanh Nhẹn",
+      "effects": []
+    },
+    {
+      "slug": "black-cleaver",
+      "name_vi": "Rìu Đen",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Tàn Phá: Gây sát thương vật lý lên tướng địch, giảm 6% giáp trong 6 giây, làm mới ở các đòn đánh tiếp theo và cộng dồn tối đa 5 lần để giảm 30%. Duy nhất – Đuổi theo: Các đòn đánh cơ bản tăng thêm tốc độ di chuyển (20/10) trong 2 giây. Bạn cũng nhận được (40/20) tốc độ di chuyển cộng thêm về phía kẻ thù có số điểm Tàn Phá tối đa.",
+          "segments": [
+            {
+              "text": "Duy nhất – Tàn Phá: Gây sát thương vật lý lên tướng địch, giảm ",
+              "type": "plain"
+            },
+            {
+              "text": "6% giáp",
+              "type": "armor-scaling",
+              "color": "xanh dương"
+            },
+            {
+              "text": " trong 6 giây, làm mới ở các đòn đánh tiếp theo và cộng dồn tối đa 5 lần để giảm 30%. Duy nhất – Đuổi theo: Các đòn đánh cơ bản tăng thêm tốc độ di chuyển ",
+              "type": "plain"
+            },
+            {
+              "type": "role-variant",
+              "variants": [
+                {
+                  "role": "melee",
+                  "label": "Cận chiến",
+                  "value": "20"
+                },
+                {
+                  "role": "ranged",
+                  "label": "Đánh xa",
+                  "value": "10"
+                }
+              ]
+            },
+            {
+              "text": " trong 2 giây. Bạn cũng nhận được ",
+              "type": "plain"
+            },
+            {
+              "type": "role-variant",
+              "variants": [
+                {
+                  "role": "melee",
+                  "label": "Cận chiến",
+                  "value": "40"
+                },
+                {
+                  "role": "ranged",
+                  "label": "Đánh xa",
+                  "value": "20"
+                }
+              ]
+            },
+            {
+              "text": " tốc độ di chuyển cộng thêm về phía kẻ thù có số điểm Tàn Phá tối đa.",
+              "type": "plain"
+            }
+          ],
+          "review_status": "review"
+        }
+      ]
+    },
+    {
+      "slug": "titanic-hydra",
+      "name_vi": "Rìu Đại Mãng Xà",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất - Cleave: Đòn tấn công cơ bản tiếp theo của bạn sẽ gây thêm sát thương vật lý bằng 25 (+ 3% máu cộng thêm) và 80 (+ 10% máu cộng thêm) sát thương vật lý cho những kẻ địch khác theo hình nón 550 tầm về hướng của mục tiêu chính. Người sử dụng tầm xa gây 75% sát thương (thời gian hồi chiêu là 1,75 giây).",
+          "segments": [
+            {
+              "text": "Duy nhất - Cleave: Đòn tấn công cơ bản tiếp theo của bạn sẽ gây thêm sát thương vật lý bằng 25 (",
+              "type": "plain"
+            },
+            {
+              "text": "+ 3% máu cộng thêm",
+              "type": "health-scaling",
+              "color": "xanh lá"
+            },
+            {
+              "text": ") và 80 (",
+              "type": "plain"
+            },
+            {
+              "text": "+ 10% máu cộng thêm",
+              "type": "health-scaling",
+              "color": "xanh lá"
+            },
+            {
+              "text": ") sát thương vật lý cho những kẻ địch khác theo hình nón 550 tầm về hướng của mục tiêu chính. Người sử dụng tầm xa gây 75% sát thương (thời gian hồi chiêu là 1,75 giây).",
+              "type": "plain"
+            }
+          ],
+          "review_status": "review"
+        }
+      ]
+    },
+    {
+      "slug": "zeal",
+      "name_vi": "Song Kiếm",
+      "effects": []
+    },
+    {
+      "slug": "lich-bane",
+      "name_vi": "Song Kiếm Tai Ương",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Kiếm Phép: Sau khi sử dụng một kỹ năng, đòn tấn công cơ bản tiếp theo của bạn trong vòng 10 giây sẽ gây thêm sát thương phép trên đòn đánh bằng 75% SMCK cơ bản (+ 50% SMPT) (1,5 (sau hiệu ứng) thời gian hồi chiêu). Thiệt hại giảm xuống 50% đối với các công trình.",
+          "segments": [
+            {
+              "text": "Duy nhất – Kiếm Phép: Sau khi sử dụng một kỹ năng, đòn tấn công cơ bản tiếp theo của bạn trong vòng 10 giây sẽ gây thêm sát thương phép trên đòn đánh bằng ",
+              "type": "plain"
+            },
+            {
+              "text": "75% SMCK cơ bản",
+              "type": "physical-scaling",
+              "color": "cam"
+            },
+            {
+              "text": " (",
+              "type": "plain"
+            },
+            {
+              "text": "+ 50% SMPT",
+              "type": "ability-power-scaling",
+              "color": "tím"
+            },
+            {
+              "text": ") (1,5 (sau hiệu ứng) thời gian hồi chiêu). Thiệt hại giảm xuống 50% đối với các công trình.",
+              "type": "plain"
+            }
+          ],
+          "review_status": "review"
+        }
+      ]
+    },
+    {
+      "slug": "mejais-soulstealer",
+      "name_vi": "Sách Chiêu Hồn Mejai",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Vinh Quang: Tạo (3/4) điểm cộng dồn cho mỗi lần tiêu diệt tướng và 2 điểm cộng dồn cho mỗi lần hỗ trợ, cộng dồn tối đa 30. Mất 10 điểm khi chết. Duy nhất – Sợ hãi: Đối với mỗi điểm Vinh quang, bạn nhận được 5 SMPT, tối đa 150. Bạn cũng nhận được 10% tốc độ di chuyển cộng thêm khi bạn có ít nhất 10 điểm cộng dồn.",
+          "segments": [
+            {
+              "text": "Duy nhất – Vinh Quang: Tạo ",
+              "type": "plain"
+            },
+            {
+              "type": "role-variant",
+              "variants": [
+                {
+                  "role": "melee",
+                  "label": "Cận chiến",
+                  "value": "3"
+                },
+                {
+                  "role": "ranged",
+                  "label": "Đánh xa",
+                  "value": "4"
+                }
+              ]
+            },
+            {
+              "text": " điểm cộng dồn cho mỗi lần tiêu diệt tướng và 2 điểm cộng dồn cho mỗi lần hỗ trợ, cộng dồn tối đa 30. Mất 10 điểm khi chết. Duy nhất – Sợ hãi: Đối với mỗi điểm Vinh quang, bạn nhận được ",
+              "type": "plain"
+            },
+            {
+              "text": "5 SMPT",
+              "type": "ability-power-scaling",
+              "color": "tím"
+            },
+            {
+              "text": ", tối đa 150. Bạn cũng nhận được ",
+              "type": "plain"
+            },
+            {
+              "text": "10% tốc độ di chuyển",
+              "type": "movement-speed-scaling",
+              "color": "xanh nhạt"
+            },
+            {
+              "text": " cộng thêm khi bạn có ít nhất 10 điểm cộng dồn.",
+              "type": "plain"
+            }
+          ],
+          "review_status": "review"
+        }
+      ]
+    },
+    {
+      "slug": "amplifying-tome",
+      "name_vi": "Sách Cũ",
+      "effects": []
+    },
+    {
+      "slug": "fiendish-codex",
+      "name_vi": "Sách Quỷ",
+      "effects": []
+    },
+    {
+      "slug": "the-collector",
+      "name_vi": "Súng Hải Tặc",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Tử vong và Thuế: Khi bạn gây sát thương khiến tướng địch giảm xuống dưới 5% máu tối đa của họ, bạn sẽ xử tử họ. Tiêu diệt tướng giúp bạn có thêm 25 điểm và tăng vĩnh viễn ngưỡng thực hiện thêm 0,1%.",
+          "segments": [
+            {
+              "text": "Duy nhất – Tử vong và Thuế: Khi bạn gây sát thương khiến tướng địch giảm xuống dưới ",
+              "type": "plain"
+            },
+            {
+              "text": "5% máu tối đa",
+              "type": "health-scaling",
+              "color": "xanh lá"
+            },
+            {
+              "text": " của họ, bạn sẽ xử tử họ. Tiêu diệt tướng giúp bạn có thêm 25 điểm và tăng vĩnh viễn ngưỡng thực hiện thêm 0,1%.",
+              "type": "plain"
+            }
+          ],
+          "review_status": "review"
+        }
+      ]
+    },
+    {
+      "slug": "trinity-force",
+      "name_vi": "Tam Hợp Kiếm",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Kiếm Phép: Sau khi sử dụng một kỹ năng, đòn tấn công cơ bản tiếp theo của bạn trong vòng 10 giây sẽ gây thêm sát thương vật lý trên đòn đánh bằng 200% SMCK cơ bản (1,5 (sau hiệu ứng) giây hồi chiêu). Thiệt hại giảm xuống 50% đối với các công trình. Duy nhất – Dũng cảm: Các đòn tấn công cơ bản tăng thêm tốc độ di chuyển (20/10) trong 2 giây.",
+          "segments": [
+            {
+              "text": "Duy nhất – Kiếm Phép: Sau khi sử dụng một kỹ năng, đòn tấn công cơ bản tiếp theo của bạn trong vòng 10 giây sẽ gây thêm sát thương vật lý trên đòn đánh bằng ",
+              "type": "plain"
+            },
+            {
+              "text": "200% SMCK cơ bản",
+              "type": "physical-scaling",
+              "color": "cam"
+            },
+            {
+              "text": " (1,5 (sau hiệu ứng) giây hồi chiêu). Thiệt hại giảm xuống 50% đối với các công trình. Duy nhất – Dũng cảm: Các đòn tấn công cơ bản tăng thêm tốc độ di chuyển ",
+              "type": "plain"
+            },
+            {
+              "type": "role-variant",
+              "variants": [
+                {
+                  "role": "melee",
+                  "label": "Cận chiến",
+                  "value": "20"
+                },
+                {
+                  "role": "ranged",
+                  "label": "Đánh xa",
+                  "value": "10"
+                }
+              ]
+            },
+            {
+              "text": " trong 2 giây.",
+              "type": "plain"
+            }
+          ],
+          "review_status": "review"
+        }
+      ]
+    },
+    {
+      "slug": "gargoyle-stoneplate",
+      "name_vi": "Thú Tượng Thạch Giáp",
+      "effects": [
+        {
+          "type": "active",
+          "raw": "Duy nhất – Tấm giáp đá: Nhận một lá chắn bằng 100 (+9% máu cộng thêm) giảm dần trong 2,5 giây (60 giây hồi chiêu).",
+          "segments": [
+            {
+              "text": "Duy nhất – Tấm giáp đá: Nhận một lá chắn bằng 100 (",
+              "type": "plain"
+            },
+            {
+              "text": "+9% máu cộng thêm",
+              "type": "health-scaling",
+              "color": "xanh lá"
+            },
+            {
+              "text": ") giảm dần trong 2,5 giây (60 giây hồi chiêu).",
+              "type": "plain"
+            }
+          ],
+          "review_status": "review"
+        }
+      ]
+    },
+    {
+      "slug": "seryldas-grudge",
+      "name_vi": "Thương Phục Hận Serylda",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất - Băng giá: Sát thương khả năng và các đòn tấn công tăng cường của bạn làm chậm các đơn vị bị ảnh hưởng dưới 60% lượng máu tối đa của bạn đi 30% trong 1 giây.",
+          "segments": [
+            {
+              "text": "Duy nhất - Băng giá: Sát thương khả năng và các đòn tấn công tăng cường của bạn làm chậm các đơn vị bị ảnh hưởng dưới ",
+              "type": "plain"
+            },
+            {
+              "text": "60% lượng máu tối đa",
+              "type": "health-scaling",
+              "color": "xanh lá"
+            },
+            {
+              "text": " của bạn đi 30% trong 1 giây.",
+              "type": "plain"
+            }
+          ],
+          "review_status": "review"
+        }
+      ]
+    },
+    {
+      "slug": "sheen",
+      "name_vi": "Thủy Kiếm",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Kiếm Phép: Sau khi sử dụng một kỹ năng, đòn tấn công cơ bản tiếp theo của bạn trong vòng 10 giây sẽ gây thêm sát thương vật lý trên đòn đánh bằng 100% SMCK cơ bản (1,5 (sau hiệu ứng) giây hồi chiêu). Thiệt hại giảm xuống 50% đối với các công trình.",
+          "segments": [
+            {
+              "text": "Duy nhất – Kiếm Phép: Sau khi sử dụng một kỹ năng, đòn tấn công cơ bản tiếp theo của bạn trong vòng 10 giây sẽ gây thêm sát thương vật lý trên đòn đánh bằng ",
+              "type": "plain"
+            },
+            {
+              "text": "100% SMCK cơ bản",
+              "type": "physical-scaling",
+              "color": "cam"
+            },
+            {
+              "text": " (1,5 (sau hiệu ứng) giây hồi chiêu). Thiệt hại giảm xuống 50% đối với các công trình.",
+              "type": "plain"
+            }
+          ],
+          "review_status": "review"
+        }
+      ]
+    },
+    {
+      "slug": "frozen-heart",
+      "name_vi": "Tim Băng",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "'''Duy nhất - Sự vuốt ve của mùa đông:''' Giảm 25% tốc độ tấn công của tướng địch trong phạm vi 650 đơn vị.",
+          "segments": [
+            {
+              "text": "'''Duy nhất - Sự vuốt ve của mùa đông:''' Giảm 25% tốc độ tấn công của tướng địch trong phạm vi 650 đơn vị.",
+              "type": "plain"
+            }
+          ],
+          "review_status": "no-highlight"
+        }
+      ]
+    },
+    {
+      "slug": "echoes-of-helia",
+      "name_vi": "Tiếng Vọng Helia",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Linh Hồn Hút Hồn: Nhận 30% sát thương giảm nhẹ gây ra cho tướng dưới dạng Linh Hồn Tích Điện, lên tới 80 – 250 (dựa trên cấp độ). Hồi máu hoặc tạo lá chắn cho một tướng đồng minh (không bao gồm bản thân bạn) tiêu hao toàn bộ năng lượng để hồi máu cho họ bằng số lượng tiêu hao",
+          "segments": [
+            {
+              "text": "Duy nhất – Linh Hồn Hút Hồn: Nhận 30% sát thương giảm nhẹ gây ra cho tướng dưới dạng Linh Hồn Tích Điện, lên tới 80 – 250 (dựa trên cấp độ). Hồi máu hoặc tạo lá chắn cho một tướng đồng minh (không bao gồm bản thân bạn) tiêu hao toàn bộ năng lượng để hồi máu cho họ bằng số lượng tiêu hao",
+              "type": "plain"
+            }
+          ],
+          "review_status": "no-highlight"
+        }
+      ]
+    },
+    {
+      "slug": "fated-ashes",
+      "name_vi": "Tro Tàn Định Mệnh",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Thiêu Đốt: Gây sát thương khả năng sẽ đốt cháy kẻ địch, khiến chúng chịu 5 sát thương phép trong 3 giây. Gây thêm 15 sát thương phép lên quái vật",
+          "segments": [
+            {
+              "text": "Duy nhất – Thiêu Đốt: Gây sát thương khả năng sẽ đốt cháy kẻ địch, khiến chúng chịu 5 sát thương phép trong 3 giây. Gây thêm 15 sát thương phép lên quái vật",
+              "type": "plain"
+            }
+          ],
+          "review_status": "no-highlight"
+        }
+      ]
+    },
+    {
+      "slug": "heartsteel",
+      "name_vi": "Trái Tim Khổng Thần",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy Nhất – Tiêu Thụ Khổng Lồ: Tướng địch trong phạm vi 700 đơn vị sẽ tạo ra cộng dồn trong 2,5 giây, cộng dồn tối đa 6 lần. Đòn tấn công cơ bản tiếp theo của bạn chống lại mục tiêu có cộng dồn tối đa sẽ tiêu hao tất cả để gây thêm 140 (+ 3,5% máu tối đa) sát thương vật lý trên đòn đánh và cấp cho bạn lượng máu cộng thêm vĩnh viễn bằng 「 15% lượng 」 「 21 (+ 0,525% máu tối đa) 」 (20 giây hồi chiêu cho mỗi mục tiêu).",
+          "segments": [
+            {
+              "text": "Duy Nhất – Tiêu Thụ Khổng Lồ: Tướng địch trong phạm vi 700 đơn vị sẽ tạo ra cộng dồn trong 2,5 giây, cộng dồn tối đa 6 lần. Đòn tấn công cơ bản tiếp theo của bạn chống lại mục tiêu có cộng dồn tối đa sẽ tiêu hao tất cả để gây thêm 140 (",
+              "type": "plain"
+            },
+            {
+              "text": "+ 3,5% máu tối đa",
+              "type": "health-scaling",
+              "color": "xanh lá"
+            },
+            {
+              "text": ") sát thương vật lý trên đòn đánh và cấp cho bạn lượng máu cộng thêm vĩnh viễn bằng 「 15% lượng 」 「 21 (",
+              "type": "plain"
+            },
+            {
+              "text": "+ 0,525% máu tối đa",
+              "type": "health-scaling",
+              "color": "xanh lá"
+            },
+            {
+              "text": ") 」 (20 giây hồi chiêu cho mỗi mục tiêu).",
+              "type": "plain"
+            }
+          ],
+          "review_status": "review"
+        }
+      ]
+    },
+    {
+      "slug": "imperial-mandate",
+      "name_vi": "Trát Lệnh Đế Vương",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Độc đáo – Kiểm soát: khả năng kiểm soát đám đông của bạn tăng 20 tốc độ khả năng. Duy nhất – Lệnh: Khả năng làm bất động tướng địch đánh dấu chúng trong 4 giây. khiến chúng phải nhận thêm 7% sát thương",
+          "segments": [
+            {
+              "text": "Độc đáo – Kiểm soát: khả năng kiểm soát đám đông của bạn tăng 20 tốc độ khả năng. Duy nhất – Lệnh: Khả năng làm bất động tướng địch đánh dấu chúng trong 4 giây. khiến chúng phải nhận thêm 7% sát thương",
+              "type": "plain"
+            }
+          ],
+          "review_status": "no-highlight"
+        }
+      ]
+    },
+    {
+      "slug": "rylais-crystal-scepter",
+      "name_vi": "Trượng Băng Rylai",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Băng giá: Các khả năng chủ động gây sát thương và đòn tấn công cường hóa của bạn làm chậm kẻ địch trúng đòn 30% trong 0,75 giây.",
+          "segments": [
+            {
+              "text": "Duy nhất – Băng giá: Các khả năng chủ động gây sát thương và đòn tấn công cường hóa của bạn làm chậm kẻ địch trúng đòn 30% trong 0,75 giây.",
+              "type": "plain"
+            }
+          ],
+          "review_status": "no-highlight"
+        }
+      ]
+    },
+    {
+      "slug": "void-staff",
+      "name_vi": "Trượng Hư Vô",
+      "effects": []
+    },
+    {
+      "slug": "staff-of-flowing-water",
+      "name_vi": "Trượng Lưu Thủy",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Tốc độ: Hồi máu hoặc tạo khiên cho một tướng đồng minh khác mang lại cho cả hai bạn 15 tốc độ khả năng và 40 SMPT trong 6 giây.",
+          "segments": [
+            {
+              "text": "Duy nhất – Tốc độ: Hồi máu hoặc tạo khiên cho một tướng đồng minh khác mang lại cho cả hai bạn 15 tốc độ khả năng và ",
+              "type": "plain"
+            },
+            {
+              "text": "40 SMPT",
+              "type": "ability-power-scaling",
+              "color": "tím"
+            },
+            {
+              "text": " trong 6 giây.",
+              "type": "plain"
+            }
+          ],
+          "review_status": "review"
+        }
+      ]
+    },
+    {
+      "slug": "rod-of-ages",
+      "name_vi": "Trượng Trường Sinh",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Vĩnh cửu: Phục hồi năng lượng bằng 20% ​​sát thương nhận vào từ tướng và hồi máu bằng 20% ​​năng lượng đã tiêu tốn, tối đa 25 mỗi lần dùng; khả năng chuyển đổi chỉ có thể hồi phục tối đa 25 lần mỗi giây. Duy nhất – Cựu chiến binh: Vật phẩm này nhận thêm 20 máu, 40 năng lượng cộng thêm và 4 SMPT mỗi 15 giây, cộng dồn tối đa 10 lần để có tối đa 150 máu cộng thêm, 300 năng lượng cộng thêm và 40 SMPT.",
+          "segments": [
+            {
+              "text": "Duy nhất – Vĩnh cửu: Phục hồi năng lượng bằng 20% ​​sát thương nhận vào từ tướng và hồi máu bằng 20% ​​năng lượng đã tiêu tốn, tối đa 25 mỗi lần dùng; khả năng chuyển đổi chỉ có thể hồi phục tối đa 25 lần mỗi giây. Duy nhất – Cựu chiến binh: Vật phẩm này nhận thêm ",
+              "type": "plain"
+            },
+            {
+              "text": "20 máu",
+              "type": "health-scaling",
+              "color": "xanh lá"
+            },
+            {
+              "text": ", ",
+              "type": "plain"
+            },
+            {
+              "text": "40 năng lượng",
+              "type": "mana-scaling",
+              "color": "xanh lam nhạt"
+            },
+            {
+              "text": " cộng thêm và ",
+              "type": "plain"
+            },
+            {
+              "text": "4 SMPT",
+              "type": "ability-power-scaling",
+              "color": "tím"
+            },
+            {
+              "text": " mỗi 15 giây, cộng dồn tối đa 10 lần để có tối đa ",
+              "type": "plain"
+            },
+            {
+              "text": "150 máu cộng thêm",
+              "type": "health-scaling",
+              "color": "xanh lá"
+            },
+            {
+              "text": ", ",
+              "type": "plain"
+            },
+            {
+              "text": "300 năng lượng",
+              "type": "mana-scaling",
+              "color": "xanh lam nhạt"
+            },
+            {
+              "text": " cộng thêm và ",
+              "type": "plain"
+            },
+            {
+              "text": "40 SMPT",
+              "type": "ability-power-scaling",
+              "color": "tím"
+            },
+            {
+              "text": ".",
+              "type": "plain"
+            }
+          ],
+          "review_status": "review"
+        }
+      ]
+    },
+    {
+      "slug": "bamis-cinder",
+      "name_vi": "Tàn Tích Bami",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Thiêu tế: Khi chiến đấu, gây 10 – 20 (dựa trên cấp độ) sát thương phép mỗi giây cho kẻ địch ở gần, tăng lên 115% đối với lính và quái vật.",
+          "segments": [
+            {
+              "text": "Duy nhất – Thiêu tế: Khi chiến đấu, gây 10 – 20 (dựa trên cấp độ) sát thương phép mỗi giây cho kẻ địch ở gần, tăng lên 115% đối với lính và quái vật.",
+              "type": "plain"
+            }
+          ],
+          "review_status": "no-highlight"
+        }
+      ]
+    },
+    {
+      "slug": "zekes-convergence",
+      "name_vi": "Tụ Bão Zeke",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Hội tụ: +10 Sự vội vàng cuối cùng Duy nhất - Bão lửa băng giá: Sử dụng kỹ năng tối thượng của bạn sẽ tạo ra hào quang xung quanh bạn tồn tại trong 5 giây. nếu kẻ địch ở trong phạm vi 350 đơn vị của nó, hào quang sẽ triệu hồi một cơn bão gây sát thương cho kẻ địch ở gần bên trong, gây 150 sát thương phép mỗi 0,5 giây trong 5 giây và làm chậm chúng đi 30% (thời gian hồi chiêu là 30 (khi sử dụng) giây).",
+          "segments": [
+            {
+              "text": "Duy nhất – Hội tụ: +10 Sự vội vàng cuối cùng Duy nhất - Bão lửa băng giá: Sử dụng kỹ năng tối thượng của bạn sẽ tạo ra hào quang xung quanh bạn tồn tại trong 5 giây. nếu kẻ địch ở trong phạm vi 350 đơn vị của nó, hào quang sẽ triệu hồi một cơn bão gây sát thương cho kẻ địch ở gần bên trong, gây 150 sát thương phép mỗi 0,5 giây trong 5 giây và làm chậm chúng đi 30% (thời gian hồi chiêu là 30 (khi sử dụng) giây).",
+              "type": "plain"
+            }
+          ],
+          "review_status": "no-highlight"
+        }
+      ]
+    },
+    {
+      "slug": "veil-enchant",
+      "name_vi": "Veil Enchant",
+      "effects": [
+        {
+          "type": "active",
+          "raw": "Duy nhất – Mạng Che Mặt: Cấp cho đồng minh mục tiêu một lá chắn phép thuật kéo dài 3 giây (thời gian hồi chiêu là 45 giây).",
+          "segments": [
+            {
+              "text": "Duy nhất – Mạng Che Mặt: Cấp cho đồng minh mục tiêu một lá chắn phép thuật kéo dài 3 giây (thời gian hồi chiêu là 45 giây).",
+              "type": "plain"
+            }
+          ],
+          "review_status": "no-highlight"
+        }
+      ]
+    },
+    {
+      "slug": "whispering-circlet",
+      "name_vi": "Vòng Nguyện Thì Thầm",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Hài hòa: Cung cấp sức mạnh hồi máu và lá chắn bằng 0,25% năng lượng tối đa. Hoàn lại 25% năng lượng đã sử dụng. Duy nhất – Năng Lượng Tích Điện: Tạo ra một lần sạc sau mỗi 3,3 giây, tối đa 3 lần sạc. Mỗi lần tiêu hao năng lượng sẽ tiêu tốn một khoản năng lượng và cấp +14 năng lượng, tích lũy tối đa 700 năng lượng. Biến thành Vương miện của Bài hát với 700 năng lượng bổ sung.",
+          "segments": [
+            {
+              "text": "Duy nhất – Hài hòa: Cung cấp sức mạnh hồi máu và lá chắn bằng ",
+              "type": "plain"
+            },
+            {
+              "text": "0,25% năng lượng",
+              "type": "mana-scaling",
+              "color": "xanh lam nhạt"
+            },
+            {
+              "text": " tối đa. Hoàn lại ",
+              "type": "plain"
+            },
+            {
+              "text": "25% năng lượng",
+              "type": "mana-scaling",
+              "color": "xanh lam nhạt"
+            },
+            {
+              "text": " đã sử dụng. Duy nhất – Năng Lượng Tích Điện: Tạo ra một lần sạc sau mỗi 3,3 giây, tối đa 3 lần sạc. Mỗi lần tiêu hao năng lượng sẽ tiêu tốn một khoản năng lượng và cấp ",
+              "type": "plain"
+            },
+            {
+              "text": "+14 năng lượng",
+              "type": "mana-scaling",
+              "color": "xanh lam nhạt"
+            },
+            {
+              "text": ", tích lũy tối đa ",
+              "type": "plain"
+            },
+            {
+              "text": "700 năng lượng",
+              "type": "mana-scaling",
+              "color": "xanh lam nhạt"
+            },
+            {
+              "text": ". Biến thành Vương miện của Bài hát với ",
+              "type": "plain"
+            },
+            {
+              "text": "700 năng lượng",
+              "type": "mana-scaling",
+              "color": "xanh lam nhạt"
+            },
+            {
+              "text": " bổ sung.",
+              "type": "plain"
+            }
+          ],
+          "review_status": "review"
+        }
+      ]
+    },
+    {
+      "slug": "infinity-edge",
+      "name_vi": "Vô Cực Kiếm",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Vô cực: +30% sát thương chí mạng.",
+          "segments": [
+            {
+              "text": "Duy nhất – Vô cực: ",
+              "type": "plain"
+            },
+            {
+              "text": "+30% sát thương chí mạng",
+              "type": "critical-damage-scaling",
+              "color": "đỏ cam"
+            },
+            {
+              "text": ".",
+              "type": "plain"
+            }
+          ],
+          "review_status": "review"
+        }
+      ]
+    },
+    {
+      "slug": "diadem-of-songs",
+      "name_vi": "Vương Miện Ca Khúc",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Hài hòa: Cung cấp sức mạnh hồi máu và lá chắn bằng 0,25% năng lượng tối đa. Hoàn lại 25% năng lượng đã sử dụng. Duy nhất - Vương miện: Trong khi bạn hoặc đồng minh được hồi máu hoặc tạo khiên trong 3 giây cuối cùng đang chiến đấu với tướng địch, mỗi giây, hồi máu cho tướng đồng minh gần nhất và bị thương nhiều nhất trong phạm vi 800 đơn vị với 0,8% năng lượng tối đa của bạn.",
+          "segments": [
+            {
+              "text": "Duy nhất – Hài hòa: Cung cấp sức mạnh hồi máu và lá chắn bằng ",
+              "type": "plain"
+            },
+            {
+              "text": "0,25% năng lượng",
+              "type": "mana-scaling",
+              "color": "xanh lam nhạt"
+            },
+            {
+              "text": " tối đa. Hoàn lại ",
+              "type": "plain"
+            },
+            {
+              "text": "25% năng lượng",
+              "type": "mana-scaling",
+              "color": "xanh lam nhạt"
+            },
+            {
+              "text": " đã sử dụng. Duy nhất - Vương miện: Trong khi bạn hoặc đồng minh được hồi máu hoặc tạo khiên trong 3 giây cuối cùng đang chiến đấu với tướng địch, mỗi giây, hồi máu cho tướng đồng minh gần nhất và bị thương nhiều nhất trong phạm vi 800 đơn vị với ",
+              "type": "plain"
+            },
+            {
+              "text": "0,8% năng lượng",
+              "type": "mana-scaling",
+              "color": "xanh lam nhạt"
+            },
+            {
+              "text": " tối đa của bạn.",
+              "type": "plain"
+            }
+          ],
+          "review_status": "review"
+        }
+      ]
+    },
+    {
+      "slug": "harmonic-echo",
+      "name_vi": "Vọng Âm Hài Hòa",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Âm Vọng Hài Hòa: Hồi máu hoặc tạo khiên cho một tướng đồng minh tạo chuỗi hiệu ứng cho tướng đồng minh gần nhất và bị thương nặng nhất khác trong phạm vi 800 đơn vị xung quanh họ (không bao gồm chính bạn), mang lại cho họ 30% lượng máu hồi phục hoặc 35% sức mạnh ban đầu của lá chắn. Nếu không có tướng đồng minh nào khác ở trong bán kính, hãy cấp cho cùng mục tiêu đó thêm 30% lượng hồi máu hoặc 35% lá chắn.",
+          "segments": [
+            {
+              "text": "Duy nhất – Âm Vọng Hài Hòa: Hồi máu hoặc tạo khiên cho một tướng đồng minh tạo chuỗi hiệu ứng cho tướng đồng minh gần nhất và bị thương nặng nhất khác trong phạm vi 800 đơn vị xung quanh họ (không bao gồm chính bạn), mang lại cho họ 30% lượng máu hồi phục hoặc 35% sức mạnh ban đầu của lá chắn. Nếu không có tướng đồng minh nào khác ở trong bán kính, hãy cấp cho cùng mục tiêu đó thêm 30% lượng hồi máu hoặc 35% lá chắn.",
+              "type": "plain"
+            }
+          ],
+          "review_status": "no-highlight"
+        }
+      ]
+    },
+    {
+      "slug": "ludens-echo",
+      "name_vi": "Vọng Âm Luden",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Tiếng vang: kỹ năng gây sát thương tiếp theo hoặc đòn tấn công cường hóa của bạn gây 80 (+ 9% SMPT) sát thương phép lên mục tiêu chính và tối đa 4 kẻ địch xung quanh (thời gian hồi chiêu là 9 giây). Đối với mỗi mục tiêu phụ ít hơn mức tối đa mà nó tấn công, gây thêm 22,2 (+ 1,4% SMPT) sát thương phép cho mục tiêu chính.",
+          "segments": [
+            {
+              "text": "Duy nhất – Tiếng vang: kỹ năng gây sát thương tiếp theo hoặc đòn tấn công cường hóa của bạn gây 80 (",
+              "type": "plain"
+            },
+            {
+              "text": "+ 9% SMPT",
+              "type": "ability-power-scaling",
+              "color": "tím"
+            },
+            {
+              "text": ") sát thương phép lên mục tiêu chính và tối đa 4 kẻ địch xung quanh (thời gian hồi chiêu là 9 giây). Đối với mỗi mục tiêu phụ ít hơn mức tối đa mà nó tấn công, gây thêm 22,2 (",
+              "type": "plain"
+            },
+            {
+              "text": "+ 1,4% SMPT",
+              "type": "ability-power-scaling",
+              "color": "tím"
+            },
+            {
+              "text": ") sát thương phép cho mục tiêu chính.",
+              "type": "plain"
+            }
+          ],
+          "review_status": "review"
+        }
+      ]
+    },
+    {
+      "slug": "kaenic-rookern",
+      "name_vi": "Vỏ Bọc Rookern",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Magebane: Sau 12 giây không nhận sát thương phép, bạn nhận được một lá chắn sát thương phép tương đương 70 – 180 (theo cấp) (+10% máu tối đa) tồn tại cho đến khi bị tiêu diệt.",
+          "segments": [
+            {
+              "text": "Duy nhất – Magebane: Sau 12 giây không nhận sát thương phép, bạn nhận được một lá chắn sát thương phép tương đương 70 – 180 (theo cấp) (",
+              "type": "plain"
+            },
+            {
+              "text": "+10% máu tối đa",
+              "type": "health-scaling",
+              "color": "xanh lá"
+            },
+            {
+              "text": ") tồn tại cho đến khi bị tiêu diệt.",
+              "type": "plain"
+            }
+          ],
+          "review_status": "review"
+        }
+      ]
+    },
+    {
+      "slug": "edge-of-night",
+      "name_vi": "Áo Choàng Bóng Tối",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Triệt Tiêu: Tạo một lá chắn phép thuật chặn khả năng tiếp theo của kẻ địch.",
+          "segments": [
+            {
+              "text": "Duy nhất – Triệt Tiêu: Tạo một lá chắn phép thuật chặn khả năng tiếp theo của kẻ địch.",
+              "type": "plain"
+            }
+          ],
+          "review_status": "no-highlight"
+        }
+      ]
+    },
+    {
+      "slug": "negatron-cloak",
+      "name_vi": "Áo Choàng Bạc",
+      "effects": []
+    },
+    {
+      "slug": "bramble-vest",
+      "name_vi": "Áo Choàng Gai",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Gai: Khi bị tấn công bởi một đòn tấn công cơ bản, bạn gây 4 (+6% giáp cộng thêm) sát thương phép cho kẻ tấn công và nếu họ là tướng, gây 40% Vết thương Sâu trong 3 giây.",
+          "segments": [
+            {
+              "text": "Duy nhất – Gai: Khi bị tấn công bởi một đòn tấn công cơ bản, bạn gây 4 (",
+              "type": "plain"
+            },
+            {
+              "text": "+6% giáp cộng thêm",
+              "type": "armor-scaling",
+              "color": "xanh dương"
+            },
+            {
+              "text": ") sát thương phép cho kẻ tấn công và nếu họ là tướng, gây 40% Vết thương Sâu trong 3 giây.",
+              "type": "plain"
+            }
+          ],
+          "review_status": "review"
+        }
+      ]
+    },
+    {
+      "slug": "null-magic-mantle",
+      "name_vi": "Áo Choàng Kháng Phép",
+      "effects": []
+    },
+    {
+      "slug": "mantle-of-the-twelfth-hour",
+      "name_vi": "Áo Choàng Khắc Kỷ",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất - Dây cứu sinh: Khi nhận sát thương khiến máu tối đa của bạn giảm xuống dưới 30%, bạn nhận được máu cơ bản tương đương 200 - 300 (dựa trên cấp độ) máu cộng thêm trong 5 giây, cũng như 20% kháng hiệu ứng và 10% tốc độ di chuyển cộng thêm (thời gian hồi chiêu 70 giây). Trong cùng thời gian, hồi lại máu tương đương 200 – 400 (dựa trên cấp độ) (+120% giáp cộng thêm) (+120% kháng phép cộng thêm) (+15% máu tối đa).",
+          "segments": [
+            {
+              "text": "Duy nhất - Dây cứu sinh: Khi nhận sát thương khiến máu tối đa của bạn giảm xuống dưới 30%, bạn nhận được máu cơ bản tương đương 200 - 300 (dựa trên cấp độ) máu cộng thêm trong 5 giây, cũng như 20% kháng hiệu ứng và ",
+              "type": "plain"
+            },
+            {
+              "text": "10% tốc độ di chuyển",
+              "type": "movement-speed-scaling",
+              "color": "xanh nhạt"
+            },
+            {
+              "text": " cộng thêm (thời gian hồi chiêu 70 giây). Trong cùng thời gian, hồi lại máu tương đương 200 – 400 (dựa trên cấp độ) (",
+              "type": "plain"
+            },
+            {
+              "text": "+120% giáp cộng thêm",
+              "type": "armor-scaling",
+              "color": "xanh dương"
+            },
+            {
+              "text": ") (",
+              "type": "plain"
+            },
+            {
+              "text": "+120% kháng phép",
+              "type": "magic-resist-scaling",
+              "color": "xanh lam"
+            },
+            {
+              "text": " cộng thêm) (",
+              "type": "plain"
+            },
+            {
+              "text": "+15% máu tối đa",
+              "type": "health-scaling",
+              "color": "xanh lá"
+            },
+            {
+              "text": ").",
+              "type": "plain"
+            }
+          ],
+          "review_status": "review"
+        }
+      ]
+    },
+    {
+      "slug": "spectres-cowl",
+      "name_vi": "Áo Choàng Ám Ảnh",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Chuyến thăm quang phổ: Hồi phục 150% máu cơ bản trong 10 giây sau khi nhận sát thương từ tướng địch.",
+          "segments": [
+            {
+              "text": "Duy nhất – Chuyến thăm quang phổ: Hồi phục ",
+              "type": "plain"
+            },
+            {
+              "text": "150% máu",
+              "type": "health-scaling",
+              "color": "xanh lá"
+            },
+            {
+              "text": " cơ bản trong 10 giây sau khi nhận sát thương từ tướng địch.",
+              "type": "plain"
+            }
+          ],
+          "review_status": "review"
+        }
+      ]
+    },
+    {
+      "slug": "giants-belt",
+      "name_vi": "Đai Lưng Khổng Lồ",
+      "effects": []
+    },
+    {
+      "slug": "hextech-rocketbelt",
+      "name_vi": "Đai Tên Lửa Hextech",
+      "effects": [
+        {
+          "type": "active",
+          "raw": "Duy nhất – Thắt lưng bảo vệ: Lao về phía trước và giải phóng một chùm tên lửa gây 100 (+15% ap) sát thương phép (tầm 1075) (thời gian hồi chiêu 30 giây; tầm 325). Các tên lửa tiếp theo gây 10% sát thương lên cùng một tướng hoặc quái vật.",
+          "segments": [
+            {
+              "text": "Duy nhất – Thắt lưng bảo vệ: Lao về phía trước và giải phóng một chùm tên lửa gây 100 (",
+              "type": "plain"
+            },
+            {
+              "text": "+15% ap",
+              "type": "ability-power-scaling",
+              "color": "tím"
+            },
+            {
+              "text": ") sát thương phép (tầm 1075) (thời gian hồi chiêu 30 giây; tầm 325). Các tên lửa tiếp theo gây 10% sát thương lên cùng một tướng hoặc quái vật.",
+              "type": "plain"
+            }
+          ],
+          "review_status": "review"
+        }
+      ]
+    },
+    {
+      "slug": "mercurial-scimitar",
+      "name_vi": "Đao Thủy Ngân",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Kiên Trì: Sau khi Thanh Tẩy kết thúc, nhận được 30% Kháng hiệu ứng và 30% kháng làm chậm trong 1,5 giây.",
+          "segments": [
+            {
+              "text": "Duy nhất – Kiên Trì: Sau khi Thanh Tẩy kết thúc, nhận được 30% Kháng hiệu ứng và ",
+              "type": "plain"
+            },
+            {
+              "text": "30% kháng làm chậm",
+              "type": "slow-resist-scaling",
+              "color": "xanh ngọc lam"
+            },
+            {
+              "text": " trong 1,5 giây.",
+              "type": "plain"
+            }
+          ],
+          "review_status": "review"
+        },
+        {
+          "type": "active",
+          "raw": "Duy nhất – Thanh Tẩy: Xóa bỏ tất cả các hiệu ứng kiểm soát đám đông (trừ Dù) và nhận được khả năng miễn nhiễm khống chế trong 0,25 giây (thời gian hồi chiêu là 60 giây).",
+          "segments": [
+            {
+              "text": "Duy nhất – Thanh Tẩy: Xóa bỏ tất cả các hiệu ứng kiểm soát đám đông (trừ Dù) và nhận được khả năng miễn nhiễm khống chế trong 0,25 giây (thời gian hồi chiêu là 60 giây).",
+              "type": "plain"
+            }
+          ],
+          "review_status": "no-highlight"
+        }
+      ]
+    },
+    {
+      "slug": "wits-end",
+      "name_vi": "Đao Tím",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "'''Duy nhất - Tại Wit's End: Các đòn tấn công cơ bản của bạn gây thêm 40'' sát thương phép trên đòn đánh.",
+          "segments": [
+            {
+              "text": "'''Duy nhất - Tại Wit's End: Các đòn tấn công cơ bản của bạn gây thêm 40'' sát thương phép trên đòn đánh.",
+              "type": "plain"
+            }
+          ],
+          "review_status": "no-highlight"
+        }
+      ]
+    },
+    {
+      "slug": "oceanids-trident",
+      "name_vi": "Đinh Ba Hải Vương",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Vũ khí sát thương Duy nhất: Gây sát thương khả năng lên tướng địch khiến chúng đau đớn trong 3 giây, làm giảm sức mạnh lá chắn hoạt động của chúng cũng như bất kỳ sức mạnh nào khác mà chúng có được. Các khả năng của một mục tiêu gây giảm 40% (+ 5% mỗi 100 SMPT), giới hạn ở mức 60%. Các khả năng trên diện rộng gây giảm 25% (+ 5% mỗi 100 SMPT), giới hạn ở mức 45%.",
+          "segments": [
+            {
+              "text": "Vũ khí sát thương Duy nhất: Gây sát thương khả năng lên tướng địch khiến chúng đau đớn trong 3 giây, làm giảm sức mạnh lá chắn hoạt động của chúng cũng như bất kỳ sức mạnh nào khác mà chúng có được. Các khả năng của một mục tiêu gây giảm 40% (+ 5% mỗi ",
+              "type": "plain"
+            },
+            {
+              "text": "100 SMPT",
+              "type": "ability-power-scaling",
+              "color": "tím"
+            },
+            {
+              "text": "), giới hạn ở mức 60%. Các khả năng trên diện rộng gây giảm 25% (+ 5% mỗi ",
+              "type": "plain"
+            },
+            {
+              "text": "100 SMPT",
+              "type": "ability-power-scaling",
+              "color": "tím"
+            },
+            {
+              "text": "), giới hạn ở mức 45%.",
+              "type": "plain"
+            }
+          ],
+          "review_status": "review"
+        }
+      ]
+    },
+    {
+      "slug": "navori-quickblades",
+      "name_vi": "Đoản Đao Navori",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Độc đáo – Đòn tấn công khéo léo: Các đòn tấn công cơ bản làm giảm 15% thời gian hồi chiêu còn lại của các khả năng cơ bản của bạn.",
+          "segments": [
+            {
+              "text": "Độc đáo – Đòn tấn công khéo léo: Các đòn tấn công cơ bản làm giảm 15% thời gian hồi chiêu còn lại của các khả năng cơ bản của bạn.",
+              "type": "plain"
+            }
+          ],
+          "review_status": "no-highlight"
+        }
+      ]
+    },
+    {
+      "slug": "blackfire-torch",
+      "name_vi": "Đuốc Lửa Đen",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Ngọn lửa tàn khốc: Gây sát thương khả năng đốt cháy kẻ địch, khiến chúng nhận thêm 「 10 (+1% SMPT) sát thương phép mỗi 0,5 giây trong 3 giây. sát thương phép cộng thêm tăng lên 20 đối với quái vật. 」 「 Tổng sát thương phép thuật 60 (+ 6% SMPT) trong 3 giây, tổng sát thương phép thuật tăng lên 120 đối với quái vật. 」 Duy nhất – Ngọn lửa đen: Đối với mỗi tướng và quái vật khủng khiếp dính phải Ngọn lửa nguy hiểm của bạn, hãy tăng SMPT của bạn thêm 4%.",
+          "segments": [
+            {
+              "text": "Duy nhất – Ngọn lửa tàn khốc: Gây sát thương khả năng đốt cháy kẻ địch, khiến chúng nhận thêm 「 10 (",
+              "type": "plain"
+            },
+            {
+              "text": "+1% SMPT",
+              "type": "ability-power-scaling",
+              "color": "tím"
+            },
+            {
+              "text": ") sát thương phép mỗi 0,5 giây trong 3 giây. sát thương phép cộng thêm tăng lên 20 đối với quái vật. 」 「 Tổng sát thương phép thuật 60 (",
+              "type": "plain"
+            },
+            {
+              "text": "+ 6% SMPT",
+              "type": "ability-power-scaling",
+              "color": "tím"
+            },
+            {
+              "text": ") trong 3 giây, tổng sát thương phép thuật tăng lên 120 đối với quái vật. 」 Duy nhất – Ngọn lửa đen: Đối với mỗi tướng và quái vật khủng khiếp dính phải Ngọn lửa nguy hiểm của bạn, hãy tăng SMPT của bạn thêm 4%.",
+              "type": "plain"
+            }
+          ],
+          "review_status": "review"
+        }
+      ]
+    },
+    {
+      "slug": "catalyst-of-aeons",
+      "name_vi": "Đá Vĩnh Hằng",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Vĩnh cửu: Bạn hồi năng lượng bằng 15% sát thương nhận vào từ tướng địch và hồi máu bằng 20% ​​năng lượng đã tiêu tốn, tối đa 15 máu mỗi lần sử dụng. Các khả năng được bật tắt chỉ có thể hồi phục tối đa 15 lần mỗi giây.",
+          "segments": [
+            {
+              "text": "Duy nhất – Vĩnh cửu: Bạn hồi năng lượng bằng 15% sát thương nhận vào từ tướng địch và hồi máu bằng 20% ​​năng lượng đã tiêu tốn, tối đa ",
+              "type": "plain"
+            },
+            {
+              "text": "15 máu",
+              "type": "health-scaling",
+              "color": "xanh lá"
+            },
+            {
+              "text": " mỗi lần sử dụng. Các khả năng được bật tắt chỉ có thể hồi phục tối đa 15 lần mỗi giây.",
+              "type": "plain"
+            }
+          ],
+          "review_status": "review"
+        }
+      ]
+    },
+    {
+      "slug": "rapid-firecannon",
+      "name_vi": "Đại Bác Liên Thanh",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Xạ thủ: Chuyển động và các đòn tấn công cơ bản của bạn sẽ tạo ra cộng dồn Năng lượng, cộng dồn lên tới 100. Khi đạt mức tối đa, đòn tấn công cơ bản tiếp theo của bạn sẽ tiêu hao hết chúng để gây thêm 80 sát thương phép và kích hoạt tất cả các hiệu ứng Cường hóa. Các đòn tấn công cường hóa nhận được thêm 150 phạm vi tấn công.",
+          "segments": [
+            {
+              "text": "Duy nhất – Xạ thủ: Chuyển động và các đòn tấn công cơ bản của bạn sẽ tạo ra cộng dồn Năng lượng, cộng dồn lên tới 100. Khi đạt mức tối đa, đòn tấn công cơ bản tiếp theo của bạn sẽ tiêu hao hết chúng để gây thêm 80 sát thương phép và kích hoạt tất cả các hiệu ứng Cường hóa. Các đòn tấn công cường hóa nhận được thêm 150 phạm vi tấn công.",
+              "type": "plain"
+            }
+          ],
+          "review_status": "no-highlight"
+        }
+      ]
+    },
+    {
+      "slug": "zhonyas-hourglass",
+      "name_vi": "Đồng Hồ Cát Zhonya",
+      "effects": [
+        {
+          "type": "active",
+          "raw": "Duy nhất – Ứ đọng: Nhập trạng thái ứ trong 2,5 giây (thời gian hồi chiêu 90 giây). Ngưng Đọng: Mục tiêu trở nên bất khả xâm phạm và không thể bị nhắm mục tiêu trong khi mất quyền kiểm soát chuyển động, đòn tấn công, khả năng, vật phẩm và phép thuật của họ.",
+          "segments": [
+            {
+              "text": "Duy nhất – Ứ đọng: Nhập trạng thái ứ trong 2,5 giây (thời gian hồi chiêu 90 giây). Ngưng Đọng: Mục tiêu trở nên bất khả xâm phạm và không thể bị nhắm mục tiêu trong khi mất quyền kiểm soát chuyển động, đòn tấn công, khả năng, vật phẩm và phép thuật của họ.",
+              "type": "plain"
+            }
+          ],
+          "review_status": "no-highlight"
+        }
+      ]
+    },
+    {
+      "slug": "cosmic-drive",
+      "name_vi": "Động Cơ Vũ Trụ",
+      "effects": [
+        {
+          "type": "passive",
+          "raw": "Duy nhất – Phép thuật: Gây sát thương phép hoặc sát thương chuẩn lên tướng sẽ tăng thêm 30 tốc độ di chuyển trong 4 giây.",
+          "segments": [
+            {
+              "text": "Duy nhất – Phép thuật: Gây sát thương phép hoặc sát thương chuẩn lên tướng sẽ tăng thêm ",
+              "type": "plain"
+            },
+            {
+              "text": "30 tốc độ di chuyển",
+              "type": "movement-speed-scaling",
+              "color": "xanh nhạt"
+            },
+            {
+              "text": " trong 4 giây.",
+              "type": "plain"
+            }
+          ],
+          "review_status": "review"
+        }
+      ]
+    }
+  ]
+}

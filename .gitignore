@@ -1,0 +1,12 @@
+node_modules/
+dist/
+data
+apps/*/dist/
+apps/web/public/data/
+.vite/
+.DS_Store
+.env
+.env.*
+!.env.example
+apps/web/scripts
+package-lock.json
