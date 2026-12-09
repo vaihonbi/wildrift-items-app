@@ -38,7 +38,7 @@ describe('SEO prerender output', () => {
     assert.match(sitemap, /\/items\/trinity-force/);
 
     const robots = readFileSync(join(dist, 'robots.txt'), 'utf8');
-    assert.match(robots, /Disallow: \/api\//);
+    assert.doesNotMatch(robots, /Disallow: \/api\//);
     assert.match(robots, /Sitemap:/);
   });
 

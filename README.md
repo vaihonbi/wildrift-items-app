@@ -9,7 +9,7 @@ npm install --prefix apps/web
 npm run dev
 ```
 
-The frontend runs on `http://localhost:5173`. Item data is exported from the canonical SQLite database into static JSON during the frontend build; no API server is required at runtime.
+The frontend runs on `http://localhost:5173`. Item data is committed as static JSON under `apps/web/public/data/`; no API server or database is required during the frontend build or at runtime.
 
 ## Commands
 
@@ -19,7 +19,7 @@ Run these commands from the project root:
 # Start the development server
 npm run dev
 
-# Check TypeScript, export static data, and create the production build
+# Check TypeScript and create the production build from committed static data
 npm run build
 
 # Check source code quality
@@ -39,7 +39,12 @@ The production output is generated in `apps/web/dist/`. Vite minifies JavaScript
 
 ## Data
 
-The canonical database is `data/wildrift_items.sqlite3`. The build scripts export it to static JSON files under `apps/web/public/data/`; these generated files are not required to be committed because they are recreated during `npm run build`.
+The build source of truth is the committed static catalog under `apps/web/public/data/`:
+
+- `items-index.json` contains the list used by search and lazy loading.
+- `items/<slug>.json` contains the detail for each item.
+
+The build copies this data into `apps/web/dist/data/` and prerenders SEO pages from it. The SQLite database is not read during the build.
 
 ## Features
 
@@ -50,4 +55,4 @@ The canonical database is `data/wildrift_items.sqlite3`. The build scripts expor
 - Clicking an item opens a detail drawer without changing the page or route.
 - Detail drawer shows stats, effects, image, components, and upgrade targets.
 - Stats are rendered as separate rows with recognizable stat icons, and costs use a coin icon.
-- Static JSON catalog generated from `data/wildrift_items.sqlite3`.
+- Static JSON catalog committed under `apps/web/public/data/`.

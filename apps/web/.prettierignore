@@ -2,5 +2,4 @@ dist/
 node_modules/
 public/data/
 public/assets/
-scripts/*.py
 scripts/*.swift

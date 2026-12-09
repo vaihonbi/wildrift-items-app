@@ -11,8 +11,5 @@
     "format": "npm --prefix apps/web run format",
     "format:check": "npm --prefix apps/web run format:check",
     "test:e2e": "npm --prefix apps/web run test:e2e"
-  },
-  "dependencies": {
-    "wildrift-items-web": "file:apps/web"
   }
 }

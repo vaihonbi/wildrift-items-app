@@ -6,9 +6,9 @@
   "scripts": {
     "dev": "vite --host 0.0.0.0",
     "lint": "eslint src --max-warnings=0",
-    "format": "prettier --write \"src/**/*.{ts,tsx}\" \"test/**/*.mjs\" \"*.{js,ts,json}\"",
-    "format:check": "prettier --check \"src/**/*.{ts,tsx}\" \"test/**/*.mjs\" \"*.{js,ts,json}\"",
-    "build": "tsc -b && python3 scripts/generate_favicon_ico.py && python3 scripts/export_static_data.py && vite build && python3 scripts/remove_preview_asset.py && python3 scripts/prerender_items.py",
+    "format": "prettier --write \"src/**/*.{ts,tsx}\" \"test/**/*.mjs\" \"scripts/**/*.mjs\" \"*.{js,ts,json}\"",
+    "format:check": "prettier --check \"src/**/*.{ts,tsx}\" \"test/**/*.mjs\" \"scripts/**/*.mjs\" \"*.{js,ts,json}\"",
+    "build": "tsc -b && node scripts/generate_favicon_ico.mjs && vite build && node scripts/remove_preview_asset.mjs && node scripts/prerender_items.mjs",
     "preview": "vite preview",
     "test:e2e": "npm run build && node --test test/prerender.e2e.test.mjs"
   },

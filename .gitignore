@@ -1,12 +1,14 @@
 node_modules/
 dist/
-data
+/data
 apps/*/dist/
-apps/web/public/data/
 .vite/
 .DS_Store
 .env
 .env.*
 !.env.example
-apps/web/scripts
 package-lock.json
+
+# Cho phép commit dữ liệu frontend
+!apps/web/public/data/
+!apps/web/public/data/**
